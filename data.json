@@ -19961,7 +19961,7 @@
       "title": "PC name mismatch",
       "sheet": "P6 PC name mismatch",
       "workbook": "pricing",
-      "help": "Only package occupancies that are not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). This tab blocks Ready. Yes = create a new PC. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC. Occupancies that already exist on Prod or ST are not listed — ST names used on the package are created from ST.",
+      "help": "Only package occupancies that are not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / unnamed price when it exists). This tab blocks Ready. Yes = create a new PC. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC. Occupancies that already exist on Prod or ST are not listed — ST names used on the package are created from ST.",
       "choice": "pc-map",
       "count": 20,
       "issues": [
@@ -19971,7 +19971,7 @@
           "packages": [
             "SGA XMFP"
           ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
           "fields": {
             "TM package": "SGA XMFP",
@@ -20046,7 +20046,7 @@
           "packages": [
             "Sahara Crossing"
           ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
           "fields": {
             "TM package": "Sahara Crossing",
@@ -20166,7 +20166,7 @@
             "Sahara Crossing",
             "The Sahara Loop"
           ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
           "fields": {
             "TM package": "Sahara Crossing",
@@ -20264,7 +20264,7 @@
           "packages": [
             "SGA XMFP"
           ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4; P10",
           "fields": {
             "TM package": "SGA XMFP",
@@ -20326,7 +20326,7 @@
           "packages": [
             "SGA XMPM"
           ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4; P9; P10",
           "fields": {
             "TM package": "SGA XMPM",
@@ -20394,7 +20394,7 @@
             "SGA XMSB",
             "SGA XMSC"
           ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
           "fields": {
             "TM package": "SGA XMSB",
@@ -20460,7 +20460,7 @@
           "packages": [
             "SGA XMPX"
           ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
           "fields": {
             "TM package": "SGA XMPX",
@@ -20546,7 +20546,7 @@
           "packages": [
             "Atlantic Imperials"
           ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
           "fields": {
             "TM package": "Atlantic Imperials",
@@ -20625,7 +20625,7 @@
           "packages": [
             "Sahara Crossing"
           ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4; P9",
           "fields": {
             "TM package": "Sahara Crossing",
@@ -20633,7 +20633,7 @@
             "Prod Name": "Hotel Xaluca Lac Aguelmame - HB",
             "Prod Id": "a1HSo00000BtGaTMAV",
             "Package PCs": "City Tax; Double Room - Standard; Leader Single Room - Standard; Single Room - Standard; Twin Room - Standard",
-            "Suggested PC map": "City Tax → create new",
+            "Suggested PC map": "City Tax → create as Add On",
             "PC issue": "Package PC not on Prod or ST: City Tax",
             "ST PCs missing on Prod": "City Tax",
             "Active price": "Yes",
@@ -20646,7 +20646,7 @@
           "pcMap": [
             {
               "from": "City Tax",
-              "value": "create new",
+              "value": "create as Add On",
               "score": null
             }
           ],
@@ -20703,7 +20703,7 @@
           "packages": [
             "Sahara Crossing"
           ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
           "fields": {
             "TM package": "Sahara Crossing",
@@ -20711,7 +20711,7 @@
             "Prod Name": "Hotel Yasmina HB",
             "Prod Id": "a1HVk000000aBpGMAU",
             "Package PCs": "City Tax; Double - Standard Room; Double for Single Use; Leader Room Single - Standard; New Year Dinner; Single - Standard Room; Twin - Standard Room",
-            "Suggested PC map": "City Tax → create new; New Year Dinner → create new",
+            "Suggested PC map": "City Tax → create as Add On; New Year Dinner → create new",
             "PC issue": "Package PC not on Prod or ST: City Tax; New Year Dinner",
             "ST PCs missing on Prod": "City Tax; Leader Single Room - Standard; New Year Dinner",
             "Active price": "Yes",
@@ -20730,7 +20730,7 @@
           "pcMap": [
             {
               "from": "City Tax",
-              "value": "create new",
+              "value": "create as Add On",
               "score": null
             },
             {
@@ -20793,7 +20793,7 @@
           "packages": [
             "SGA XMPX"
           ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4; P10",
           "fields": {
             "TM package": "SGA XMPX",
@@ -20858,7 +20858,7 @@
           "packages": [
             "SGA XMSS"
           ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
           "fields": {
             "TM package": "SGA XMSS",
@@ -20919,7 +20919,7 @@
           "packages": [
             "SGA XMPM"
           ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P2",
           "fields": {
             "TM package": "SGA XMPM",
@@ -20985,7 +20985,7 @@
             "Agafay Extension",
             "South Morocco with Agafay"
           ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "",
           "fields": {
             "TM package": "Agafay Extension",
@@ -21058,7 +21058,7 @@
             "Sahara Crossing",
             "The Sahara Loop"
           ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
           "fields": {
             "TM package": "Sahara Crossing",
@@ -21164,7 +21164,7 @@
             "Atlantic shore",
             "Atlantic shore (Rev)"
           ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
           "fields": {
             "TM package": "Atlantic shore",
@@ -21172,7 +21172,7 @@
             "Prod Name": "Riad Chbanate HB",
             "Prod Id": "a1HSo00000Bs2o5MAB",
             "Package PCs": "City Tax; Double - Romantic Suite; Leader Room Single - Standard; Single - Romantic Suite; Twin - Romantic Suite",
-            "Suggested PC map": "City Tax → create new",
+            "Suggested PC map": "City Tax → create as Add On",
             "PC issue": "Package PC not on Prod or ST: City Tax",
             "ST PCs missing on Prod": "City Tax",
             "Active price": "Yes",
@@ -21185,7 +21185,7 @@
           "pcMap": [
             {
               "from": "City Tax",
-              "value": "create new",
+              "value": "create as Add On",
               "score": null
             }
           ],
@@ -21243,7 +21243,7 @@
             "Atlantic shore",
             "Sahara Crossing"
           ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
           "fields": {
             "TM package": "Atlantic shore",
@@ -21252,7 +21252,7 @@
             "Prod Id": "a1HVk000000aBsrMAE",
             "Package PCs": "City Tax; Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
             "ST PCs": "Leader Single Room; Standard - Double Room; Standard - Single Room; Standard - Twin Room",
-            "Suggested PC map": "City Tax → create new",
+            "Suggested PC map": "City Tax → create as Add On",
             "PC issue": "Package PC not on Prod or ST: City Tax",
             "ST PCs missing on Prod": "Leader Single Room; Standard - Double Room; Standard - Single Room; Standard - Twin Room",
             "Active price": "Yes",
@@ -21286,7 +21286,7 @@
           "pcMap": [
             {
               "from": "City Tax",
-              "value": "create new",
+              "value": "create as Add On",
               "score": null
             }
           ],
@@ -21370,7 +21370,7 @@
           "packages": [
             "South Morocco with Agafay"
           ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P2",
           "fields": {
             "TM package": "South Morocco with Agafay",
@@ -21434,7 +21434,7 @@
           "packages": [
             "SGA XMPX"
           ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
           "fields": {
             "TM package": "SGA XMPX",
@@ -21502,7 +21502,7 @@
           "packages": [
             "SGA XMPX"
           ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
           "fields": {
             "TM package": "SGA XMPX",

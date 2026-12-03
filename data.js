@@ -1229,7 +1229,7 @@ window.ISSUE_DATA = {
       "workbook": "pricing",
       "help": "On package and ST, no exact Prod Item, but a close name exists. Yes = rename ST to the selected Prod name. No = treat as brand new; create from ST.",
       "choice": "fuzzy-service",
-      "count": 12,
+      "count": 11,
       "issues": [
         {
           "id": "P2::camp la caravane",
@@ -1434,79 +1434,6 @@ window.ISSUE_DATA = {
             "Service already exists in Kaptio with same rates for FIT/Group Series for 2027"
           ],
           "stCommentImport": "Service already exists in Kaptio with same rates for FIT/Group Series for 2027"
-        },
-        {
-          "id": "P2::ksar timnay riad mimouna hb",
-          "service": "Ksar Timnay Riad Mimouna HB",
-          "packages": [
-            "Sahara Crossing",
-            "Sahara crossing (Rev)"
-          ],
-          "action": "If the fuzzy Prod match is valid, rename the ST service/PC to the Prod name. If not, mark it as a brand-new service.",
-          "also": "",
-          "fields": {
-            "TM package": "Sahara Crossing",
-            "ST supplier": "Ksar Timnay",
-            "Prod exists": "No",
-            "Package PCs": "Double - Standard Room; Leader Single Room - Standard; Single - Standard Room; Twin - Standard Room",
-            "ST PCs": "Double - Standard Room; Leader Room Single - Basic; Single - Standard Room; Twin - Standard Room",
-            "ST PCs missing on Prod": "Double - Standard Room; Leader Room Single - Basic; Single - Standard Room; Twin - Standard Room",
-            "Active price": "No",
-            "Price kind": "Not on Prod",
-            "Gap": "Not on Prod",
-            "Template location": "Midelt",
-            "Template type": "Accommodation"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Ksar Timnay",
-              "score": 92.0
-            },
-            {
-              "from": "",
-              "value": "Ksar Timnay Riad Mimouna",
-              "score": 92.0
-            }
-          ],
-          "fuzzyPc": [
-            {
-              "from": "Leader Room Single - Basic",
-              "value": "Leader Room Single - Standard",
-              "score": 65.0
-            }
-          ],
-          "pcMap": [],
-          "stSupplier": "Ksar Timnay",
-          "prodSupplier": "",
-          "stLocation": "Midelt",
-          "prodLocation": "",
-          "stType": "Accommodation",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Ksar Timnay Riad Mimouna HB",
-            "location": "Midelt",
-            "businessUnit": "",
-            "serviceType": "Accommodation",
-            "priceCategory": "Double - Standard Room; Leader Single Room - Standard; Single - Standard Room; Twin - Standard Room",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "Ksar Timnay",
-            "comment": "Service exisitng in Kaptio"
-          },
-          "stComments": [
-            "Service exisitng in Kaptio"
-          ],
-          "stCommentImport": "Service exisitng in Kaptio"
         },
         {
           "id": "P2::mia camp",
@@ -2026,7 +1953,7 @@ window.ISSUE_DATA = {
       "workbook": "pricing",
       "help": "On a package and on Prod, but pricing is missing, inactive, or missing 2027. Yes = insert the ST price (or fill prices if ST has none). No = keep the Prod price.",
       "choice": "price-st",
-      "count": 152,
+      "count": 153,
       "issues": [
         {
           "id": "P4::10 days xmfp private transfer",
@@ -11263,6 +11190,96 @@ window.ISSUE_DATA = {
             "supplierName": "",
             "comment": ""
           }
+        },
+        {
+          "id": "P4::ksar timnay riad mimouna hb",
+          "service": "Ksar Timnay Riad Mimouna HB",
+          "packages": [
+            "Sahara Crossing",
+            "Sahara crossing (Rev)"
+          ],
+          "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
+          "also": "",
+          "fields": {
+            "TM package": "Sahara Crossing",
+            "Prod exists": "Yes",
+            "Prod Name": "Ksar Timnay Riad Mimouna - HB",
+            "Prod Id": "a1HSo00000Brc7GMAR",
+            "Package PCs": "Double - Standard Room; Leader Single Room - Standard; Single - Standard Room; Twin - Standard Room",
+            "ST PCs": "Double - Standard Room; Leader Room Single - Basic; Single - Standard Room; Twin - Standard Room",
+            "ST PCs missing on Prod": "Leader Room Single - Basic",
+            "Active price": "Yes",
+            "Price kind": "FIT",
+            "Gap": "FIT only",
+            "ST prices": "Double - Standard Room 640 MAD [FIT] 2023-2027 All Year; Twin - Standard Room 640 MAD [FIT] 2023-2027 All Year; Single - Standard Room 440 MAD [FIT] 2023-2027 All Year; Leader Room Single - Basic 0 MAD [FIT] 2023-2027 All Year",
+            "ST price dates": "1/1/2023  -  31/12/2027",
+            "Prod PCs priced": "Twin - Standard Room 640.0 MAD [FIT]; Leader Single Room - Standard 0.0 MAD [FIT]; Single - Standard Room 440.0 MAD [FIT]; Double - Standard Room 640.0 MAD [FIT]"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [
+            {
+              "from": "Leader Room Single - Basic",
+              "value": "Leader Single Room - Standard",
+              "score": 56.0
+            }
+          ],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000Brc7GMAR",
+          "existingPcs": [],
+          "priceCompare": [
+            {
+              "pc": "Double - Standard Room",
+              "st": "640 MAD [FIT] 2023-2027 All Year",
+              "prod": "640.0 MAD [FIT]"
+            },
+            {
+              "pc": "Leader Room Single - Basic",
+              "st": "0 MAD [FIT] 2023-2027 All Year",
+              "prod": "—"
+            },
+            {
+              "pc": "Single - Standard Room",
+              "st": "440 MAD [FIT] 2023-2027 All Year",
+              "prod": "440.0 MAD [FIT]"
+            },
+            {
+              "pc": "Twin - Standard Room",
+              "st": "640 MAD [FIT] 2023-2027 All Year",
+              "prod": "640.0 MAD [FIT]"
+            },
+            {
+              "pc": "Leader Single Room - Standard",
+              "st": "—",
+              "prod": "0.0 MAD [FIT]"
+            }
+          ],
+          "stPriceDates": "1/1/2023  -  31/12/2027",
+          "formDefaults": {
+            "name": "Ksar Timnay Riad Mimouna HB",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "Double - Standard Room; Leader Single Room - Standard; Single - Standard Room; Twin - Standard Room",
+            "priceSeason": "",
+            "priceSeasonDates": "1/1/2023  -  31/12/2027",
+            "pricelist": "",
+            "price": "Double - Standard Room 640 MAD [FIT] 2023-2027 All Year; Twin - Standard Room 640 MAD [FIT] 2023-2027 All Year; Single - Standard Room 440 MAD [FIT] 2023-2027 All Year; Leader Room Single - Basic 0 MAD [FIT] 2023-2027 All Year",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": "Service exisitng in Kaptio"
+          },
+          "stComments": [
+            "Service exisitng in Kaptio"
+          ],
+          "stCommentImport": "Service exisitng in Kaptio"
         },
         {
           "id": "P4::la fibule d or",
@@ -27328,7 +27345,7 @@ window.ISSUE_DATA = {
       "workbook": "agreements",
       "help": "No Prod agreement. Yes = create a new supplier agreement (fill the fields). No = not needed for this service.",
       "choice": "sa-create",
-      "count": 59,
+      "count": 58,
       "issues": [
         {
           "id": "SA1::1 hour surf lesson",
@@ -28582,67 +28599,6 @@ window.ISSUE_DATA = {
             "Service exists in Kaptio. Same rates for IG and FIT"
           ],
           "stCommentImport": "Service exists in Kaptio. Same rates for IG and FIT"
-        },
-        {
-          "id": "SA1::ksar timnay riad mimouna hb",
-          "service": "Ksar Timnay Riad Mimouna HB",
-          "packages": [
-            "Sahara Crossing",
-            "Sahara crossing (Rev)"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "",
-          "fields": {
-            "TM package": "Sahara Crossing",
-            "ST supplier": "Ksar Timnay",
-            "Prod exists": "No",
-            "Agreement": "—",
-            "Agreement source": "—"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Ksar Timnay",
-              "score": 92.0
-            },
-            {
-              "from": "",
-              "value": "Ksar Timnay Riad Mimouna",
-              "score": 92.0
-            }
-          ],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "Ksar Timnay",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "—",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Ksar Timnay Riad Mimouna HB",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "Ksar Timnay",
-            "comment": "Service exisitng in Kaptio"
-          },
-          "stComments": [
-            "Service exisitng in Kaptio"
-          ],
-          "stCommentImport": "Service exisitng in Kaptio"
         },
         {
           "id": "SA1::le palais des cerisiers - hb",
@@ -35981,9 +35937,9 @@ window.ISSUE_DATA = {
       ]
     }
   ],
-  "total": 477,
+  "total": 476,
   "stCommentsSource": "Service Template Comment column (20 Nov workbook + Siham CSV extras). Notes only, not Yes/No.",
-  "stCommentsCards": 176,
+  "stCommentsCards": 175,
   "nariCommentsSource": "Nari Notes on Atlantic Imperials (Rev), The Blue North, and C1 Blue North Gateway. Notes only, not Yes/No.",
   "nariCommentsCards": 126
 };

@@ -1,6 +1,6 @@
 window.ISSUE_DATA = {
-  "generated": "3 Dec 2026",
-  "source": "SGA vs Prod from Templates_03122026.xlsx",
+  "generated": "9 Dec 2026",
+  "source": "SGA vs Prod from Templates_09122026.xlsx",
   "org": "IntrepidProd (read-only extract)",
   "sheets": [
     {
@@ -10,58 +10,8 @@ window.ISSUE_DATA = {
       "workbook": "pricing",
       "help": "On a TM package, not on ST, and no exact Prod Item. If Prod already has the same name, that is fine — clone from Prod (no P1 card). SGA itineraries are not listed. Yes = add it using a fuzzy Prod name if valid. No = brand new — fill the Service Template fields.",
       "choice": "fuzzy-service",
-      "count": 20,
+      "count": 14,
       "issues": [
-        {
-          "id": "P1::afternoon hammam & massage - mythic oriental spa",
-          "service": "Afternoon Hammam & Massage - Mythic Oriental Spa",
-          "packages": [
-            "South Morocco with Agafay"
-          ],
-          "action": "Not on ST and not an exact Prod Item. Add it to the Service Template, or pick a fuzzy Prod name if that match is valid.",
-          "also": "",
-          "fields": {
-            "TM package": "South Morocco with Agafay",
-            "Prod exists": "No",
-            "Package PCs": "Per Person",
-            "Active price": "No",
-            "Price kind": "Not on Prod",
-            "Gap": "Not on Prod",
-            "Template location": "Marrakech",
-            "Template type": "Activity",
-            "In Service Template": "No"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "Marrakech",
-          "prodLocation": "",
-          "stType": "Activity",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "fullyMissing": true,
-          "formDefaults": {
-            "name": "Afternoon Hammam & Massage - Mythic Oriental Spa",
-            "location": "Marrakech",
-            "businessUnit": "",
-            "serviceType": "Activity",
-            "priceCategory": "Per Person",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": ""
-          }
-        },
         {
           "id": "P1::afternoon hammam experience - mythic oriental spa",
           "service": "Afternoon Hammam Experience - Mythic Oriental Spa",
@@ -119,32 +69,38 @@ window.ISSUE_DATA = {
           }
         },
         {
-          "id": "P1::amazigh brunch in the valley",
-          "service": "Amazigh Brunch in the Valley",
+          "id": "P1::agafay- marrakech",
+          "service": "Agafay- Marrakech",
           "packages": [
-            "The Sahara Loop"
+            "Agafay Extension"
           ],
           "action": "Not on ST and not an exact Prod Item. Add it to the Service Template, or pick a fuzzy Prod name if that match is valid.",
           "also": "",
           "fields": {
-            "TM package": "The Sahara Loop",
+            "TM package": "Agafay Extension",
             "Prod exists": "No",
-            "Package PCs": "Per Person",
+            "Package PCs": "Per Unit (Max 14); Per Unit (Max 17); Per Unit (Max 27); Per Unit (Max 8)",
             "Active price": "No",
             "Price kind": "Not on Prod",
             "Gap": "Not on Prod",
-            "Template location": "Todra Gorge",
-            "Template type": "Meal",
+            "Template location": "Marrakech",
+            "Template type": "Transport",
             "In Service Template": "No"
           },
-          "fuzzyService": [],
+          "fuzzyService": [
+            {
+              "from": "",
+              "value": "Marrakech to Agafay Private Transfer - MOX",
+              "score": 75.0
+            }
+          ],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
-          "stLocation": "Todra Gorge",
+          "stLocation": "Marrakech",
           "prodLocation": "",
-          "stType": "Meal",
+          "stType": "Transport",
           "prodType": "",
           "saTemplateName": "",
           "prodAgreement": "",
@@ -154,11 +110,11 @@ window.ISSUE_DATA = {
           "stPriceDates": "",
           "fullyMissing": true,
           "formDefaults": {
-            "name": "Amazigh Brunch in the Valley",
-            "location": "Todra Gorge",
+            "name": "Agafay- Marrakech",
+            "location": "Marrakech",
             "businessUnit": "",
-            "serviceType": "Meal",
-            "priceCategory": "Per Person",
+            "serviceType": "Transport",
+            "priceCategory": "Per Unit (Max 14); Per Unit (Max 17); Per Unit (Max 27); Per Unit (Max 8)",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -166,15 +122,7 @@ window.ISSUE_DATA = {
             "priceCurrency": "MAD",
             "supplierName": "",
             "comment": ""
-          },
-          "nariComments": [
-            {
-              "package": "The Sahara Loop",
-              "note": "Use Prod",
-              "prodName": "Amazigh Brunch in the Valley",
-              "prodPc": "Per Person"
-            }
-          ]
+          }
         },
         {
           "id": "P1::bread-making demonstration",
@@ -261,7 +209,7 @@ window.ISSUE_DATA = {
             "Price kind": "Not on Prod",
             "Gap": "Not on Prod",
             "Template location": "Merzouga",
-            "Template type": "Activity",
+            "Template type": "Accommodation",
             "In Service Template": "No"
           },
           "fuzzyService": [
@@ -282,7 +230,7 @@ window.ISSUE_DATA = {
           "prodSupplier": "",
           "stLocation": "Merzouga",
           "prodLocation": "",
-          "stType": "Activity",
+          "stType": "Accommodation",
           "prodType": "",
           "saTemplateName": "",
           "prodAgreement": "",
@@ -295,7 +243,7 @@ window.ISSUE_DATA = {
             "name": "Camel Ride - Sunrise",
             "location": "Merzouga",
             "businessUnit": "",
-            "serviceType": "Activity",
+            "serviceType": "Accommodation",
             "priceCategory": "Per Person",
             "priceSeason": "",
             "priceSeasonDates": "",
@@ -310,193 +258,6 @@ window.ISSUE_DATA = {
               "package": "The Sahara Loop",
               "note": "Use Prod",
               "prodName": "Camel Ride - Sunrise",
-              "prodPc": "Per Person"
-            }
-          ]
-        },
-        {
-          "id": "P1::domaine de la roseraie resort and spa hb",
-          "service": "Domaine de la Roseraie Resort and Spa HB",
-          "packages": [
-            "South Morocco with Agafay",
-            "The Sahara Loop"
-          ],
-          "action": "Not on ST and not an exact Prod Item. Add it to the Service Template, or pick a fuzzy Prod name if that match is valid.",
-          "also": "",
-          "fields": {
-            "TM package": "South Morocco with Agafay",
-            "Prod exists": "No",
-            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
-            "Active price": "No",
-            "Price kind": "Not on Prod",
-            "Gap": "Not on Prod",
-            "Template location": "Ouirgane",
-            "Template type": "Accommodation",
-            "In Service Template": "No"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "Ouirgane",
-          "prodLocation": "",
-          "stType": "Accommodation",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "fullyMissing": true,
-          "formDefaults": {
-            "name": "Domaine de la Roseraie Resort and Spa HB",
-            "location": "Ouirgane",
-            "businessUnit": "",
-            "serviceType": "Accommodation",
-            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": ""
-          },
-          "nariComments": [
-            {
-              "package": "The Sahara Loop",
-              "note": "Use Prod",
-              "prodName": "Domaine de la Roseraie Resort and Spa HB",
-              "prodPc": "Twin - Standard Room"
-            }
-          ]
-        },
-        {
-          "id": "P1::free time",
-          "service": "Free Time",
-          "packages": [
-            "The Imperial Table"
-          ],
-          "action": "Not on ST and not an exact Prod Item. Add it to the Service Template, or pick a fuzzy Prod name if that match is valid.",
-          "also": "Also listed in P11",
-          "fields": {
-            "TM package": "The Imperial Table",
-            "Prod exists": "No",
-            "Package PCs": "N/A",
-            "Active price": "No",
-            "Price kind": "Not on Prod",
-            "Gap": "Not on Prod",
-            "Template location": "Moulday Idriss; Sefrou",
-            "Template type": "Activity",
-            "Also listed in": "Also listed in P11",
-            "In Service Template": "No"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "Moulday Idriss; Sefrou",
-          "prodLocation": "",
-          "stType": "Activity",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "fullyMissing": true,
-          "formDefaults": {
-            "name": "Free Time",
-            "location": "Moulday Idriss; Sefrou",
-            "businessUnit": "",
-            "serviceType": "Activity",
-            "priceCategory": "N/A",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": ""
-          }
-        },
-        {
-          "id": "P1::home-cooked lunch",
-          "service": "Home-Cooked Lunch",
-          "packages": [
-            "Atlas Discovery",
-            "South Morocco with Agafay",
-            "The Sahara Loop"
-          ],
-          "action": "Not on ST and not an exact Prod Item. Add it to the Service Template, or pick a fuzzy Prod name if that match is valid.",
-          "also": "",
-          "fields": {
-            "TM package": "Atlas Discovery",
-            "Prod exists": "No",
-            "Package PCs": "Per Person",
-            "Active price": "No",
-            "Price kind": "Not on Prod",
-            "Gap": "Not on Prod",
-            "Template location": "Imlil",
-            "Template type": "Meal",
-            "In Service Template": "No"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Local Home Cooked Lunch",
-              "score": 99.0
-            },
-            {
-              "from": "",
-              "value": "Luxor Home Cooked Lunch",
-              "score": 83.0
-            }
-          ],
-          "fuzzyPc": [
-            {
-              "from": "Per Crew",
-              "value": "Lunch (Crew)",
-              "score": 58.0
-            }
-          ],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "Imlil",
-          "prodLocation": "",
-          "stType": "Meal",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "fullyMissing": true,
-          "formDefaults": {
-            "name": "Home-Cooked Lunch",
-            "location": "Imlil",
-            "businessUnit": "",
-            "serviceType": "Meal",
-            "priceCategory": "Per Person",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": ""
-          },
-          "nariComments": [
-            {
-              "package": "The Sahara Loop",
-              "note": "Use Prod",
-              "prodName": "Home-Cooked Lunch",
               "prodPc": "Per Person"
             }
           ]
@@ -566,33 +327,38 @@ window.ISSUE_DATA = {
           ]
         },
         {
-          "id": "P1::kasbah africa hb",
-          "service": "Kasbah Africa HB",
+          "id": "P1::marrakech -agafay- late afternoon transfers for dunes and desert camel ride activity",
+          "service": "Marrakech -Agafay- Late afternoon transfers for dunes and desert Camel ride activity",
           "packages": [
-            "South Morocco with Agafay",
-            "The Sahara Loop"
+            "Agafay Extension"
           ],
           "action": "Not on ST and not an exact Prod Item. Add it to the Service Template, or pick a fuzzy Prod name if that match is valid.",
           "also": "",
           "fields": {
-            "TM package": "South Morocco with Agafay",
+            "TM package": "Agafay Extension",
             "Prod exists": "No",
-            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
+            "Package PCs": "Per Unit (Max 14); Per Unit (Max 17); Per Unit (Max 27); Per Unit (Max 8)",
             "Active price": "No",
             "Price kind": "Not on Prod",
             "Gap": "Not on Prod",
-            "Template location": "Ouirgane",
-            "Template type": "Accommodation",
+            "Template location": "Marrakech",
+            "Template type": "Transport",
             "In Service Template": "No"
           },
-          "fuzzyService": [],
+          "fuzzyService": [
+            {
+              "from": "",
+              "value": "Camel Ride",
+              "score": 92.0
+            }
+          ],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
-          "stLocation": "Ouirgane",
+          "stLocation": "Marrakech",
           "prodLocation": "",
-          "stType": "Accommodation",
+          "stType": "Transport",
           "prodType": "",
           "saTemplateName": "",
           "prodAgreement": "",
@@ -602,11 +368,11 @@ window.ISSUE_DATA = {
           "stPriceDates": "",
           "fullyMissing": true,
           "formDefaults": {
-            "name": "Kasbah Africa HB",
-            "location": "Ouirgane",
+            "name": "Marrakech -Agafay- Late afternoon transfers for dunes and desert Camel ride activity",
+            "location": "Marrakech",
             "businessUnit": "",
-            "serviceType": "Accommodation",
-            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
+            "serviceType": "Transport",
+            "priceCategory": "Per Unit (Max 14); Per Unit (Max 17); Per Unit (Max 27); Per Unit (Max 8)",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -614,41 +380,45 @@ window.ISSUE_DATA = {
             "priceCurrency": "MAD",
             "supplierName": "",
             "comment": ""
-          },
-          "nariComments": [
-            {
-              "package": "The Sahara Loop",
-              "note": "Use Prod",
-              "prodName": "Kasbah Africa HB",
-              "prodPc": "Twin - Standard Room"
-            }
-          ]
+          }
         },
         {
-          "id": "P1::local embroidery workshop visit",
-          "service": "Local Embroidery Workshop Visit",
+          "id": "P1::medfouna cooking demonstration",
+          "service": "Medfouna Cooking Demonstration",
           "packages": [
-            "The Sahara Loop"
+            "Sahara Crossing",
+            "Sahara crossing (Rev)"
           ],
           "action": "Not on ST and not an exact Prod Item. Add it to the Service Template, or pick a fuzzy Prod name if that match is valid.",
           "also": "",
           "fields": {
-            "TM package": "The Sahara Loop",
+            "TM package": "Sahara Crossing",
             "Prod exists": "No",
-            "Package PCs": "Per Person",
+            "Package PCs": "Per Crew; Per Person",
             "Active price": "No",
             "Price kind": "Not on Prod",
             "Gap": "Not on Prod",
-            "Template location": "Ouarzazate",
+            "Template location": "Merzouga",
             "Template type": "Activity",
             "In Service Template": "No"
           },
-          "fuzzyService": [],
+          "fuzzyService": [
+            {
+              "from": "",
+              "value": "Madfouna Cooking Demonstration",
+              "score": 73.0
+            },
+            {
+              "from": "",
+              "value": "Bread Cooking Demonstration",
+              "score": 67.0
+            }
+          ],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
-          "stLocation": "Ouarzazate",
+          "stLocation": "Merzouga",
           "prodLocation": "",
           "stType": "Activity",
           "prodType": "",
@@ -660,11 +430,11 @@ window.ISSUE_DATA = {
           "stPriceDates": "",
           "fullyMissing": true,
           "formDefaults": {
-            "name": "Local Embroidery Workshop Visit",
-            "location": "Ouarzazate",
+            "name": "Medfouna Cooking Demonstration",
+            "location": "Merzouga",
             "businessUnit": "",
             "serviceType": "Activity",
-            "priceCategory": "Per Person",
+            "priceCategory": "Per Crew; Per Person",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -675,79 +445,16 @@ window.ISSUE_DATA = {
           },
           "nariComments": [
             {
-              "package": "The Sahara Loop",
+              "package": "Sahara Crossing",
               "note": "Use Prod",
-              "prodName": "Local Embroidery Workshop Visit",
+              "prodName": "Medfouna Cooking Demonstration",
               "prodPc": "Per Person"
-            }
-          ]
-        },
-        {
-          "id": "P1::lunch en route",
-          "service": "Lunch En Route",
-          "packages": [
-            "The Sahara Loop"
-          ],
-          "action": "Not on ST and not an exact Prod Item. Add it to the Service Template, or pick a fuzzy Prod name if that match is valid.",
-          "also": "",
-          "fields": {
-            "TM package": "The Sahara Loop",
-            "Prod exists": "No",
-            "Package PCs": "Per Person",
-            "Active price": "No",
-            "Price kind": "Not on Prod",
-            "Gap": "Not on Prod",
-            "Template location": "Morocco",
-            "Template type": "Meal",
-            "In Service Template": "No"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Lunch en route to Pushkar from Jaipur",
-              "score": 92.0
             },
             {
-              "from": "",
-              "value": "Lunch en route Sulawesi",
-              "score": 92.0
-            }
-          ],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "Morocco",
-          "prodLocation": "",
-          "stType": "Meal",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "fullyMissing": true,
-          "formDefaults": {
-            "name": "Lunch En Route",
-            "location": "Morocco",
-            "businessUnit": "",
-            "serviceType": "Meal",
-            "priceCategory": "Per Person",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": ""
-          },
-          "nariComments": [
-            {
-              "package": "The Sahara Loop",
-              "note": "Use Prod",
-              "prodName": "Lunch En Route",
-              "prodPc": "Per Person"
+              "package": "Sahara crossing (Rev)",
+              "note": "Lunch",
+              "prodName": "Use Prod",
+              "prodPc": ""
             }
           ]
         },
@@ -755,16 +462,13 @@ window.ISSUE_DATA = {
           "id": "P1::private vehicle & driver",
           "service": "Private Vehicle & Driver",
           "packages": [
-            "Agafay Extension",
             "Atlas Discovery",
-            "Essaouira Extention",
-            "South Morocco with Agafay",
             "The Imperial Table"
           ],
           "action": "Not on ST and not an exact Prod Item. Add it to the Service Template, or pick a fuzzy Prod name if that match is valid.",
           "also": "",
           "fields": {
-            "TM package": "Agafay Extension",
+            "TM package": "Atlas Discovery",
             "Prod exists": "No",
             "Package PCs": "Per Day",
             "Active price": "No",
@@ -804,70 +508,6 @@ window.ISSUE_DATA = {
             "supplierName": "",
             "comment": ""
           }
-        },
-        {
-          "id": "P1::todra gorge visit",
-          "service": "Todra Gorge Visit",
-          "packages": [
-            "The Sahara Loop"
-          ],
-          "action": "Not on ST and not an exact Prod Item. Add it to the Service Template, or pick a fuzzy Prod name if that match is valid.",
-          "also": "",
-          "fields": {
-            "TM package": "The Sahara Loop",
-            "Prod exists": "No",
-            "Package PCs": "Per Group",
-            "Active price": "No",
-            "Price kind": "Not on Prod",
-            "Gap": "Not on Prod",
-            "Template location": "Todra Gorge",
-            "Template type": "Activity",
-            "In Service Template": "No"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Vintgar Gorge Visit",
-              "score": 64.0
-            }
-          ],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "Todra Gorge",
-          "prodLocation": "",
-          "stType": "Activity",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "fullyMissing": true,
-          "formDefaults": {
-            "name": "Todra Gorge Visit",
-            "location": "Todra Gorge",
-            "businessUnit": "",
-            "serviceType": "Activity",
-            "priceCategory": "Per Group",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": ""
-          },
-          "nariComments": [
-            {
-              "package": "The Sahara Loop",
-              "note": "Use Prod",
-              "prodName": "Todra Gorge Visit",
-              "prodPc": "Per Group"
-            }
-          ]
         },
         {
           "id": "P1::train ticket  1st class",
@@ -1229,7 +869,7 @@ window.ISSUE_DATA = {
       "workbook": "pricing",
       "help": "On package and ST, no exact Prod Item, but a close name exists. Yes = rename ST to the selected Prod name. No = treat as brand new; create from ST.",
       "choice": "fuzzy-service",
-      "count": 11,
+      "count": 8,
       "issues": [
         {
           "id": "P2::camp la caravane",
@@ -1298,78 +938,6 @@ window.ISSUE_DATA = {
             "Service exists in Kaptio.Estimated rates 20% added to 2026 Rates"
           ],
           "stCommentImport": "Service already in Kaptio with sames rates for IG and FIT for 2026"
-        },
-        {
-          "id": "P2::farewell dinner marrakech - el fassia restaurant",
-          "service": "Farewell Dinner Marrakech - El Fassia Restaurant",
-          "packages": [
-            "South Morocco with Agafay"
-          ],
-          "action": "If the fuzzy Prod match is valid, rename the ST service/PC to the Prod name. If not, mark it as a brand-new service.",
-          "also": "",
-          "fields": {
-            "TM package": "South Morocco with Agafay",
-            "ST supplier": "DMC Morocco - Cash Paid Services",
-            "Prod exists": "No",
-            "Package PCs": "Per Person",
-            "ST PCs": "Per Crew; Per Person",
-            "ST PCs missing on Prod": "Per Crew; Per Person",
-            "Active price": "No",
-            "Price kind": "Not on Prod",
-            "Gap": "Not on Prod",
-            "Template location": "Marrakech",
-            "Template type": "Meal"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Farewell Dinner",
-              "score": 92.0
-            },
-            {
-              "from": "",
-              "value": "Farewell Dinner at Restaurant",
-              "score": 68.0
-            }
-          ],
-          "fuzzyPc": [
-            {
-              "from": "Per Crew",
-              "value": "Dinner (Crew)",
-              "score": 58.0
-            }
-          ],
-          "pcMap": [],
-          "stSupplier": "DMC Morocco - Cash Paid Services",
-          "prodSupplier": "",
-          "stLocation": "Marrakech",
-          "prodLocation": "",
-          "stType": "Meal",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Farewell Dinner Marrakech - El Fassia Restaurant",
-            "location": "Marrakech",
-            "businessUnit": "",
-            "serviceType": "Meal",
-            "priceCategory": "Per Person",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "DMC Morocco - Cash Paid Services",
-            "comment": "Service already exist"
-          },
-          "stComments": [
-            "Service already exist"
-          ],
-          "stCommentImport": "Service already exist"
         },
         {
           "id": "P2::hotel caspien",
@@ -1505,20 +1073,19 @@ window.ISSUE_DATA = {
             "The Imperial Table"
           ],
           "action": "If the fuzzy Prod match is valid, rename the ST service/PC to the Prod name. If not, mark it as a brand-new service.",
-          "also": "Also listed in P11",
+          "also": "",
           "fields": {
             "TM package": "The Imperial Table",
             "ST supplier": "DMC Morocco - Cash Paid Services",
             "Prod exists": "No",
-            "Package PCs": "N/A",
+            "Package PCs": "Per Person; Per crew",
             "ST PCs": "Per Crew; Per Person",
             "ST PCs missing on Prod": "Per Crew; Per Person",
             "Active price": "No",
             "Price kind": "Not on Prod",
             "Gap": "Not on Prod",
             "Template location": "Moulday Idriss",
-            "Template type": "Activity",
-            "Also listed in": "Also listed in P11"
+            "Template type": "Activity"
           },
           "fuzzyService": [
             {
@@ -1546,7 +1113,7 @@ window.ISSUE_DATA = {
             "location": "Moulday Idriss",
             "businessUnit": "",
             "serviceType": "Activity",
-            "priceCategory": "N/A",
+            "priceCategory": "Per Person; Per crew",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -1628,8 +1195,7 @@ window.ISSUE_DATA = {
           "packages": [
             "Atlas Discovery",
             "CAS to MAR - Train",
-            "MAR to CAS - Train",
-            "South Morocco with Agafay"
+            "MAR to CAS - Train"
           ],
           "action": "If the fuzzy Prod match is valid, rename the ST service/PC to the Prod name. If not, mark it as a brand-new service.",
           "also": "",
@@ -1691,73 +1257,6 @@ window.ISSUE_DATA = {
             "Service already exists in Kaptio with same rates for FIT/Group Series for 2027"
           ],
           "stCommentImport": "Service already exists in Kaptio with same rates for FIT/Group Series for 2027"
-        },
-        {
-          "id": "P2::riad chbanate",
-          "service": "Riad Chbanate",
-          "packages": [
-            "Essaouira Extention",
-            "South Morocco with Agafay"
-          ],
-          "action": "If the fuzzy Prod match is valid, rename the ST service/PC to the Prod name. If not, mark it as a brand-new service.",
-          "also": "",
-          "fields": {
-            "TM package": "Essaouira Extention",
-            "ST supplier": "2 Ciels Luxury Boutique",
-            "Prod exists": "No",
-            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
-            "ST PCs": "City Tax PP; Double - Suite Confort; Double - Suite Panoramic; Double - Suite Romantic; Double For Single  - Suite Confort; Double For Single  - Suite Panoramic; Double For Single  - Suite Romantic; Leader Room Single - Standard; Twin - Suite Confoort; Twin - Suite Panoramic; Twin - Suite Romantic",
-            "ST PCs missing on Prod": "City Tax PP; Double - Suite Confort; Double - Suite Panoramic; Double - Suite Romantic; Double For Single  - Suite Confort; Double For Single  - Suite Panoramic; Double For Single  - Suite Romantic; Leader Room Single - Standard; Twin - Suite Confoort; Twin - Suite Panoramic; Twin - Suite Romantic",
-            "Active price": "No",
-            "Price kind": "Not on Prod",
-            "Gap": "Not on Prod",
-            "Template location": "Essaouira",
-            "Template type": "Accommodation"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Riad Chbanate-Standard",
-              "score": 92.0
-            },
-            {
-              "from": "",
-              "value": "Riad Chbanate HB",
-              "score": 92.0
-            }
-          ],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "2 Ciels Luxury Boutique",
-          "prodSupplier": "",
-          "stLocation": "Essaouira",
-          "prodLocation": "",
-          "stType": "Accommodation",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Riad Chbanate",
-            "location": "Essaouira",
-            "businessUnit": "",
-            "serviceType": "Accommodation",
-            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "2 Ciels Luxury Boutique",
-            "comment": "Service Already Exist"
-          },
-          "stComments": [
-            "Service Already Exist"
-          ],
-          "stCommentImport": "Service Already Exist"
         },
         {
           "id": "P2::riad jnane imlil hb",
@@ -1832,7 +1331,7 @@ window.ISSUE_DATA = {
             "TM package": "The Imperial Table",
             "ST supplier": "Château Roslane Boutique Hotel & Spa",
             "Prod exists": "No",
-            "Package PCs": "Per Person",
+            "Package PCs": "Per Crew; Per Person",
             "ST PCs": "Per Crew; Per Person",
             "ST PCs missing on Prod": "Per Crew; Per Person",
             "Active price": "No",
@@ -1867,7 +1366,7 @@ window.ISSUE_DATA = {
             "location": "Chatteau Roslane",
             "businessUnit": "",
             "serviceType": "Meal",
-            "priceCategory": "Per Person",
+            "priceCategory": "Per Crew; Per Person",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -1881,68 +1380,6 @@ window.ISSUE_DATA = {
             "Service does not exist in Kaptio - Menu classique only"
           ],
           "stCommentImport": "Service does not exist in Kaptio - Menu classique + Package Dégustation Premium"
-        },
-        {
-          "id": "P2::wine tasting & lunch at val d'argan",
-          "service": "Wine Tasting & Lunch at Val d'Argan",
-          "packages": [
-            "South Morocco with Agafay"
-          ],
-          "action": "If the fuzzy Prod match is valid, rename the ST service/PC to the Prod name. If not, mark it as a brand-new service.",
-          "also": "Also listed in P6",
-          "fields": {
-            "TM package": "South Morocco with Agafay",
-            "ST supplier": "LES DOMAINES DU VAL D'ARGAN",
-            "Prod exists": "No",
-            "Package PCs": "Per Person",
-            "ST PCs": "Formule Dejeuner 1; Formule Dejeuner 2; Formule Dejeuner 3",
-            "ST PCs missing on Prod": "Formule Dejeuner 1; Formule Dejeuner 2; Formule Dejeuner 3",
-            "Active price": "No",
-            "Price kind": "Not on Prod",
-            "Gap": "Not on Prod",
-            "Template location": "Essaouira",
-            "Template type": "Meal",
-            "Also listed in": "Also listed in P6"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Wine Tasting",
-              "score": 92.0
-            }
-          ],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "LES DOMAINES DU VAL D'ARGAN",
-          "prodSupplier": "",
-          "stLocation": "Essaouira",
-          "prodLocation": "",
-          "stType": "Meal",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Wine Tasting & Lunch at Val d'Argan",
-            "location": "Essaouira",
-            "businessUnit": "",
-            "serviceType": "Meal",
-            "priceCategory": "Per Person",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "LES DOMAINES DU VAL D'ARGAN",
-            "comment": "Service does not exist in Kaptio"
-          },
-          "stComments": [
-            "Service does not exist in Kaptio"
-          ],
-          "stCommentImport": "Service does not exist in Kaptio"
         }
       ]
     },
@@ -1953,7 +1390,7 @@ window.ISSUE_DATA = {
       "workbook": "pricing",
       "help": "On a package and on Prod, but pricing is missing, inactive, or missing 2027. Yes = insert the ST price (or fill prices if ST has none). No = keep the Prod price.",
       "choice": "price-st",
-      "count": 153,
+      "count": 157,
       "issues": [
         {
           "id": "P4::10 days xmfp private transfer",
@@ -2731,36 +2168,15 @@ window.ISSUE_DATA = {
             "Prod Name": "Azawad Luxury Desert Camp - HB",
             "Prod Id": "a1HVk0000028Zc9MAE",
             "Package PCs": "Double - Tent; Leader Single - Tent; Single - Tent; Twin - Tent",
-            "ST PCs missing on Prod": "Camel Ride; Double Room; Leader Single Room; Single Room; Twin Room",
+            "ST PCs missing on Prod": "Camel Ride",
             "Active price": "Yes",
             "Price kind": "Both",
             "Gap": "OK — FIT and Group Tour",
-            "Prod PCs priced": "Single - Tent 1180.0 MAD [All Group Series]; Double - Tent 1620.0 MAD [All Group Series]; Twin - Tent 1620.0 MAD [All Group Series]; Triple- Tent 2060.0 MAD [All Group Series]; Quadruple- Tent 2500.0 MAD [All Group Series]; Leader Single - Tent 1180.0 MAD [All Group Series]; Single - Tent 1475.0 MAD [FIT]; Double - Tent 2025.0 MAD [FIT]; Twin - Tent 2025.0 MAD [FIT]; Triple- Tent 2575.0 MAD [FIT]; Quadruple- Tent 3125.0 MAD [FIT]; Leader Single - Tent 1475.0 MAD [FIT]; (no PC) 150.0 MAD [FIT]; (no PC) 150.0 MAD [All Group Series]; Single - Tent 980.0 MAD [All Group Series]; Double - Tent 1420.0 MAD [All Group Series]; Twin - Tent 1420.0 MAD [All Group Series]; Triple- Tent 1860.0 MAD [All Group Series]; Quadruple- Tent 2300.0 MAD [All Group Series]; Leader Single - Tent 980.0 MAD [All Group Series]",
+            "Prod PCs priced": "Single - Tent 1180.0 MAD [All Group Series]; Double - Tent 1620.0 MAD [All Group Series]; Twin - Tent 1620.0 MAD [All Group Series]; Triple- Tent 2060.0 MAD [All Group Series]; Quadruple- Tent 2500.0 MAD [All Group Series]; Leader Single - Tent 1180.0 MAD [All Group Series]; Single - Tent 1475.0 MAD [FIT]; Double - Tent 2025.0 MAD [FIT]; Twin - Tent 2025.0 MAD [FIT]; Triple- Tent 2575.0 MAD [FIT]; Quadruple- Tent 3125.0 MAD [FIT]; Leader Single - Tent 1475.0 MAD [FIT]; (no PC) 150.0 MAD [FIT]; (no PC) 150.0 MAD [All Group Series]; (no PC) 350.0 MAD [FIT]; (no PC) 350.0 MAD [All Group Series]; Single - Tent 980.0 MAD [All Group Series]; Double - Tent 1420.0 MAD [All Group Series]; Twin - Tent 1420.0 MAD [All Group Series]; Triple- Tent 1860.0 MAD [All Group Series]; Quadruple- Tent 2300.0 MAD [All Group Series]; Leader Single - Tent 980.0 MAD [All Group Series]",
             "Also listed in": "Also listed in P6"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Tent",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Single - Tent",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Tent",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Tent",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -2774,19 +2190,24 @@ window.ISSUE_DATA = {
           "existingPcs": [],
           "priceCompare": [
             {
-              "pc": "(Prod)",
+              "pc": "Double - Tent",
               "st": "—",
-              "prod": "Single - Tent 1180.0 MAD [All Group Series]"
+              "prod": "1620.0 MAD [All Group Series]; 2025.0 MAD [FIT]; 1420.0 MAD [All Group Series]"
             },
             {
-              "pc": "(Prod)",
+              "pc": "Leader Single - Tent",
               "st": "—",
-              "prod": "Double - Tent 1620.0 MAD [All Group Series]"
+              "prod": "1180.0 MAD [All Group Series]; 1475.0 MAD [FIT]; 980.0 MAD [All Group Series]"
             },
             {
-              "pc": "(Prod)",
+              "pc": "Single - Tent",
               "st": "—",
-              "prod": "Twin - Tent 1620.0 MAD [All Group Series]"
+              "prod": "1180.0 MAD [All Group Series]; 1475.0 MAD [FIT]; 980.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "Twin - Tent",
+              "st": "—",
+              "prod": "1620.0 MAD [All Group Series]; 2025.0 MAD [FIT]; 1420.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -2801,37 +2222,12 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Leader Single - Tent 1180.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Single - Tent 1475.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Double - Tent 2025.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Twin - Tent 2025.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
               "prod": "Triple- Tent 2575.0 MAD [FIT]"
             },
             {
               "pc": "(Prod)",
               "st": "—",
               "prod": "Quadruple- Tent 3125.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Leader Single - Tent 1475.0 MAD [FIT]"
             },
             {
               "pc": "(Prod)",
@@ -2846,17 +2242,12 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Single - Tent 980.0 MAD [All Group Series]"
+              "prod": "(no PC) 350.0 MAD [FIT]"
             },
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Double - Tent 1420.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Twin - Tent 1420.0 MAD [All Group Series]"
+              "prod": "(no PC) 350.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -2867,11 +2258,6 @@ window.ISSUE_DATA = {
               "pc": "(Prod)",
               "st": "—",
               "prod": "Quadruple- Tent 2300.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Leader Single - Tent 980.0 MAD [All Group Series]"
             }
           ],
           "stPriceDates": "",
@@ -3006,7 +2392,7 @@ window.ISSUE_DATA = {
             "Active price": "Yes",
             "Price kind": "Both",
             "Gap": "OK — FIT and Group Tour",
-            "Prod PCs priced": "Leader Tent Single (with Shared Facilities) 0.0 MAD [FIT]; Multishare - Tent (with Shared Facilities) 325.0 MAD [FIT]; Leader Tent Twin (with Shared Facilities) 0.0 MAD [FIT]; (no PC) 0.0 MAD [FIT]; (no PC) 0.0 MAD [All Group Series]; Leader Tent Single (with Shared Facilities) 0.0 MAD [All Group Series]; Multishare - Tent (with Shared Facilities) 250.0 MAD [All Group Series]; Single - Deluxe Signature Tent 700.0 MAD [All Group Series]; Twin - Deluxe Signature Tent 1000.0 MAD [All Group Series]; Double - Deluxe Signature Tent 1000.0 MAD [All Group Series]; Leader Tent Twin (with Shared Facilities) 0.0 MAD [All Group Series]; Multishare - Tent (with Shared Facilities) 260.0 MAD [All Group Series]",
+            "Prod PCs priced": "Leader Tent Single (with Shared Facilities) 0.0 MAD [FIT]; Multishare - Tent (with Shared Facilities) 325.0 MAD [FIT]; Leader Tent Twin (with Shared Facilities) 0.0 MAD [FIT]; (no PC) 0.0 MAD [FIT]; (no PC) 0.0 MAD [All Group Series]; (no PC) 350.0 MAD [FIT]; (no PC) 350.0 MAD [All Group Series]; Leader Tent Single (with Shared Facilities) 0.0 MAD [All Group Series]; Multishare - Tent (with Shared Facilities) 250.0 MAD [All Group Series]; Single - Deluxe Signature Tent 700.0 MAD [All Group Series]; Twin - Deluxe Signature Tent 1000.0 MAD [All Group Series]; Double - Deluxe Signature Tent 1000.0 MAD [All Group Series]; Leader Tent Twin (with Shared Facilities) 0.0 MAD [All Group Series]; Multishare - Tent (with Shared Facilities) 260.0 MAD [All Group Series]",
             "Also listed in": "Also listed in P6"
           },
           "fuzzyService": [],
@@ -3047,6 +2433,16 @@ window.ISSUE_DATA = {
               "pc": "(Prod)",
               "st": "—",
               "prod": "(no PC) 0.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "(no PC) 350.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "(no PC) 350.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -4669,48 +4065,29 @@ window.ISSUE_DATA = {
           }
         },
         {
-          "id": "P4::day trip to khamlia 4x4 excursion",
-          "service": "Day Trip to Khamlia 4x4 Excursion",
+          "id": "P4::dinner at a restaurant casablanca",
+          "service": "Dinner at a Restaurant Casablanca",
           "packages": [
-            "Sahara Crossing"
+            "SGA XMPE",
+            "SGA XMPM"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
-          "also": "",
+          "also": "Also listed in P6",
           "fields": {
-            "TM package": "Sahara Crossing",
+            "TM package": "SGA XMPE",
             "Prod exists": "Yes",
-            "Prod Name": "Day Trip to Khamlia 4x4 Excursion",
-            "Prod Id": "a1HVk000002L1KvMAK",
-            "Package PCs": "Per Group (Max 11); Per Group (Max 13); Per Group (Max 3); Per Group (Max 7)",
-            "ST PCs missing on Prod": "Per Group (Max 11); Per Group (Max 13); Per Group (Max 3); Per Group (Max 7)",
+            "Prod Name": "Dinner at a Restaurant Casablanca",
+            "Prod Id": "a1HVk000000aBsSMAU",
+            "Package PCs": "Dinner; Dinner (Crew)",
+            "ST PCs missing on Prod": "Dinner",
             "Active price": "Yes",
             "Price kind": "Both",
             "Gap": "OK — FIT and Group Tour",
-            "Prod PCs priced": "Per Group (Max 4) 1000.0 MAD [FIT]; Per Group (Max 4) 1000.0 MAD [All Group Series]"
+            "Prod PCs priced": "Per Person 400.0 MAD [FIT]; Per Crew 0.0 MAD [FIT]; Per Person 200.0 MAD [All Group Series]; Per Crew 200.0 MAD [All Group Series]; Per Person 400.0 MAD [All Group Series]; Per Crew 0.0 MAD [All Group Series]",
+            "Also listed in": "Also listed in P6"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Group (Max 11)",
-              "value": "Per Group (Max",
-              "score": 92.0
-            },
-            {
-              "from": "Per Group (Max 13)",
-              "value": "Per Group (Max",
-              "score": 92.0
-            },
-            {
-              "from": "Per Group (Max 3)",
-              "value": "Per Group (Max",
-              "score": 92.0
-            },
-            {
-              "from": "Per Group (Max 7)",
-              "value": "Per Group (Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -4720,27 +4097,47 @@ window.ISSUE_DATA = {
           "prodType": "",
           "saTemplateName": "",
           "prodAgreement": "",
-          "prodId": "a1HVk000002L1KvMAK",
+          "prodId": "a1HVk000000aBsSMAU",
           "existingPcs": [],
           "priceCompare": [
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Per Group (Max 4) 1000.0 MAD [FIT]"
+              "prod": "Per Person 400.0 MAD [FIT]"
             },
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Per Group (Max 4) 1000.0 MAD [All Group Series]"
+              "prod": "Per Crew 0.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Per Person 200.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Per Crew 200.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Per Person 400.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Per Crew 0.0 MAD [All Group Series]"
             }
           ],
           "stPriceDates": "",
           "formDefaults": {
-            "name": "Day Trip to Khamlia 4x4 Excursion",
+            "name": "Dinner at a Restaurant Casablanca",
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Per Group (Max 11); Per Group (Max 13); Per Group (Max 3); Per Group (Max 7)",
+            "priceCategory": "Dinner; Dinner (Crew)",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -4811,6 +4208,108 @@ window.ISSUE_DATA = {
             "supplierName": "",
             "comment": ""
           }
+        },
+        {
+          "id": "P4::domaine de la roseraie resort and spa hb",
+          "service": "Domaine de la Roseraie Resort and Spa HB",
+          "packages": [
+            "South Morocco with Agafay",
+            "The Sahara Loop"
+          ],
+          "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
+          "also": "Also listed in P6",
+          "fields": {
+            "TM package": "South Morocco with Agafay",
+            "Prod exists": "Yes",
+            "Prod Name": "Domaine de la Roseraie Resort and Spa HB",
+            "Prod Id": "a1HSo00000Bz1QfMAJ",
+            "Package PCs": "City Tax; Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "ST PCs missing on Prod": "City Tax; Leader Room Single - Standard",
+            "Active price": "Yes",
+            "Price kind": "Both",
+            "Gap": "OK — FIT and Group Tour",
+            "Prod PCs priced": "Twin - Standard Room 2700.0 MAD [All Group Series]; Double - Standard Room 2700.0 MAD [All Group Series]; Single - Standard Room 2300.0 MAD [All Group Series]; Leader Single Room - Standard 2300.0 MAD [All Group Series]; (no PC) 18.0 MAD [All Group Series]; Twin - Standard Room 3375.0 MAD [FIT]; Double - Standard Room 3375.0 MAD [FIT]; Single - Standard Room 2875.0 MAD [FIT]; Leader Single Room - Standard 2875.0 MAD [FIT]; (no PC) 18.0 MAD [FIT]",
+            "Also listed in": "Also listed in P6"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [
+            {
+              "from": "Leader Room Single - Standard",
+              "value": "Leader Single Room - Standard",
+              "score": 99.0
+            }
+          ],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000Bz1QfMAJ",
+          "existingPcs": [],
+          "priceCompare": [
+            {
+              "pc": "Double - Standard Room",
+              "st": "—",
+              "prod": "2700.0 MAD [All Group Series]; 3375.0 MAD [FIT]"
+            },
+            {
+              "pc": "Single - Standard Room",
+              "st": "—",
+              "prod": "2300.0 MAD [All Group Series]; 2875.0 MAD [FIT]"
+            },
+            {
+              "pc": "Twin - Standard Room",
+              "st": "—",
+              "prod": "2700.0 MAD [All Group Series]; 3375.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Leader Single Room - Standard 2300.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "(no PC) 18.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Leader Single Room - Standard 2875.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "(no PC) 18.0 MAD [FIT]"
+            }
+          ],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Domaine de la Roseraie Resort and Spa HB",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "City Tax; Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          },
+          "nariComments": [
+            {
+              "package": "The Sahara Loop",
+              "note": "Use Prod",
+              "prodName": "Domaine de la Roseraie Resort and Spa HB",
+              "prodPc": "Twin - Standard Room"
+            }
+          ]
         },
         {
           "id": "P4::emeraude luxury camp & tents hb",
@@ -4960,6 +4459,84 @@ window.ISSUE_DATA = {
           }
         },
         {
+          "id": "P4::essaouira to marrakech transfer",
+          "service": "Essaouira to Marrakech Transfer",
+          "packages": [
+            "Essaouira Extension"
+          ],
+          "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
+          "also": "Also listed in P9",
+          "fields": {
+            "TM package": "Essaouira Extension",
+            "Prod exists": "Yes",
+            "Prod Name": "Essaouira to Marrakech Transfer",
+            "Prod Id": "a1HSo00000Bz4mjMAB",
+            "Package PCs": "Per Unit (Max 14); Per Unit (Max 17); Per Unit (Max 27); Per Unit (Max 8)",
+            "ST PCs missing on Prod": "Per Unit (Max 27)",
+            "Active price": "Yes",
+            "Price kind": "FIT",
+            "Gap": "FIT only",
+            "Prod PCs priced": "Per Unit (Max 8) 1000.0 MAD [FIT]; Per Unit (Max 14) 1200.0 MAD [FIT]; Per Unit (Max 17) 1300.0 MAD [FIT]; Per Unit (Max 30) 3000.0 MAD [FIT]",
+            "Also listed in": "Also listed in P9"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [
+            {
+              "from": "Per Unit (Max 27)",
+              "value": "Per Unit (Max",
+              "score": 92.0
+            }
+          ],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000Bz4mjMAB",
+          "existingPcs": [],
+          "priceCompare": [
+            {
+              "pc": "Per Unit (Max 14)",
+              "st": "—",
+              "prod": "1200.0 MAD [FIT]"
+            },
+            {
+              "pc": "Per Unit (Max 17)",
+              "st": "—",
+              "prod": "1300.0 MAD [FIT]"
+            },
+            {
+              "pc": "Per Unit (Max 8)",
+              "st": "—",
+              "prod": "1000.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Per Unit (Max 30) 3000.0 MAD [FIT]"
+            }
+          ],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Essaouira to Marrakech Transfer",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "Per Unit (Max 14); Per Unit (Max 17); Per Unit (Max 27); Per Unit (Max 8)",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          }
+        },
+        {
           "id": "P4::etoile filante d'or hb",
           "service": "Etoile Filante D'or HB",
           "packages": [
@@ -5062,9 +4639,19 @@ window.ISSUE_DATA = {
               "prod": "—"
             },
             {
-              "pc": "Triple - Standard Room",
+              "pc": "Double - Standard Room",
               "st": "—",
-              "prod": "580.0 MAD [FIT]; 495.0 MAD [All Group Series]; 580.0 MAD [All Group Series]"
+              "prod": "380.0 MAD [FIT]; 330.0 MAD [All Group Series]; 380.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "Leader Room Single - Standard",
+              "st": "—",
+              "prod": "0.0 MAD [FIT]; 0.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "Single - Standard Room",
+              "st": "—",
+              "prod": "300.0 MAD [FIT]; 300.0 MAD [All Group Series]"
             },
             {
               "pc": "Twin - Standard Room",
@@ -5074,37 +4661,17 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Double - Standard Room 380.0 MAD [FIT]"
+              "prod": "Triple - Standard Room 580.0 MAD [FIT]"
             },
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Single - Standard Room 300.0 MAD [FIT]"
+              "prod": "Triple - Standard Room 495.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Leader Room Single - Standard 0.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Double - Standard Room 330.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Single - Standard Room 300.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Leader Room Single - Standard 0.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Double - Standard Room 380.0 MAD [All Group Series]"
+              "prod": "Triple - Standard Room 580.0 MAD [All Group Series]"
             }
           ],
           "stPriceDates": "1/1/2027  -  31/12/2027; 1/5/2025  -  31/12/2026",
@@ -6054,7 +5621,7 @@ window.ISSUE_DATA = {
             "SGA XMPX"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
-          "also": "Also listed in P6",
+          "also": "",
           "fields": {
             "TM package": "SGA XMPX",
             "Prod exists": "Yes",
@@ -6065,8 +5632,7 @@ window.ISSUE_DATA = {
             "Active price": "Yes",
             "Price kind": "Group Tour",
             "Gap": "Group Tour only",
-            "Prod PCs priced": "Twin - Standard Room 1100.0 MAD [All Group Series]; Single - Standard Room 1050.0 MAD [All Group Series]; Double - Standard Room 1100.0 MAD [All Group Series]; Double for Single Use 1050.0 MAD [All Group Series]; Leader Room Single - Standard Max 6 0.0 MAD [All Group Series]; Leader Room Single - Standard Max 6 525.0 MAD [All Group Series]; Double - Standard Room 1250.0 MAD [All Group Series]; Twin - Standard Room 1250.0 MAD [All Group Series]; Double for Single Use 1125.0 MAD [All Group Series]; Single - Standard Room 1125.0 MAD [All Group Series]; Leader Room Single - Standard Max 16 (Cloned) 0.0 MAD [All Group Series]; Double for Single Use 1150.0 MAD [All Group Series]; Single - Standard Room 1150.0 MAD [All Group Series]",
-            "Also listed in": "Also listed in P6"
+            "Prod PCs priced": "Twin - Standard Room 1100.0 MAD [All Group Series]; Single - Standard Room 1050.0 MAD [All Group Series]; Double - Standard Room 1100.0 MAD [All Group Series]; Double for Single Use 1050.0 MAD [All Group Series]; Leader Room Single - Standard Max 6 0.0 MAD [All Group Series]; Leader Room Single - Standard Max 6 525.0 MAD [All Group Series]; Double - Standard Room 1250.0 MAD [All Group Series]; Twin - Standard Room 1250.0 MAD [All Group Series]; Double for Single Use 1125.0 MAD [All Group Series]; Single - Standard Room 1125.0 MAD [All Group Series]; Leader Room Single - Standard Max 16 0.0 MAD [All Group Series]; Double for Single Use 1150.0 MAD [All Group Series]; Single - Standard Room 1150.0 MAD [All Group Series]; Leader Room Single - Standard (More than 3 rooms) 0.0 MAD [All Group Series]; Leader Room Single - Standard (Less than 3 rooms) 525.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
           "fuzzyPc": [
@@ -6156,7 +5722,7 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Leader Room Single - Standard Max 16 (Cloned) 0.0 MAD [All Group Series]"
+              "prod": "Leader Room Single - Standard Max 16 0.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -6167,6 +5733,16 @@ window.ISSUE_DATA = {
               "pc": "(Prod)",
               "st": "—",
               "prod": "Single - Standard Room 1150.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Leader Room Single - Standard (More than 3 rooms) 0.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Leader Room Single - Standard (Less than 3 rooms) 525.0 MAD [All Group Series]"
             }
           ],
           "stPriceDates": "",
@@ -6700,7 +6276,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Hotel Grand Plaza",
             "Prod Id": "a1HVk000000aBpEMAU",
-            "Package PCs": "Double - Standard Room; Double - Superior; Leader Room Single - Standard; Single - Standard Room; Single - Superior; Twin - Superior",
+            "Package PCs": "Double - Deluxe; Double - Superior; Leader Room Single - Standard; Single - Deluxe; Single - Superior; Twin - Deluxe; Twin - Superior",
             "ST PCs": "City Tax; Double - Deluxe; Double - Superior; Double Pool View; Leader Single Room; Single - Deluxe; Single - Superior; Single Pool View; Triple - Deluxe; Triple - Superior; Triple Pool View; Twin - Deluxe; Twin - Superior; Twin Pool View; Twin Room (Family)",
             "ST PCs missing on Prod": "City Tax; Leader Single Room",
             "Active price": "Yes",
@@ -6806,19 +6382,9 @@ window.ISSUE_DATA = {
               "prod": "1307.5 MAD [FIT]; 920.303 MAD [All Group Series]"
             },
             {
-              "pc": "Double - Standard Room",
-              "st": "—",
-              "prod": "800.0 MAD [All Group Series]; 913.0 MAD [All Group Series]; 880.0 MAD [All Group Series]"
-            },
-            {
               "pc": "Leader Room Single - Standard",
               "st": "—",
               "prod": "500.0 MAD [FIT]; 690.0 MAD [All Group Series]; 350.0 MAD [All Group Series]; 759.0 MAD [All Group Series]; 400.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Single - Standard Room",
-              "st": "—",
-              "prod": "690.0 MAD [All Group Series]; 776.5 MAD [All Group Series]; 759.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -6834,6 +6400,16 @@ window.ISSUE_DATA = {
               "pc": "(Prod)",
               "st": "—",
               "prod": "Twin - Standard Room 800.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Single - Standard Room 690.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Double - Standard Room 800.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -6858,6 +6434,16 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
+              "prod": "Single - Standard Room 776.5 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Double - Standard Room 913.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
               "prod": "Triple - Standard Room 1369.5 MAD [All Group Series]"
             },
             {
@@ -6869,6 +6455,16 @@ window.ISSUE_DATA = {
               "pc": "(Prod)",
               "st": "—",
               "prod": "Twin - Standard Room 880.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Single - Standard Room 759.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Double - Standard Room 880.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -6887,7 +6483,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Double - Standard Room; Double - Superior; Leader Room Single - Standard; Single - Standard Room; Single - Superior; Twin - Superior",
+            "priceCategory": "Double - Deluxe; Double - Superior; Leader Room Single - Standard; Single - Deluxe; Single - Superior; Twin - Deluxe; Twin - Superior",
             "priceSeason": "",
             "priceSeasonDates": "1/1/2026  -  31/12/2026; 1/1/2027  -  31/12/2027",
             "pricelist": "",
@@ -8335,7 +7931,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Hotel Swani",
             "Prod Id": "a1HVk000000aBmkMAE",
-            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
+            "Package PCs": "Double - Standard Room (FIT); Leader Room Single - Standard (FIT); Single - Standard Room (FIT); Twin - Standard Room (FIT)",
             "ST PCs": "Double - Standard Room; Double for Single Use; Leader Room Single - Standard; Sawadee - 2nd Leader Room; Single - Standard Room; Triple - Standard Room; Twin - Standard Rom",
             "ST PCs missing on Prod": "Double - Standard Room; Double for Single Use; Leader Room Single - Standard; Single - Standard Room; Triple - Standard Room; Twin - Standard Rom",
             "Active price": "Yes",
@@ -8394,7 +7990,7 @@ window.ISSUE_DATA = {
             {
               "pc": "Double - Standard Room",
               "st": "380 MAD [FIT] 2026-27 All Year",
-              "prod": "(FIT) 380.0 MAD [All Group Series]"
+              "prod": "—"
             },
             {
               "pc": "Double for Single Use",
@@ -8404,7 +8000,7 @@ window.ISSUE_DATA = {
             {
               "pc": "Leader Room Single - Standard",
               "st": "0 MAD [FIT] 2026-27 All Year",
-              "prod": "(FIT) 0.0 MAD [All Group Series]"
+              "prod": "—"
             },
             {
               "pc": "Sawadee - 2nd Leader Room",
@@ -8414,7 +8010,7 @@ window.ISSUE_DATA = {
             {
               "pc": "Single - Standard Room",
               "st": "279 MAD [FIT] 2026-27 All Year",
-              "prod": "(FIT) 279.0 MAD [All Group Series]"
+              "prod": "—"
             },
             {
               "pc": "Triple - Standard Room",
@@ -8427,9 +8023,24 @@ window.ISSUE_DATA = {
               "prod": "—"
             },
             {
-              "pc": "(Prod)",
+              "pc": "Double - Standard Room (FIT)",
               "st": "—",
-              "prod": "Twin - Standard Room (FIT) 380.0 MAD [All Group Series]"
+              "prod": "380.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "Leader Room Single - Standard (FIT)",
+              "st": "—",
+              "prod": "0.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "Single - Standard Room (FIT)",
+              "st": "—",
+              "prod": "279.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "Twin - Standard Room (FIT)",
+              "st": "—",
+              "prod": "380.0 MAD [All Group Series]"
             }
           ],
           "stPriceDates": "1/1/2026 - 31/12/2027",
@@ -8438,7 +8049,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
+            "priceCategory": "Double - Standard Room (FIT); Leader Room Single - Standard (FIT); Single - Standard Room (FIT); Twin - Standard Room (FIT)",
             "priceSeason": "",
             "priceSeasonDates": "1/1/2026 - 31/12/2027",
             "pricelist": "",
@@ -9607,6 +9218,97 @@ window.ISSUE_DATA = {
               "note": "Use Prod",
               "prodName": "",
               "prodPc": ""
+            }
+          ]
+        },
+        {
+          "id": "P4::kasbah africa hb",
+          "service": "Kasbah Africa HB",
+          "packages": [
+            "South Morocco with Agafay",
+            "The Sahara Loop"
+          ],
+          "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
+          "also": "Also listed in P6",
+          "fields": {
+            "TM package": "South Morocco with Agafay",
+            "Prod exists": "Yes",
+            "Prod Name": "Kasbah Africa HB",
+            "Prod Id": "a1HSo00000Bz1NRMAZ",
+            "Package PCs": "City Tax; Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "ST PCs missing on Prod": "City Tax",
+            "Active price": "Yes",
+            "Price kind": "FIT",
+            "Gap": "FIT only",
+            "Prod PCs priced": "Twin - Standard Room 1250.0 MAD [FIT]; Double - Standard Room 1250.0 MAD [FIT]; Single - Standard Room 1000.0 MAD [FIT]; Leader Room Single - Standard 1000.0 MAD [FIT]; (no PC) 26.0 MAD [FIT]; (no PC) 200.0 MAD [FIT]; Twin - Standard Room 1000.0 MAD [FIT]; Double - Standard Room 1000.0 MAD [FIT]; Single - Standard Room 800.0 MAD [FIT]; Leader Room Single - Standard 800.0 MAD [FIT]",
+            "Also listed in": "Also listed in P6"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000Bz1NRMAZ",
+          "existingPcs": [],
+          "priceCompare": [
+            {
+              "pc": "Double - Standard Room",
+              "st": "—",
+              "prod": "1250.0 MAD [FIT]; 1000.0 MAD [FIT]"
+            },
+            {
+              "pc": "Leader Room Single - Standard",
+              "st": "—",
+              "prod": "1000.0 MAD [FIT]; 800.0 MAD [FIT]"
+            },
+            {
+              "pc": "Single - Standard Room",
+              "st": "—",
+              "prod": "1000.0 MAD [FIT]; 800.0 MAD [FIT]"
+            },
+            {
+              "pc": "Twin - Standard Room",
+              "st": "—",
+              "prod": "1250.0 MAD [FIT]; 1000.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "(no PC) 26.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "(no PC) 200.0 MAD [FIT]"
+            }
+          ],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Kasbah Africa HB",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "City Tax; Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          },
+          "nariComments": [
+            {
+              "package": "The Sahara Loop",
+              "note": "Use Prod",
+              "prodName": "Kasbah Africa HB",
+              "prodPc": "Twin - Standard Room"
             }
           ]
         },
@@ -10912,44 +10614,18 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Ksar Shama HB",
             "Prod Id": "a1HVk0000023jnRMAQ",
-            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
+            "Package PCs": "City Tax; Double - Standard Room; Double for Single use; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
             "ST PCs": "City Tax; Double - Standard Room; Double for Single Use; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
-            "ST PCs missing on Prod": "City Tax; Double - Standard Room; Double for Single Use; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "ST PCs missing on Prod": "City Tax",
             "Active price": "Yes",
             "Price kind": "FIT",
             "Gap": "FIT only",
             "ST prices": "Double - Standard Room 950 MAD [FIT] 2026-27 All Year; Twin - Standard Room 950 MAD [FIT] 2026-27 All Year; Single - Standard Room 750 MAD [FIT] 2026-27 All Year; Double for Single Use 850 MAD [FIT] 2026-27 All Year; Leader Room Single - Standard 750 MAD [FIT] 2026-27 All Year; City Tax 15 MAD [FIT] 2026-27 All Year",
             "ST price dates": "1/1/2026 - 31/12/2027",
-            "Prod PCs priced": "Standard - Single Room 750.0 MAD [FIT]; Standard - Double for Single Use 850.0 MAD [FIT]; Standard - Leader Single Room 750.0 MAD [FIT]; Standard - Double Room 950.0 MAD [FIT]; Standard - Twin Room 950.0 MAD [FIT]; (no PC) 15.0 MAD [FIT]"
+            "Prod PCs priced": "Single - Standard Room 750.0 MAD [FIT]; Double for Single Use 850.0 MAD [FIT]; Leader Room Single - Standard 750.0 MAD [FIT]; Double - Standard Room 950.0 MAD [FIT]; Twin - Standard Room 950.0 MAD [FIT]; (no PC) 15.0 MAD [FIT]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double - Standard Room",
-              "value": "Standard - Double Room",
-              "score": 60.0
-            },
-            {
-              "from": "Double for Single Use",
-              "value": "Standard - Double for Single Use",
-              "score": 92.0
-            },
-            {
-              "from": "Leader Room Single - Standard",
-              "value": "Standard - Single Room",
-              "score": 75.0
-            },
-            {
-              "from": "Single - Standard Room",
-              "value": "Standard - Leader Single Room",
-              "score": 75.0
-            },
-            {
-              "from": "Twin - Standard Room",
-              "value": "Standard - Twin Room",
-              "score": 65.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -10970,52 +10646,27 @@ window.ISSUE_DATA = {
             {
               "pc": "Double - Standard Room",
               "st": "950 MAD [FIT] 2026-27 All Year",
-              "prod": "—"
+              "prod": "950.0 MAD [FIT]"
             },
             {
               "pc": "Double for Single Use",
               "st": "850 MAD [FIT] 2026-27 All Year",
-              "prod": "—"
+              "prod": "850.0 MAD [FIT]"
             },
             {
               "pc": "Leader Room Single - Standard",
               "st": "750 MAD [FIT] 2026-27 All Year",
-              "prod": "—"
+              "prod": "750.0 MAD [FIT]"
             },
             {
               "pc": "Single - Standard Room",
               "st": "750 MAD [FIT] 2026-27 All Year",
-              "prod": "—"
+              "prod": "750.0 MAD [FIT]"
             },
             {
               "pc": "Twin - Standard Room",
               "st": "950 MAD [FIT] 2026-27 All Year",
-              "prod": "—"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Standard - Single Room 750.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Standard - Double for Single Use 850.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Standard - Leader Single Room 750.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Standard - Double Room 950.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Standard - Twin Room 950.0 MAD [FIT]"
+              "prod": "950.0 MAD [FIT]"
             },
             {
               "pc": "(Prod)",
@@ -11029,7 +10680,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
+            "priceCategory": "City Tax; Double - Standard Room; Double for Single use; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
             "priceSeason": "",
             "priceSeasonDates": "1/1/2026 - 31/12/2027",
             "pricelist": "",
@@ -11807,7 +11458,6 @@ window.ISSUE_DATA = {
           "service": "Local Guide Fes Half Day",
           "packages": [
             "C1 Blue North Gateway",
-            "Sahara crossing (Rev)",
             "The Blue North"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
@@ -11887,12 +11537,6 @@ window.ISSUE_DATA = {
               "package": "The Blue North",
               "note": "Use Prod",
               "prodName": "Local Guide Half Day Fes",
-              "prodPc": ""
-            },
-            {
-              "package": "Sahara crossing (Rev)",
-              "note": "Use Prod",
-              "prodName": "",
               "prodPc": ""
             }
           ]
@@ -12042,7 +11686,7 @@ window.ISSUE_DATA = {
           "packages": [
             "Atlantic shore",
             "Atlantic shore (Rev)",
-            "Essaouira Extention",
+            "Essaouira Extension",
             "South Morocco with Agafay",
             "SGA XMPX",
             "SGA XMSC",
@@ -12499,7 +12143,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Local Guide Ouirgane-Half Day",
             "Prod Id": "a1HVk000000aBqMMAU",
-            "Package PCs": "Per Group",
+            "Package PCs": "Per Group Per Day (Non-Banded)",
             "ST PCs": "Per Group; Per crew",
             "ST PCs missing on Prod": "Per Group; Per crew",
             "Active price": "Yes",
@@ -12533,12 +12177,17 @@ window.ISSUE_DATA = {
             {
               "pc": "Per Group",
               "st": "200 MAD [FIT] 2026 All Year; 250 MAD [FIT] 2027 All Year",
-              "prod": "Per Day (Non-Banded) 250.0 MAD [FIT]; Per Day (Non-Banded) 150.0 MAD [All Group Series]; Per Day (Non-Banded) 200.0 MAD [All Group Series]; Per Day (Non-Banded) 250.0 MAD [All Group Series]"
+              "prod": "—"
             },
             {
               "pc": "Per crew",
               "st": "0 MAD [FIT] 2026 All Year; 0 MAD [FIT] 2027 All Year",
               "prod": "—"
+            },
+            {
+              "pc": "Per Group Per Day (Non-Banded)",
+              "st": "—",
+              "prod": "250.0 MAD [FIT]; 150.0 MAD [All Group Series]; 200.0 MAD [All Group Series]; 250.0 MAD [All Group Series]"
             }
           ],
           "stPriceDates": "1/1/2026  -  31/12/2026; 1/1/2027  -  31/12/2027",
@@ -12547,7 +12196,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Per Group",
+            "priceCategory": "Per Group Per Day (Non-Banded)",
             "priceSeason": "",
             "priceSeasonDates": "1/1/2026  -  31/12/2026; 1/1/2027  -  31/12/2027",
             "pricelist": "",
@@ -12581,7 +12230,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Local Guide Site Visit Volubilis",
             "Prod Id": "a1HVk000000aBn5MAE",
-            "Package PCs": "Per Group",
+            "Package PCs": "Per Group Per Day (Banded) Max 20",
             "ST PCs": "Per Group",
             "ST PCs missing on Prod": "Per Group",
             "Active price": "Yes",
@@ -12629,7 +12278,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Per Group",
+            "priceCategory": "Per Group Per Day (Banded) Max 20",
             "priceSeason": "",
             "priceSeasonDates": "1/1/2026  -  31/12/2026; 1/1/2027  -  31/12/2027",
             "pricelist": "",
@@ -13286,7 +12935,7 @@ window.ISSUE_DATA = {
             "Active price": "Yes",
             "Price kind": "Both",
             "Gap": "OK — FIT and Group Tour",
-            "Prod PCs priced": "Deluxe Double 2310.83 MAD [FIT]; Deluxe Twin 2310.83 MAD [FIT]; Deluxe Single 2098.67 MAD [FIT]; Leader Roon Single 625.0 MAD [FIT]; Deluxe Double 1848.67 MAD [All Group Series]; Deluxe Twin 1848.67 MAD [All Group Series]; Deluxe Single 1678.94 MAD [All Group Series]; Leader Roon Single 500.0 MAD [All Group Series]"
+            "Prod PCs priced": "Deluxe Double 2310.83 MAD [FIT]; Deluxe Twin 2310.83 MAD [FIT]; Deluxe Single 2098.67 MAD [FIT]; Leader Room Single - Standard 625.0 MAD [FIT]; Deluxe Double 1848.67 MAD [All Group Series]; Deluxe Twin 1848.67 MAD [All Group Series]; Deluxe Single 1678.94 MAD [All Group Series]; Leader Room Single - Standard 500.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
           "fuzzyPc": [
@@ -13297,7 +12946,7 @@ window.ISSUE_DATA = {
             },
             {
               "from": "Leader Single Room",
-              "value": "Leader Roon Single",
+              "value": "Leader Room Single - Standard",
               "score": 75.0
             },
             {
@@ -13334,11 +12983,6 @@ window.ISSUE_DATA = {
               "prod": "2310.83 MAD [FIT]; 1848.67 MAD [All Group Series]"
             },
             {
-              "pc": "Leader Roon Single",
-              "st": "—",
-              "prod": "625.0 MAD [FIT]; 500.0 MAD [All Group Series]"
-            },
-            {
               "pc": "(Prod)",
               "st": "—",
               "prod": "Deluxe Single 2098.67 MAD [FIT]"
@@ -13346,7 +12990,17 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
+              "prod": "Leader Room Single - Standard 625.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
               "prod": "Deluxe Single 1678.94 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Leader Room Single - Standard 500.0 MAD [All Group Series]"
             }
           ],
           "stPriceDates": "",
@@ -14378,6 +14032,88 @@ window.ISSUE_DATA = {
           }
         },
         {
+          "id": "P4::mhamid to foum zguid via erg chigaga 4x4",
+          "service": "Mhamid to Foum Zguid via Erg Chigaga 4X4",
+          "packages": [
+            "SGA XMSF"
+          ],
+          "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
+          "also": "",
+          "fields": {
+            "TM package": "SGA XMSF",
+            "Prod exists": "Yes",
+            "Prod Name": "Mhamid to Foum Zguid via Erg Chigaga 4X4",
+            "Prod Id": "a1HVk000000aBpSMAU",
+            "Package PCs": "Per Vehicle (Banded) Max 14; Per Vehicle (Banded) Max 17; Per Vehicle (Banded) Max 19; Per Vehicle (Banded) Max 4; Per Vehicle (Banded) Max 9",
+            "ST PCs missing on Prod": "Per Vehicle (Banded)",
+            "Active price": "Yes",
+            "Price kind": "Both",
+            "Gap": "OK — FIT and Group Tour",
+            "Prod PCs priced": "Per Vehicle (Banded) Max 4 1890.0 MAD [FIT]; Per Vehicle (Banded) Max 9 3780.0 MAD [FIT]; Per Vehicle (Banded) Max 14 5670.0 MAD [FIT]; Per Vehicle (Banded) Max 17 7560.0 MAD [FIT]; Per Vehicle (Banded) Max 19 9450.0 MAD [FIT]; Per Vehicle (Banded) Max 4 1890.0 MAD [All Group Series]; Per Vehicle (Banded) Max 9 3780.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 5670.0 MAD [All Group Series]; Per Vehicle (Banded) Max 17 7560.0 MAD [All Group Series]; Per Vehicle (Banded) Max 19 9450.0 MAD [All Group Series]"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [
+            {
+              "from": "Per Vehicle (Banded)",
+              "value": "Per Vehicle (Banded) Max",
+              "score": 92.0
+            }
+          ],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HVk000000aBpSMAU",
+          "existingPcs": [],
+          "priceCompare": [
+            {
+              "pc": "Per Vehicle (Banded) Max 14",
+              "st": "—",
+              "prod": "5670.0 MAD [FIT]; 5670.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "Per Vehicle (Banded) Max 17",
+              "st": "—",
+              "prod": "7560.0 MAD [FIT]; 7560.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "Per Vehicle (Banded) Max 19",
+              "st": "—",
+              "prod": "9450.0 MAD [FIT]; 9450.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "Per Vehicle (Banded) Max 4",
+              "st": "—",
+              "prod": "1890.0 MAD [FIT]; 1890.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "Per Vehicle (Banded) Max 9",
+              "st": "—",
+              "prod": "3780.0 MAD [FIT]; 3780.0 MAD [All Group Series]"
+            }
+          ],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Mhamid to Foum Zguid via Erg Chigaga 4X4",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "Per Vehicle (Banded) Max 14; Per Vehicle (Banded) Max 17; Per Vehicle (Banded) Max 19; Per Vehicle (Banded) Max 4; Per Vehicle (Banded) Max 9",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          }
+        },
+        {
           "id": "P4::mia hotel - fes",
           "service": "Mia Hotel - Fes",
           "packages": [
@@ -14968,12 +14704,12 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Palmeras Y Dunas Luxury Camp - HB",
             "Prod Id": "a1HVk0000023o5ZMAQ",
-            "Package PCs": "Double - Tent (FIT); Leader Single Tent (FIT); Single - Tent (FIT); Twin - Tent (FIT)",
+            "Package PCs": "Double - Tent; Leader Single Tent; Single - Tent; Twin - Tent",
             "ST PCs missing on Prod": "Camel Ride",
             "Active price": "Yes",
             "Price kind": "Both",
             "Gap": "OK — FIT and Group Tour",
-            "Prod PCs priced": "Single - Tent 375.0 MAD [FIT]; Double - Tent 625.0 MAD [FIT]; Twin - Tent 625.0 MAD [FIT]; Double for Single Use - Tent 375.0 MAD [FIT]; Triple - Tent 812.5 MAD [FIT]; Leader Single Tent 0.0 MAD [FIT]; Single - Tent (FIT) 250.0 MAD [All Group Series]; Double - Tent (FIT) 500.0 MAD [All Group Series]; Twin - Tent (FIT) 500.0 MAD [All Group Series]; Double for Single Use - Tent (FIT) 250.0 MAD [All Group Series]; Triple - Tent (FIT) 650.0 MAD [All Group Series]; Leader Single Tent (FIT) 0.0 MAD [All Group Series]; Sawadee - 2nd Leader Room 250.0 MAD [All Group Series]; (no PC) 0.0 MAD [FIT]; (no PC) 0.0 MAD [All Group Series]; Single - Tent 300.0 MAD [All Group Series]; Double - Tent 500.0 MAD [All Group Series]; Twin - Tent 500.0 MAD [All Group Series]; Double for Single Use - Tent 300.0 MAD [All Group Series]; Triple - Tent 650.0 MAD [All Group Series]; Leader Single Tent 0.0 MAD [All Group Series]; Sawadee - 2nd Leader Room 300.0 MAD [All Group Series]",
+            "Prod PCs priced": "Single - Tent 375.0 MAD [FIT]; Double - Tent 625.0 MAD [FIT]; Twin - Tent 625.0 MAD [FIT]; Double for Single Use - Tent 375.0 MAD [FIT]; Triple - Tent 812.5 MAD [FIT]; Leader Single Tent 0.0 MAD [FIT]; Single - Tent (FIT) 250.0 MAD [All Group Series]; Double - Tent (FIT) 500.0 MAD [All Group Series]; Twin - Tent (FIT) 500.0 MAD [All Group Series]; Double for Single Use - Tent (FIT) 250.0 MAD [All Group Series]; Triple - Tent (FIT) 650.0 MAD [All Group Series]; Leader Single Tent (FIT) 0.0 MAD [All Group Series]; Sawadee - 2nd Leader Room 250.0 MAD [All Group Series]; (no PC) 0.0 MAD [FIT]; (no PC) 0.0 MAD [All Group Series]; (no PC) 350.0 MAD [FIT]; (no PC) 350.0 MAD [All Group Series]; Single - Tent 300.0 MAD [All Group Series]; Double - Tent 500.0 MAD [All Group Series]; Twin - Tent 500.0 MAD [All Group Series]; Double for Single Use - Tent 300.0 MAD [All Group Series]; Triple - Tent 650.0 MAD [All Group Series]; Leader Single Tent 0.0 MAD [All Group Series]; Sawadee - 2nd Leader Room 300.0 MAD [All Group Series]",
             "Also listed in": "Also listed in P6"
           },
           "fuzzyService": [],
@@ -14991,39 +14727,24 @@ window.ISSUE_DATA = {
           "existingPcs": [],
           "priceCompare": [
             {
-              "pc": "Double - Tent (FIT)",
+              "pc": "Double - Tent",
               "st": "—",
-              "prod": "500.0 MAD [All Group Series]"
+              "prod": "625.0 MAD [FIT]; (FIT) 500.0 MAD [All Group Series]; 500.0 MAD [All Group Series]"
             },
             {
-              "pc": "Leader Single Tent (FIT)",
+              "pc": "Leader Single Tent",
               "st": "—",
-              "prod": "0.0 MAD [All Group Series]"
+              "prod": "0.0 MAD [FIT]; (FIT) 0.0 MAD [All Group Series]; 0.0 MAD [All Group Series]"
             },
             {
-              "pc": "Single - Tent (FIT)",
+              "pc": "Single - Tent",
               "st": "—",
-              "prod": "250.0 MAD [All Group Series]"
+              "prod": "375.0 MAD [FIT]; (FIT) 250.0 MAD [All Group Series]; 300.0 MAD [All Group Series]"
             },
             {
-              "pc": "Twin - Tent (FIT)",
+              "pc": "Twin - Tent",
               "st": "—",
-              "prod": "500.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Single - Tent 375.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Double - Tent 625.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Twin - Tent 625.0 MAD [FIT]"
+              "prod": "625.0 MAD [FIT]; (FIT) 500.0 MAD [All Group Series]; 500.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -15034,11 +14755,6 @@ window.ISSUE_DATA = {
               "pc": "(Prod)",
               "st": "—",
               "prod": "Triple - Tent 812.5 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Leader Single Tent 0.0 MAD [FIT]"
             },
             {
               "pc": "(Prod)",
@@ -15068,17 +14784,12 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Single - Tent 300.0 MAD [All Group Series]"
+              "prod": "(no PC) 350.0 MAD [FIT]"
             },
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Double - Tent 500.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Twin - Tent 500.0 MAD [All Group Series]"
+              "prod": "(no PC) 350.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -15093,11 +14804,6 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Leader Single Tent 0.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
               "prod": "Sawadee - 2nd Leader Room 300.0 MAD [All Group Series]"
             }
           ],
@@ -15107,7 +14813,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Double - Tent (FIT); Leader Single Tent (FIT); Single - Tent (FIT); Twin - Tent (FIT)",
+            "priceCategory": "Double - Tent; Leader Single Tent; Single - Tent; Twin - Tent",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -15153,6 +14859,8 @@ window.ISSUE_DATA = {
           "id": "P4::pastilla dinner fes",
           "service": "Pastilla Dinner Fes",
           "packages": [
+            "Classic Sahara Crossing (Rev)",
+            "The Imperial Table",
             "SGA XMKC",
             "SGA XMKN",
             "SGA XMPM"
@@ -15160,7 +14868,7 @@ window.ISSUE_DATA = {
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
           "also": "Also listed in P8",
           "fields": {
-            "TM package": "SGA XMKC",
+            "TM package": "Classic Sahara Crossing (Rev)",
             "Prod exists": "Yes",
             "Prod Name": "Pastilla Dinner Fes",
             "Prod Id": "a1HVk000000aBpeMAE",
@@ -15234,7 +14942,15 @@ window.ISSUE_DATA = {
           "stComments": [
             "Service already exist"
           ],
-          "stCommentImport": "Service already exist"
+          "stCommentImport": "Service already exist",
+          "nariComments": [
+            {
+              "package": "Classic Sahara Crossing (Rev)",
+              "note": "Use Prod",
+              "prodName": "",
+              "prodPc": ""
+            }
+          ]
         },
         {
           "id": "P4::private vehicle over 5 days - ouhra",
@@ -15244,6 +14960,7 @@ window.ISSUE_DATA = {
             "Marrakech & the high atlas",
             "Sahara Crossing",
             "Sahara crossing (Rev)",
+            "South Morocco with Agafay",
             "The Sahara Loop"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
@@ -15481,6 +15198,7 @@ window.ISSUE_DATA = {
             "Draa & the deep desert",
             "Marrakech & the high atlas",
             "Sahara Crossing",
+            "South Morocco with Agafay",
             "SGA XMPX"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
@@ -16018,7 +15736,9 @@ window.ISSUE_DATA = {
           "service": "Riad Chbanate HB",
           "packages": [
             "Atlantic shore",
-            "Atlantic shore (Rev)"
+            "Atlantic shore (Rev)",
+            "Essaouira Extension",
+            "South Morocco with Agafay"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
           "also": "Also listed in P6",
@@ -16381,7 +16101,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Riad Ksar Ighnda HB",
             "Prod Id": "a1HVk000000aBwVMAU",
-            "Package PCs": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "Package PCs": "City Tax; Double - Superior Room; Leader Room Single - Standard; Single - Superior Room; Twin - Superior Room",
             "ST PCs": "City Tax; Double - Suite; Double - Superior; Single - Suite; Single - Superior; Twin - Suite; Twin - Superior",
             "ST PCs missing on Prod": "City Tax; Double - Superior; Single - Superior; Twin - Superior",
             "Active price": "Yes",
@@ -16389,7 +16109,7 @@ window.ISSUE_DATA = {
             "Gap": "OK — FIT and Group Tour",
             "ST prices": "Double - Suite 3340 MAD [FIT/Group Series] 2026 All Year; Twin - Suite 3340 MAD [FIT/Group Series] 2026 All Year; Single - Suite 2950 MAD [FIT/Group Series] 2026 All Year; Double - Superior 2710 MAD [FIT/Group Series] 2026 All Year; Twin - Superior 2710 MAD [FIT/Group Series] 2026 All Year; Single - Superior 2320 MAD [FIT/Group Series] 2026 All Year; City Tax 31 MAD [FIT/Group Series] 2026 All Year; Double - Suite 3475 MAD [FIT/Group Series] 2027 All Year; Twin - Suite 3475 MAD [FIT/Group Series] 2027 All Year; Single - Suite 3910 MAD [FIT/Group Series] 2027 All Year; Double - Superior 2790 MAD [FIT/Group Series] 2027 All Year; Twin - Superior 2790 MAD [FIT/Group Series] 2027 All Year; Single - Superior 23355 MAD [FIT/Group Series] 2027 All Year; City Tax 31 MAD [FIT/Group Series] 2027 All Year",
             "ST price dates": "1/1/2026 - 31/12/2026; 1/1/2027 - 31/12/2027",
-            "Prod PCs priced": "Double - Suite 3340.0 MAD [FIT]; Twin - Suite 3340.0 MAD [FIT]; Single - Suite 2950.0 MAD [FIT]; Double - Suite 4343.75 MAD [FIT]; Twin - Suite 4343.75 MAD [FIT]; Single - Suite 4887.5 MAD [FIT]; Double - Suite 3340.0 MAD [All Group Series]; Twin - Suite 3340.0 MAD [All Group Series]; Single - Suite 2950.0 MAD [All Group Series]; Double - Superior Room 2710.0 MAD [All Group Series]; Twin - Superior Room 2710.0 MAD [All Group Series]; (no PC) 31.0 MAD [All Group Series]; Single - Superior Room 2320.0 MAD [All Group Series]; Double - Suite 3475.0 MAD [All Group Series]; Twin - Suite 3475.0 MAD [All Group Series]; Single - Suite 3910.0 MAD [All Group Series]; Double - Superior Room 2790.0 MAD [All Group Series]; Twin - Superior Room 2790.0 MAD [All Group Series]; Single - Superior Room 2355.0 MAD [All Group Series]; Double - Superior Room 2710.0 MAD [FIT]; Twin - Superior Room 2710.0 MAD [FIT]; (no PC) 31.0 MAD [FIT]; Single - Superior Room 2320.0 MAD [FIT]; Leader Single Room - Standard 2943.75 MAD [FIT]; Leader Single Room - Standard 2355.0 MAD [All Group Series]; Single - Superior Room 1300.0 MAD [All Group Series]; Leader Single Room - Standard 1200.0 MAD [All Group Series]; Twin - Deluxe 2005.0 MAD [All Group Series]; Single - Deluxe 1755.0 MAD [All Group Series]; Twin - Suite 2570.0 MAD [All Group Series]; Twin - Superior Room 1550.0 MAD [All Group Series]; Single - Suite 2320.0 MAD [All Group Series]; Double - Deluxe 2005.0 MAD [All Group Series]; Double - Suite 2570.0 MAD [All Group Series]; Double - Superior Room 1550.0 MAD [All Group Series]; (no PC) 22.0 MAD [All Group Series]; (no PC) 250.0 MAD [All Group Series]; (no PC) 200.0 MAD [All Group Series]; Single - Superior Room 1100.0 MAD [All Group Series]; Leader Single Room - Standard 1000.0 MAD [All Group Series]; Twin - Deluxe 1805.0 MAD [All Group Series]; Single - Deluxe 1555.0 MAD [All Group Series]; Twin - Suite 2370.0 MAD [All Group Series]; Twin - Superior Room 1350.0 MAD [All Group Series]; Single - Suite 2120.0 MAD [All Group Series]; Double - Deluxe 1805.0 MAD [All Group Series]; Double - Suite 2370.0 MAD [All Group Series]; Double - Superior Room 1350.0 MAD [All Group Series]; (no PC) 800.0 MAD [All Group Series]; Single - Superior Room 1000.0 MAD [All Group Series]; Leader Single Room - Standard 900.0 MAD [All Group Series]; Twin - Deluxe 1705.0 MAD [All Group Series]; Single - Deluxe 1455.0 MAD [All Group Series]; Twin - Suite 2270.0 MAD [All Group Series]; Twin - Superior Room 1250.0 MAD [All Group Series]; Single - Suite 2020.0 MAD [All Group Series]; Double - Deluxe 1705.0 MAD [All Group Series]; Double - Suite 2270.0 MAD [All Group Series]; Double - Superior Room 1250.0 MAD [All Group Series]; (no PC) 1500.0 MAD [All Group Series]"
+            "Prod PCs priced": "Double - Suite 3340.0 MAD [FIT]; Twin - Suite 3340.0 MAD [FIT]; Single - Suite 2950.0 MAD [FIT]; Double - Suite 4343.75 MAD [FIT]; Twin - Suite 4343.75 MAD [FIT]; Single - Suite 4887.5 MAD [FIT]; Double - Suite 3340.0 MAD [All Group Series]; Twin - Suite 3340.0 MAD [All Group Series]; Single - Suite 2950.0 MAD [All Group Series]; Double - Superior Room 2710.0 MAD [All Group Series]; Twin - Superior Room 2710.0 MAD [All Group Series]; (no PC) 31.0 MAD [All Group Series]; Single - Superior Room 2320.0 MAD [All Group Series]; Double - Suite 3475.0 MAD [All Group Series]; Twin - Suite 3475.0 MAD [All Group Series]; Single - Suite 3910.0 MAD [All Group Series]; Double - Superior Room 2790.0 MAD [All Group Series]; Twin - Superior Room 2790.0 MAD [All Group Series]; Single - Superior Room 2355.0 MAD [All Group Series]; Double - Superior Room 2710.0 MAD [FIT]; Twin - Superior Room 2710.0 MAD [FIT]; (no PC) 31.0 MAD [FIT]; Single - Superior Room 2320.0 MAD [FIT]; Leader Room Single - Standard 2943.75 MAD [FIT]; Leader Room Single - Standard 2355.0 MAD [All Group Series]; Single - Superior Room 1300.0 MAD [All Group Series]; Leader Room Single - Standard 1200.0 MAD [All Group Series]; Twin - Deluxe 2005.0 MAD [All Group Series]; Single - Deluxe 1755.0 MAD [All Group Series]; Twin - Suite 2570.0 MAD [All Group Series]; Twin - Superior Room 1550.0 MAD [All Group Series]; Single - Suite 2320.0 MAD [All Group Series]; Double - Deluxe 2005.0 MAD [All Group Series]; Double - Suite 2570.0 MAD [All Group Series]; Double - Superior Room 1550.0 MAD [All Group Series]; (no PC) 22.0 MAD [All Group Series]; (no PC) 250.0 MAD [All Group Series]; (no PC) 200.0 MAD [All Group Series]; Single - Superior Room 1100.0 MAD [All Group Series]; Leader Room Single - Standard 1000.0 MAD [All Group Series]; Twin - Deluxe 1805.0 MAD [All Group Series]; Single - Deluxe 1555.0 MAD [All Group Series]; Twin - Suite 2370.0 MAD [All Group Series]; Twin - Superior Room 1350.0 MAD [All Group Series]; Single - Suite 2120.0 MAD [All Group Series]; Double - Deluxe 1805.0 MAD [All Group Series]; Double - Suite 2370.0 MAD [All Group Series]; Double - Superior Room 1350.0 MAD [All Group Series]; (no PC) 800.0 MAD [All Group Series]; Single - Superior Room 1000.0 MAD [All Group Series]; Leader Room Single - Standard 900.0 MAD [All Group Series]; Twin - Deluxe 1705.0 MAD [All Group Series]; Single - Deluxe 1455.0 MAD [All Group Series]; Twin - Suite 2270.0 MAD [All Group Series]; Twin - Superior Room 1250.0 MAD [All Group Series]; Single - Suite 2020.0 MAD [All Group Series]; Double - Deluxe 1705.0 MAD [All Group Series]; Double - Suite 2270.0 MAD [All Group Series]; Double - Superior Room 1250.0 MAD [All Group Series]; (no PC) 1500.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
           "fuzzyPc": [
@@ -16434,7 +16154,7 @@ window.ISSUE_DATA = {
             {
               "pc": "Double - Superior",
               "st": "2710 MAD [FIT/Group Series] 2026 All Year; 2790 MAD [FIT/Group Series] 2027 All Year",
-              "prod": "Room 2710.0 MAD [All Group Series]; Room 2790.0 MAD [All Group Series]; Room 2710.0 MAD [FIT]; Room 1550.0 MAD [All Group Series]; Room 1350.0 MAD [All Group Series]; Room 1250.0 MAD [All Group Series]"
+              "prod": "—"
             },
             {
               "pc": "Single - Suite",
@@ -16444,7 +16164,7 @@ window.ISSUE_DATA = {
             {
               "pc": "Single - Superior",
               "st": "2320 MAD [FIT/Group Series] 2026 All Year; 23355 MAD [FIT/Group Series] 2027 All Year",
-              "prod": "Room 2320.0 MAD [All Group Series]; Room 2355.0 MAD [All Group Series]; Room 2320.0 MAD [FIT]; Room 1300.0 MAD [All Group Series]; Room 1100.0 MAD [All Group Series]; Room 1000.0 MAD [All Group Series]"
+              "prod": "—"
             },
             {
               "pc": "Twin - Suite",
@@ -16454,7 +16174,27 @@ window.ISSUE_DATA = {
             {
               "pc": "Twin - Superior",
               "st": "2710 MAD [FIT/Group Series] 2026 All Year; 2790 MAD [FIT/Group Series] 2027 All Year",
-              "prod": "Room 2710.0 MAD [All Group Series]; Room 2790.0 MAD [All Group Series]; Room 2710.0 MAD [FIT]; Room 1550.0 MAD [All Group Series]; Room 1350.0 MAD [All Group Series]; Room 1250.0 MAD [All Group Series]"
+              "prod": "—"
+            },
+            {
+              "pc": "Double - Superior Room",
+              "st": "—",
+              "prod": "2710.0 MAD [All Group Series]; 2790.0 MAD [All Group Series]; 2710.0 MAD [FIT]; 1550.0 MAD [All Group Series]; 1350.0 MAD [All Group Series]; 1250.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "Leader Room Single - Standard",
+              "st": "—",
+              "prod": "2943.75 MAD [FIT]; 2355.0 MAD [All Group Series]; 1200.0 MAD [All Group Series]; 1000.0 MAD [All Group Series]; 900.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "Single - Superior Room",
+              "st": "—",
+              "prod": "2320.0 MAD [All Group Series]; 2355.0 MAD [All Group Series]; 2320.0 MAD [FIT]; 1300.0 MAD [All Group Series]; 1100.0 MAD [All Group Series]; 1000.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "Twin - Superior Room",
+              "st": "—",
+              "prod": "2710.0 MAD [All Group Series]; 2790.0 MAD [All Group Series]; 2710.0 MAD [FIT]; 1550.0 MAD [All Group Series]; 1350.0 MAD [All Group Series]; 1250.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -16465,21 +16205,6 @@ window.ISSUE_DATA = {
               "pc": "(Prod)",
               "st": "—",
               "prod": "(no PC) 31.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Leader Single Room - Standard 2943.75 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Leader Single Room - Standard 2355.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Leader Single Room - Standard 1200.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -16514,11 +16239,6 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Leader Single Room - Standard 1000.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
               "prod": "Twin - Deluxe 1805.0 MAD [All Group Series]"
             },
             {
@@ -16535,11 +16255,6 @@ window.ISSUE_DATA = {
               "pc": "(Prod)",
               "st": "—",
               "prod": "(no PC) 800.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Leader Single Room - Standard 900.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -16568,7 +16283,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "priceCategory": "City Tax; Double - Superior Room; Leader Room Single - Standard; Single - Superior Room; Twin - Superior Room",
             "priceSeason": "",
             "priceSeasonDates": "1/1/2026 - 31/12/2026; 1/1/2027 - 31/12/2027",
             "pricelist": "",
@@ -16598,7 +16313,7 @@ window.ISSUE_DATA = {
               "package": "Marrakech & the high atlas ",
               "note": "Use Prod",
               "prodName": "Riad Ksar Ighnda HB",
-              "prodPc": "Twin - Standard Room"
+              "prodPc": "Twin - Superior Room"
             },
             {
               "package": "Draa & the deep desert",
@@ -17253,7 +16968,7 @@ window.ISSUE_DATA = {
             {
               "pc": "Leader Single Room",
               "st": "0 MAD [FIT/Group series] 2026-27 All Year",
-              "prod": "—"
+              "prod": "- Standard 0.0 MAD [FIT]"
             },
             {
               "pc": "Standard - Double Room",
@@ -17281,24 +16996,19 @@ window.ISSUE_DATA = {
               "prod": "600.0 MAD [FIT]"
             },
             {
-              "pc": "Leader Single Room - Standard",
-              "st": "—",
-              "prod": "0.0 MAD [FIT]"
-            },
-            {
               "pc": "Single - Standard Room",
               "st": "—",
               "prod": "450.0 MAD [FIT]"
             },
             {
-              "pc": "Triple - Standard Room",
-              "st": "—",
-              "prod": "900.0 MAD [FIT]"
-            },
-            {
               "pc": "Twin - Standard Room",
               "st": "—",
               "prod": "600.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Triple - Standard Room 900.0 MAD [FIT]"
             }
           ],
           "stPriceDates": "1/1/2026  -  31/12/2027",
@@ -17475,7 +17185,7 @@ window.ISSUE_DATA = {
             "Gap": "OK — FIT and Group Tour",
             "ST prices": "Single - Tent 250 MAD [FIT/Group Series] 2026 All Year; Leader Tent Single 0 MAD [FIT/Group Series] 2026 All Year; Triple - Tent 750 MAD [FIT/Group Series] 2026 All Year; Double - Tent 500 MAD [FIT/Group Series] 2026 All Year; Twin - Tent 500 MAD [FIT/Group Series] 2026 All Year; Single - Tent 260 MAD [FIT/Group Series] 2027 All Year; Leader Tent Single 0 MAD [FIT/Group Series] 2027 All Year; Triple - Tent 780 MAD [FIT/Group Series] 2027 All Year; Double - Tent 520 MAD [FIT/Group Series] 2027 All Year; Twin - Tent 520 MAD [FIT/Group Series] 2027 All Year",
             "ST price dates": "1/1/2026  -  31/12/2026; 1/1/2027  -  31/12/2027",
-            "Prod PCs priced": "Single - Standard Room 260.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Triple - Standard Room 780.0 MAD [All Group Series]; Double - Standard Room 520.0 MAD [All Group Series]; Twin - Standard Room 520.0 MAD [All Group Series]; Multishare - Tent (with Shared Facilities) 260.0 MAD [All Group Series]; Multishare - Tent (with Shared Facilities) 250.0 MAD [All Group Series]; Single - Standard Room 250.0 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Triple - Standard Room 750.0 MAD [FIT]; Double - Standard Room 500.0 MAD [FIT]; Twin - Standard Room 500.0 MAD [FIT]; Single - Standard Room 325.0 MAD [FIT]; Triple - Standard Room 975.0 MAD [FIT]; Double - Standard Room 650.0 MAD [FIT]; Twin - Standard Room 650.0 MAD [FIT]; Multishare - Tent (with Shared Facilities) 325.0 MAD [FIT]",
+            "Prod PCs priced": "Single - Standard Room 250.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Triple - Standard Room 750.0 MAD [All Group Series]; Double - Standard Room 500.0 MAD [All Group Series]; Twin - Standard Room 500.0 MAD [All Group Series]; Multishare - Tent (with Shared Facilities) 250.0 MAD [All Group Series]; Single - Standard Room 250.0 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Triple - Standard Room 750.0 MAD [FIT]; Double - Standard Room 500.0 MAD [FIT]; Twin - Standard Room 500.0 MAD [FIT]; Single - Standard Room 312.5 MAD [FIT]; Triple - Standard Room 937.5 MAD [FIT]; Double - Standard Room 625.0 MAD [FIT]; Twin - Standard Room 625.0 MAD [FIT]; Multishare - Tent (with Shared Facilities) 312.5 MAD [FIT]",
             "Also listed in": "Also listed in P9"
           },
           "fuzzyService": [],
@@ -17546,12 +17256,12 @@ window.ISSUE_DATA = {
             {
               "pc": "Multishare - Tent (with Shared Facilities)",
               "st": "—",
-              "prod": "260.0 MAD [All Group Series]; 250.0 MAD [All Group Series]; 325.0 MAD [FIT]"
+              "prod": "250.0 MAD [All Group Series]; 312.5 MAD [FIT]"
             },
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Single - Standard Room 260.0 MAD [All Group Series]"
+              "prod": "Single - Standard Room 250.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -17561,17 +17271,17 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Triple - Standard Room 780.0 MAD [All Group Series]"
+              "prod": "Triple - Standard Room 750.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Double - Standard Room 520.0 MAD [All Group Series]"
+              "prod": "Double - Standard Room 500.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Twin - Standard Room 520.0 MAD [All Group Series]"
+              "prod": "Twin - Standard Room 500.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -17601,22 +17311,22 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Single - Standard Room 325.0 MAD [FIT]"
+              "prod": "Single - Standard Room 312.5 MAD [FIT]"
             },
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Triple - Standard Room 975.0 MAD [FIT]"
+              "prod": "Triple - Standard Room 937.5 MAD [FIT]"
             },
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Double - Standard Room 650.0 MAD [FIT]"
+              "prod": "Double - Standard Room 625.0 MAD [FIT]"
             },
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Twin - Standard Room 650.0 MAD [FIT]"
+              "prod": "Twin - Standard Room 625.0 MAD [FIT]"
             }
           ],
           "stPriceDates": "1/1/2026  -  31/12/2026; 1/1/2027  -  31/12/2027",
@@ -17647,91 +17357,6 @@ window.ISSUE_DATA = {
               "prodPc": "Twin - Standard Room"
             }
           ]
-        },
-        {
-          "id": "P4::seafood market lunch",
-          "service": "Seafood Market Lunch",
-          "packages": [
-            "Essaouira Extention",
-            "South Morocco with Agafay"
-          ],
-          "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
-          "also": "",
-          "fields": {
-            "TM package": "Essaouira Extention",
-            "Prod exists": "Yes",
-            "Prod Name": "Seafood Market Lunch",
-            "Prod Id": "a1HVk000000aBp9MAE",
-            "Package PCs": "Per Person",
-            "ST PCs": "Per Crew; Per Person",
-            "ST PCs missing on Prod": "Per Crew; Per Person",
-            "Active price": "No",
-            "Price kind": "Inactive only",
-            "Gap": "Inactive prices only",
-            "ST prices": "Per Person 100 MAD [FIT] 2026 All Year; Per Crew 100 MAD [FIT] 2026 All Year; Per Person 120 MAD [FIT] 2027 All Year; Per Crew 120 MAD [FIT] 2027 All Year",
-            "ST price dates": "1/1/2026  -  31/12/2026; 1/1/2027  -  31/12/2027",
-            "Prod PCs priced": "Lunch 150.0 MAD [All Group Series]; Lunch (Crew) 150.0 MAD [All Group Series]"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Crew",
-              "value": "Lunch (Crew)",
-              "score": 58.0
-            }
-          ],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "a1HVk000000aBp9MAE",
-          "existingPcs": [],
-          "priceCompare": [
-            {
-              "pc": "Per Crew",
-              "st": "100 MAD [FIT] 2026 All Year; 120 MAD [FIT] 2027 All Year",
-              "prod": "—"
-            },
-            {
-              "pc": "Per Person",
-              "st": "100 MAD [FIT] 2026 All Year; 120 MAD [FIT] 2027 All Year",
-              "prod": "—"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Lunch 150.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Lunch (Crew) 150.0 MAD [All Group Series]"
-            }
-          ],
-          "stPriceDates": "1/1/2026  -  31/12/2026; 1/1/2027  -  31/12/2027",
-          "formDefaults": {
-            "name": "Seafood Market Lunch",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "Per Person",
-            "priceSeason": "",
-            "priceSeasonDates": "1/1/2026  -  31/12/2026; 1/1/2027  -  31/12/2027",
-            "pricelist": "",
-            "price": "Per Person 100 MAD [FIT] 2026 All Year; Per Crew 100 MAD [FIT] 2026 All Year; Per Person 120 MAD [FIT] 2027 All Year; Per Crew 120 MAD [FIT] 2027 All Year",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": "Service already exist"
-          },
-          "stComments": [
-            "Service already exist"
-          ],
-          "stCommentImport": "Service already exist"
         },
         {
           "id": "P4::skoura lodge- hb",
@@ -18506,6 +18131,90 @@ window.ISSUE_DATA = {
             "supplierName": "",
             "comment": ""
           }
+        },
+        {
+          "id": "P4::wine tasting & lunch at val d'argan",
+          "service": "Wine Tasting & Lunch at Val d'Argan",
+          "packages": [
+            "South Morocco with Agafay"
+          ],
+          "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
+          "also": "Also listed in P10",
+          "fields": {
+            "TM package": "South Morocco with Agafay",
+            "Prod exists": "Yes",
+            "Prod Name": "Wine Tasting & Lunch at Val d'Argan",
+            "Prod Id": "a1HSo00000Bz21lMAB",
+            "Package PCs": "Per Crew; Per Person",
+            "ST PCs": "Formule Dejeuner 1; Formule Dejeuner 2; Formule Dejeuner 3",
+            "ST PCs missing on Prod": "Formule Dejeuner 1; Formule Dejeuner 2; Formule Dejeuner 3",
+            "Active price": "Yes",
+            "Price kind": "Both",
+            "Gap": "OK — FIT and Group Tour",
+            "ST prices": "Formule Dejeuner 1 330 MAD [FIT] 2026-2027 All Year; Formule Dejeuner 2 350 MAD [FIT] 2026-2027 All Year; Formule Dejeuner 3 370 MAD [FIT] 2026-2027 All Year",
+            "ST price dates": "1/1/2026  -  31/12/2027",
+            "Prod PCs priced": "Per Person 370.0 MAD [All Group Series]; Per Crew 370.0 MAD [All Group Series]; Per Person 370.0 MAD [FIT]; Per Crew 370.0 MAD [FIT]",
+            "Also listed in": "Also listed in P10"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000Bz21lMAB",
+          "existingPcs": [],
+          "priceCompare": [
+            {
+              "pc": "Formule Dejeuner 1",
+              "st": "330 MAD [FIT] 2026-2027 All Year",
+              "prod": "—"
+            },
+            {
+              "pc": "Formule Dejeuner 2",
+              "st": "350 MAD [FIT] 2026-2027 All Year",
+              "prod": "—"
+            },
+            {
+              "pc": "Formule Dejeuner 3",
+              "st": "370 MAD [FIT] 2026-2027 All Year",
+              "prod": "—"
+            },
+            {
+              "pc": "Per Crew",
+              "st": "—",
+              "prod": "370.0 MAD [All Group Series]; 370.0 MAD [FIT]"
+            },
+            {
+              "pc": "Per Person",
+              "st": "—",
+              "prod": "370.0 MAD [All Group Series]; 370.0 MAD [FIT]"
+            }
+          ],
+          "stPriceDates": "1/1/2026  -  31/12/2027",
+          "formDefaults": {
+            "name": "Wine Tasting & Lunch at Val d'Argan",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "Per Crew; Per Person",
+            "priceSeason": "",
+            "priceSeasonDates": "1/1/2026  -  31/12/2027",
+            "pricelist": "",
+            "price": "Formule Dejeuner 1 330 MAD [FIT] 2026-2027 All Year; Formule Dejeuner 2 350 MAD [FIT] 2026-2027 All Year; Formule Dejeuner 3 370 MAD [FIT] 2026-2027 All Year",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": "Service does not exist in Kaptio"
+          },
+          "stComments": [
+            "Service does not exist in Kaptio"
+          ],
+          "stCommentImport": "Service does not exist in Kaptio"
         },
         {
           "id": "P4::xmkc & xmkn casablanca placeholder",
@@ -19734,7 +19443,7 @@ window.ISSUE_DATA = {
           "packages": [
             "Atlantic shore",
             "Atlantic shore (Rev)",
-            "Essaouira Extention",
+            "Essaouira Extension",
             "South Morocco with Agafay"
           ],
           "action": "ST supplier does not match the Prod supplier. Confirm which account this service should use.",
@@ -19963,7 +19672,7 @@ window.ISSUE_DATA = {
       "workbook": "pricing",
       "help": "Only package occupancies that are not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / unnamed price when it exists). This tab blocks Ready. Yes = create a new PC. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC. Occupancies that already exist on Prod or ST are not listed — ST names used on the package are created from ST.",
       "choice": "pc-map",
-      "count": 20,
+      "count": 24,
       "issues": [
         {
           "id": "P6::aday hotel",
@@ -20054,41 +19763,20 @@ window.ISSUE_DATA = {
             "Prod Name": "Azawad Luxury Desert Camp - HB",
             "Prod Id": "a1HVk0000028Zc9MAE",
             "Package PCs": "Camel Ride; Double - Tent; Leader Single - Tent; Single - Tent; Twin - Tent",
-            "Suggested PC map": "Camel Ride → create new",
+            "Suggested PC map": "Camel Ride → create as Add On",
             "PC issue": "Package PC not on Prod or ST: Camel Ride",
-            "ST PCs missing on Prod": "Camel Ride; Double Room; Leader Single Room; Single Room; Twin Room",
+            "ST PCs missing on Prod": "Camel Ride",
             "Active price": "Yes",
             "Gap": "OK — FIT and Group Tour",
-            "Prod PCs priced": "Single - Tent 1180.0 MAD [All Group Series]; Double - Tent 1620.0 MAD [All Group Series]; Twin - Tent 1620.0 MAD [All Group Series]; Triple- Tent 2060.0 MAD [All Group Series]; Quadruple- Tent 2500.0 MAD [All Group Series]; Leader Single - Tent 1180.0 MAD [All Group Series]; Single - Tent 1475.0 MAD [FIT]; Double - Tent 2025.0 MAD [FIT]; Twin - Tent 2025.0 MAD [FIT]; Triple- Tent 2575.0 MAD [FIT]; Quadruple- Tent 3125.0 MAD [FIT]; Leader Single - Tent 1475.0 MAD [FIT]; (no PC) 150.0 MAD [FIT]; (no PC) 150.0 MAD [All Group Series]; Single - Tent 980.0 MAD [All Group Series]; Double - Tent 1420.0 MAD [All Group Series]; Twin - Tent 1420.0 MAD [All Group Series]; Triple- Tent 1860.0 MAD [All Group Series]; Quadruple- Tent 2300.0 MAD [All Group Series]; Leader Single - Tent 980.0 MAD [All Group Series]",
+            "Prod PCs priced": "Single - Tent 1180.0 MAD [All Group Series]; Double - Tent 1620.0 MAD [All Group Series]; Twin - Tent 1620.0 MAD [All Group Series]; Triple- Tent 2060.0 MAD [All Group Series]; Quadruple- Tent 2500.0 MAD [All Group Series]; Leader Single - Tent 1180.0 MAD [All Group Series]; Single - Tent 1475.0 MAD [FIT]; Double - Tent 2025.0 MAD [FIT]; Twin - Tent 2025.0 MAD [FIT]; Triple- Tent 2575.0 MAD [FIT]; Quadruple- Tent 3125.0 MAD [FIT]; Leader Single - Tent 1475.0 MAD [FIT]; (no PC) 150.0 MAD [FIT]; (no PC) 150.0 MAD [All Group Series]; (no PC) 350.0 MAD [FIT]; (no PC) 350.0 MAD [All Group Series]; Single - Tent 980.0 MAD [All Group Series]; Double - Tent 1420.0 MAD [All Group Series]; Twin - Tent 1420.0 MAD [All Group Series]; Triple- Tent 1860.0 MAD [All Group Series]; Quadruple- Tent 2300.0 MAD [All Group Series]; Leader Single - Tent 980.0 MAD [All Group Series]",
             "Also listed in": "Also listed in P4"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Tent",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Single - Tent",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Tent",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Tent",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [
             {
               "from": "Camel Ride",
-              "value": "create new",
+              "value": "create as Add On",
               "score": null
             }
           ],
@@ -20160,11 +19848,71 @@ window.ISSUE_DATA = {
           ]
         },
         {
+          "id": "P6::azrou cedar forest & barbary macaques visit",
+          "service": "Azrou Cedar Forest & Barbary Macaques Visit",
+          "packages": [
+            "The Imperial Table"
+          ],
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "also": "",
+          "fields": {
+            "TM package": "The Imperial Table",
+            "Prod exists": "No",
+            "Package PCs": "Per Crew; Per Group",
+            "ST PCs": "Per Group",
+            "Suggested PC map": "Per Crew → create new",
+            "PC issue": "Package PC not on Prod or ST: Per Crew",
+            "ST PCs missing on Prod": "Per Group",
+            "Active price": "No",
+            "Gap": "Not on Prod"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [
+            {
+              "from": "Per Crew",
+              "value": "create new",
+              "score": null
+            }
+          ],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "",
+          "existingPcs": [
+            "Per Group"
+          ],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Azrou Cedar Forest & Barbary Macaques Visit",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "Per Crew; Per Group",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": "Service does not exist in Kaptio"
+          },
+          "stComments": [
+            "Service does not exist in Kaptio"
+          ],
+          "stCommentImport": "Service does not exist in Kaptio"
+        },
+        {
           "id": "P6::camp la caravane - hb",
           "service": "Camp la Caravane - HB",
           "packages": [
-            "Sahara Crossing",
-            "The Sahara Loop"
+            "Sahara Crossing"
           ],
           "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
@@ -20174,12 +19922,12 @@ window.ISSUE_DATA = {
             "Prod Name": "Camp la Caravane - HB",
             "Prod Id": "a1HVk000000aBnDMAU",
             "Package PCs": "Camel Ride; Leader Tent Single (with Shared Facilities); Leader Tent Twin (with Shared Facilities); Multishare - Tent (with Shared Facilities)",
-            "Suggested PC map": "Camel Ride → create new",
+            "Suggested PC map": "Camel Ride → create as Add On",
             "PC issue": "Package PC not on Prod or ST: Camel Ride",
             "ST PCs missing on Prod": "Camel Ride",
             "Active price": "Yes",
             "Gap": "OK — FIT and Group Tour",
-            "Prod PCs priced": "Leader Tent Single (with Shared Facilities) 0.0 MAD [FIT]; Multishare - Tent (with Shared Facilities) 325.0 MAD [FIT]; Leader Tent Twin (with Shared Facilities) 0.0 MAD [FIT]; (no PC) 0.0 MAD [FIT]; (no PC) 0.0 MAD [All Group Series]; Leader Tent Single (with Shared Facilities) 0.0 MAD [All Group Series]; Multishare - Tent (with Shared Facilities) 250.0 MAD [All Group Series]; Single - Deluxe Signature Tent 700.0 MAD [All Group Series]; Twin - Deluxe Signature Tent 1000.0 MAD [All Group Series]; Double - Deluxe Signature Tent 1000.0 MAD [All Group Series]; Leader Tent Twin (with Shared Facilities) 0.0 MAD [All Group Series]; Multishare - Tent (with Shared Facilities) 260.0 MAD [All Group Series]",
+            "Prod PCs priced": "Leader Tent Single (with Shared Facilities) 0.0 MAD [FIT]; Multishare - Tent (with Shared Facilities) 325.0 MAD [FIT]; Leader Tent Twin (with Shared Facilities) 0.0 MAD [FIT]; (no PC) 0.0 MAD [FIT]; (no PC) 0.0 MAD [All Group Series]; (no PC) 350.0 MAD [FIT]; (no PC) 350.0 MAD [All Group Series]; Leader Tent Single (with Shared Facilities) 0.0 MAD [All Group Series]; Multishare - Tent (with Shared Facilities) 250.0 MAD [All Group Series]; Single - Deluxe Signature Tent 700.0 MAD [All Group Series]; Twin - Deluxe Signature Tent 1000.0 MAD [All Group Series]; Double - Deluxe Signature Tent 1000.0 MAD [All Group Series]; Leader Tent Twin (with Shared Facilities) 0.0 MAD [All Group Series]; Multishare - Tent (with Shared Facilities) 260.0 MAD [All Group Series]",
             "Also listed in": "Also listed in P4"
           },
           "fuzzyService": [],
@@ -20187,7 +19935,7 @@ window.ISSUE_DATA = {
           "pcMap": [
             {
               "from": "Camel Ride",
-              "value": "create new",
+              "value": "create as Add On",
               "score": null
             }
           ],
@@ -20455,54 +20203,39 @@ window.ISSUE_DATA = {
           }
         },
         {
-          "id": "P6::hotel aurocher ourika",
-          "service": "Hotel Aurocher Ourika",
+          "id": "P6::dinner at a restaurant casablanca",
+          "service": "Dinner at a Restaurant Casablanca",
           "packages": [
-            "SGA XMPX"
+            "SGA XMPE",
+            "SGA XMPM"
           ],
           "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
           "fields": {
-            "TM package": "SGA XMPX",
+            "TM package": "SGA XMPE",
             "Prod exists": "Yes",
-            "Prod Name": "Hotel Aurocher Ourika",
-            "Prod Id": "a1HVk000000aBvdMAE",
-            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
-            "Suggested PC map": "Leader Single Room → create new, or use existing: Single - Standard Room / Double for Single Use / Leader Room Single - Standard Max 6 / Leader Room Single - Standard Max 16 (Cloned)",
-            "PC issue": "Package PC not on Prod or ST: Leader Single Room",
-            "ST PCs missing on Prod": "Double Room; Leader Single Room; Single Room; Twin Room",
+            "Prod Name": "Dinner at a Restaurant Casablanca",
+            "Prod Id": "a1HVk000000aBsSMAU",
+            "Package PCs": "Dinner; Dinner (Crew)",
+            "Suggested PC map": "Dinner → create as Add On; Dinner (Crew) → create as Add On",
+            "PC issue": "Package PC not on Prod or ST: Dinner; Dinner (Crew)",
+            "ST PCs missing on Prod": "Dinner",
             "Active price": "Yes",
-            "Gap": "Group Tour only",
-            "Prod PCs priced": "Twin - Standard Room 1100.0 MAD [All Group Series]; Single - Standard Room 1050.0 MAD [All Group Series]; Double - Standard Room 1100.0 MAD [All Group Series]; Double for Single Use 1050.0 MAD [All Group Series]; Leader Room Single - Standard Max 6 0.0 MAD [All Group Series]; Leader Room Single - Standard Max 6 525.0 MAD [All Group Series]; Double - Standard Room 1250.0 MAD [All Group Series]; Twin - Standard Room 1250.0 MAD [All Group Series]; Double for Single Use 1125.0 MAD [All Group Series]; Single - Standard Room 1125.0 MAD [All Group Series]; Leader Room Single - Standard Max 16 (Cloned) 0.0 MAD [All Group Series]; Double for Single Use 1150.0 MAD [All Group Series]; Single - Standard Room 1150.0 MAD [All Group Series]",
+            "Gap": "OK — FIT and Group Tour",
+            "Prod PCs priced": "Per Person 400.0 MAD [FIT]; Per Crew 0.0 MAD [FIT]; Per Person 200.0 MAD [All Group Series]; Per Crew 200.0 MAD [All Group Series]; Per Person 400.0 MAD [All Group Series]; Per Crew 0.0 MAD [All Group Series]",
             "Also listed in": "Also listed in P4"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard Max",
-              "score": 58.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [
             {
-              "from": "Leader Single Room",
-              "value": "create new, or use existing: Single - Standard Room / Double for Single Use / Leader Room Single - Standard Max 6 / Leader Room Single - Standard Max 16 (Cloned)",
+              "from": "Dinner",
+              "value": "create as Add On",
+              "score": null
+            },
+            {
+              "from": "Dinner (Crew)",
+              "value": "create as Add On",
               "score": null
             }
           ],
@@ -20514,23 +20247,19 @@ window.ISSUE_DATA = {
           "prodType": "",
           "saTemplateName": "",
           "prodAgreement": "",
-          "prodId": "a1HVk000000aBvdMAE",
+          "prodId": "a1HVk000000aBsSMAU",
           "existingPcs": [
-            "Twin - Standard Room",
-            "Single - Standard Room",
-            "Double - Standard Room",
-            "Double for Single Use",
-            "Leader Room Single - Standard Max 6",
-            "Leader Room Single - Standard Max 16 (Cloned)"
+            "Per Person",
+            "Per Crew"
           ],
           "priceCompare": [],
           "stPriceDates": "",
           "formDefaults": {
-            "name": "Hotel Aurocher Ourika",
+            "name": "Dinner at a Restaurant Casablanca",
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
+            "priceCategory": "Dinner; Dinner (Crew)",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -20539,6 +20268,144 @@ window.ISSUE_DATA = {
             "supplierName": "",
             "comment": ""
           }
+        },
+        {
+          "id": "P6::dinner at el fassia restaurant agdal",
+          "service": "Dinner at el Fassia Restaurant Agdal",
+          "packages": [
+            "SGA XMPX"
+          ],
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "also": "",
+          "fields": {
+            "TM package": "SGA XMPX",
+            "Prod exists": "Yes",
+            "Prod Name": "Dinner at el Fassia Restaurant Agdal",
+            "Prod Id": "a1HVk000000jXUTMA2",
+            "Package PCs": "Dinner",
+            "Suggested PC map": "Dinner → create as Add On",
+            "PC issue": "Package PC not on Prod or ST: Dinner",
+            "Active price": "Yes",
+            "Gap": "OK — FIT and Group Tour",
+            "Prod PCs priced": "Per Person 520.0 MAD [FIT]; Per Crew 520.0 MAD [FIT]; Per Person 520.0 MAD [All Group Series]; Per Crew 520.0 MAD [All Group Series]"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [
+            {
+              "from": "Dinner",
+              "value": "create as Add On",
+              "score": null
+            }
+          ],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HVk000000jXUTMA2",
+          "existingPcs": [
+            "Per Person",
+            "Per Crew"
+          ],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Dinner at el Fassia Restaurant Agdal",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "Dinner",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          }
+        },
+        {
+          "id": "P6::domaine de la roseraie resort and spa hb",
+          "service": "Domaine de la Roseraie Resort and Spa HB",
+          "packages": [
+            "South Morocco with Agafay",
+            "The Sahara Loop"
+          ],
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "also": "Also listed in P4",
+          "fields": {
+            "TM package": "South Morocco with Agafay",
+            "Prod exists": "Yes",
+            "Prod Name": "Domaine de la Roseraie Resort and Spa HB",
+            "Prod Id": "a1HSo00000Bz1QfMAJ",
+            "Package PCs": "City Tax; Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "Suggested PC map": "City Tax → create as Add On",
+            "PC issue": "Package PC not on Prod or ST: City Tax",
+            "ST PCs missing on Prod": "City Tax; Leader Room Single - Standard",
+            "Active price": "Yes",
+            "Gap": "OK — FIT and Group Tour",
+            "Prod PCs priced": "Twin - Standard Room 2700.0 MAD [All Group Series]; Double - Standard Room 2700.0 MAD [All Group Series]; Single - Standard Room 2300.0 MAD [All Group Series]; Leader Single Room - Standard 2300.0 MAD [All Group Series]; (no PC) 18.0 MAD [All Group Series]; Twin - Standard Room 3375.0 MAD [FIT]; Double - Standard Room 3375.0 MAD [FIT]; Single - Standard Room 2875.0 MAD [FIT]; Leader Single Room - Standard 2875.0 MAD [FIT]; (no PC) 18.0 MAD [FIT]",
+            "Also listed in": "Also listed in P4"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [
+            {
+              "from": "Leader Room Single - Standard",
+              "value": "Leader Single Room - Standard",
+              "score": 99.0
+            }
+          ],
+          "pcMap": [
+            {
+              "from": "City Tax",
+              "value": "create as Add On",
+              "score": null
+            }
+          ],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000Bz1QfMAJ",
+          "existingPcs": [
+            "Twin - Standard Room",
+            "Double - Standard Room",
+            "Single - Standard Room",
+            "Leader Single Room - Standard",
+            "(no PC)"
+          ],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Domaine de la Roseraie Resort and Spa HB",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "City Tax; Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          },
+          "nariComments": [
+            {
+              "package": "The Sahara Loop",
+              "note": "Use Prod",
+              "prodName": "Domaine de la Roseraie Resort and Spa HB",
+              "prodPc": "Twin - Standard Room"
+            }
+          ]
         },
         {
           "id": "P6::hotel belere rabat bb",
@@ -20554,7 +20421,7 @@ window.ISSUE_DATA = {
             "Prod Name": "Hotel Belere Rabat BB",
             "Prod Id": "a1HVk000000aBwXMAU",
             "Package PCs": "Dinner; Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
-            "Suggested PC map": "Dinner → create new",
+            "Suggested PC map": "Dinner → create as Add On",
             "PC issue": "Package PC not on Prod or ST: Dinner",
             "ST PCs missing on Prod": "Dinner",
             "Active price": "Yes",
@@ -20567,7 +20434,7 @@ window.ISSUE_DATA = {
           "pcMap": [
             {
               "from": "Dinner",
-              "value": "create new",
+              "value": "create as Add On",
               "score": null
             }
           ],
@@ -20711,7 +20578,7 @@ window.ISSUE_DATA = {
             "Prod Name": "Hotel Yasmina HB",
             "Prod Id": "a1HVk000000aBpGMAU",
             "Package PCs": "City Tax; Double - Standard Room; Double for Single Use; Leader Room Single - Standard; New Year Dinner; Single - Standard Room; Twin - Standard Room",
-            "Suggested PC map": "City Tax → create as Add On; New Year Dinner → create new",
+            "Suggested PC map": "City Tax → create as Add On; New Year Dinner → create as Add On",
             "PC issue": "Package PC not on Prod or ST: City Tax; New Year Dinner",
             "ST PCs missing on Prod": "City Tax; Leader Single Room - Standard; New Year Dinner",
             "Active price": "Yes",
@@ -20735,7 +20602,7 @@ window.ISSUE_DATA = {
             },
             {
               "from": "New Year Dinner",
-              "value": "create new",
+              "value": "create as Add On",
               "score": null
             }
           ],
@@ -20786,6 +20653,252 @@ window.ISSUE_DATA = {
               "prodPc": ""
             }
           ]
+        },
+        {
+          "id": "P6::kasbah africa hb",
+          "service": "Kasbah Africa HB",
+          "packages": [
+            "South Morocco with Agafay",
+            "The Sahara Loop"
+          ],
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "also": "Also listed in P4",
+          "fields": {
+            "TM package": "South Morocco with Agafay",
+            "Prod exists": "Yes",
+            "Prod Name": "Kasbah Africa HB",
+            "Prod Id": "a1HSo00000Bz1NRMAZ",
+            "Package PCs": "City Tax; Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "Suggested PC map": "City Tax → create as Add On",
+            "PC issue": "Package PC not on Prod or ST: City Tax",
+            "ST PCs missing on Prod": "City Tax",
+            "Active price": "Yes",
+            "Gap": "FIT only",
+            "Prod PCs priced": "Twin - Standard Room 1250.0 MAD [FIT]; Double - Standard Room 1250.0 MAD [FIT]; Single - Standard Room 1000.0 MAD [FIT]; Leader Room Single - Standard 1000.0 MAD [FIT]; (no PC) 26.0 MAD [FIT]; (no PC) 200.0 MAD [FIT]; Twin - Standard Room 1000.0 MAD [FIT]; Double - Standard Room 1000.0 MAD [FIT]; Single - Standard Room 800.0 MAD [FIT]; Leader Room Single - Standard 800.0 MAD [FIT]",
+            "Also listed in": "Also listed in P4"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [
+            {
+              "from": "City Tax",
+              "value": "create as Add On",
+              "score": null
+            }
+          ],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000Bz1NRMAZ",
+          "existingPcs": [
+            "Twin - Standard Room",
+            "Double - Standard Room",
+            "Single - Standard Room",
+            "Leader Room Single - Standard",
+            "(no PC)"
+          ],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Kasbah Africa HB",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "City Tax; Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          },
+          "nariComments": [
+            {
+              "package": "The Sahara Loop",
+              "note": "Use Prod",
+              "prodName": "Kasbah Africa HB",
+              "prodPc": "Twin - Standard Room"
+            }
+          ]
+        },
+        {
+          "id": "P6::lunch at tawesna association",
+          "service": "Lunch at Tawesna Association",
+          "packages": [
+            "SGA XMFK",
+            "SGA XMPE"
+          ],
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "also": "",
+          "fields": {
+            "TM package": "SGA XMFK",
+            "Prod exists": "Yes",
+            "Prod Name": "Lunch at Tawesna Association",
+            "Prod Id": "a1HVk000000aBq2MAE",
+            "Package PCs": "Lunch; Lunch (Crew)",
+            "Suggested PC map": "Lunch → create new; Lunch (Crew) → create new",
+            "PC issue": "Package PC not on Prod or ST: Lunch; Lunch (Crew)",
+            "Active price": "Yes",
+            "Gap": "OK — FIT and Group Tour",
+            "Prod PCs priced": "Per Person 120.0 MAD [FIT]; Per Crew 0.0 MAD [FIT]; Per Person 120.0 MAD [All Group Series]; Per Crew 120.0 MAD [All Group Series]; Per Crew 0.0 MAD [All Group Series]"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [
+            {
+              "from": "Lunch",
+              "value": "create new",
+              "score": null
+            },
+            {
+              "from": "Lunch (Crew)",
+              "value": "create new",
+              "score": null
+            }
+          ],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HVk000000aBq2MAE",
+          "existingPcs": [
+            "Per Person",
+            "Per Crew"
+          ],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Lunch at Tawesna Association",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "Lunch; Lunch (Crew)",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          },
+          "nariComments": [
+            {
+              "package": "Sahara Crossing",
+              "note": "Use Prod",
+              "prodName": "Lunch at Tawesna",
+              "prodPc": "Per Person"
+            },
+            {
+              "package": "Sahara crossing (Rev)",
+              "note": "Lunch",
+              "prodName": "Use Prod",
+              "prodPc": ""
+            },
+            {
+              "package": "Sahara crossing (Rev)",
+              "note": "Lunch (Crew)",
+              "prodName": "Use Prod",
+              "prodPc": ""
+            },
+            {
+              "package": "Classic Sahara Crossing",
+              "note": "Lunch",
+              "prodName": "Use Prod",
+              "prodPc": ""
+            },
+            {
+              "package": "Classic Sahara Crossing",
+              "note": "Lunch (Crew)",
+              "prodName": "Use Prod",
+              "prodPc": ""
+            },
+            {
+              "package": "Classic Sahara Crossing (Rev)",
+              "note": "Lunch",
+              "prodName": "Use Prod",
+              "prodPc": ""
+            },
+            {
+              "package": "Classic Sahara Crossing (Rev)",
+              "note": "Lunch (Crew)",
+              "prodName": "Use Prod",
+              "prodPc": ""
+            }
+          ]
+        },
+        {
+          "id": "P6::lunch in marrakech",
+          "service": "Lunch in Marrakech",
+          "packages": [
+            "SGA XMKN"
+          ],
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "also": "",
+          "fields": {
+            "TM package": "SGA XMKN",
+            "Prod exists": "Yes",
+            "Prod Name": "Lunch in Marrakech",
+            "Prod Id": "a1HVk000000aBp5MAE",
+            "Package PCs": "Per Crew; Per Person",
+            "Suggested PC map": "Per Crew → create new; Per Person → create new",
+            "PC issue": "Package PC not on Prod or ST: Per Crew; Per Person",
+            "Active price": "Yes",
+            "Gap": "Group Tour only",
+            "Prod PCs priced": "Lunch 100.0 MAD [All Group Series]; Lunch (Crew) 0.0 MAD [All Group Series]"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [
+            {
+              "from": "Per Crew",
+              "value": "create new",
+              "score": null
+            },
+            {
+              "from": "Per Person",
+              "value": "create new",
+              "score": null
+            }
+          ],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HVk000000aBp5MAE",
+          "existingPcs": [
+            "Lunch",
+            "Lunch (Crew)"
+          ],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Lunch in Marrakech",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "Per Crew; Per Person",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          }
         },
         {
           "id": "P6::marrakech airport to hotel transfer",
@@ -20979,84 +21092,10 @@ window.ISSUE_DATA = {
           "stCommentImport": "Service Has been already loaded with FIT Rates"
         },
         {
-          "id": "P6::mia camp hb",
-          "service": "Mia Camp HB",
-          "packages": [
-            "Agafay Extension",
-            "South Morocco with Agafay"
-          ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
-          "also": "",
-          "fields": {
-            "TM package": "Agafay Extension",
-            "Prod exists": "No",
-            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
-            "ST PCs": "Double - Tent",
-            "Suggested PC map": "Leader Single Room → create new; Single Room → create new; Twin Room → create new",
-            "PC issue": "Package PC not on Prod or ST: Leader Single Room; Single Room; Twin Room",
-            "ST PCs missing on Prod": "Double - Tent",
-            "Active price": "No",
-            "Gap": "Not on Prod"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [
-            {
-              "from": "Leader Single Room",
-              "value": "create new",
-              "score": null
-            },
-            {
-              "from": "Single Room",
-              "value": "create new",
-              "score": null
-            },
-            {
-              "from": "Twin Room",
-              "value": "create new",
-              "score": null
-            }
-          ],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [
-            "Double - Tent"
-          ],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Mia Camp HB",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": "Service Has been already loaded with FIT Rates"
-          },
-          "stComments": [
-            "Service Has been already loaded with FIT Rates",
-            "Service Has been already loaded with FIT Rates - Estimated Rates"
-          ],
-          "stCommentImport": "Service Has been already loaded with FIT Rates"
-        },
-        {
           "id": "P6::palmeras y dunas luxury camp - hb",
           "service": "Palmeras Y Dunas Luxury Camp - HB",
           "packages": [
-            "Sahara Crossing",
-            "The Sahara Loop"
+            "Sahara Crossing"
           ],
           "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
@@ -21066,12 +21105,12 @@ window.ISSUE_DATA = {
             "Prod Name": "Palmeras Y Dunas Luxury Camp - HB",
             "Prod Id": "a1HVk0000023o5ZMAQ",
             "Package PCs": "Camel Ride; Double - Tent; Double for Single Use - Tent; Leader Single Tent; Single - Tent; Triple - Tent; Twin - Tent",
-            "Suggested PC map": "Camel Ride → create new",
+            "Suggested PC map": "Camel Ride → create as Add On",
             "PC issue": "Package PC not on Prod or ST: Camel Ride",
             "ST PCs missing on Prod": "Camel Ride",
             "Active price": "Yes",
             "Gap": "OK — FIT and Group Tour",
-            "Prod PCs priced": "Single - Tent 375.0 MAD [FIT]; Double - Tent 625.0 MAD [FIT]; Twin - Tent 625.0 MAD [FIT]; Double for Single Use - Tent 375.0 MAD [FIT]; Triple - Tent 812.5 MAD [FIT]; Leader Single Tent 0.0 MAD [FIT]; Single - Tent (FIT) 250.0 MAD [All Group Series]; Double - Tent (FIT) 500.0 MAD [All Group Series]; Twin - Tent (FIT) 500.0 MAD [All Group Series]; Double for Single Use - Tent (FIT) 250.0 MAD [All Group Series]; Triple - Tent (FIT) 650.0 MAD [All Group Series]; Leader Single Tent (FIT) 0.0 MAD [All Group Series]; Sawadee - 2nd Leader Room 250.0 MAD [All Group Series]; (no PC) 0.0 MAD [FIT]; (no PC) 0.0 MAD [All Group Series]; Single - Tent 300.0 MAD [All Group Series]; Double - Tent 500.0 MAD [All Group Series]; Twin - Tent 500.0 MAD [All Group Series]; Double for Single Use - Tent 300.0 MAD [All Group Series]; Triple - Tent 650.0 MAD [All Group Series]; Leader Single Tent 0.0 MAD [All Group Series]; Sawadee - 2nd Leader Room 300.0 MAD [All Group Series]",
+            "Prod PCs priced": "Single - Tent 375.0 MAD [FIT]; Double - Tent 625.0 MAD [FIT]; Twin - Tent 625.0 MAD [FIT]; Double for Single Use - Tent 375.0 MAD [FIT]; Triple - Tent 812.5 MAD [FIT]; Leader Single Tent 0.0 MAD [FIT]; Single - Tent (FIT) 250.0 MAD [All Group Series]; Double - Tent (FIT) 500.0 MAD [All Group Series]; Twin - Tent (FIT) 500.0 MAD [All Group Series]; Double for Single Use - Tent (FIT) 250.0 MAD [All Group Series]; Triple - Tent (FIT) 650.0 MAD [All Group Series]; Leader Single Tent (FIT) 0.0 MAD [All Group Series]; Sawadee - 2nd Leader Room 250.0 MAD [All Group Series]; (no PC) 0.0 MAD [FIT]; (no PC) 0.0 MAD [All Group Series]; (no PC) 350.0 MAD [FIT]; (no PC) 350.0 MAD [All Group Series]; Single - Tent 300.0 MAD [All Group Series]; Double - Tent 500.0 MAD [All Group Series]; Twin - Tent 500.0 MAD [All Group Series]; Double for Single Use - Tent 300.0 MAD [All Group Series]; Triple - Tent 650.0 MAD [All Group Series]; Leader Single Tent 0.0 MAD [All Group Series]; Sawadee - 2nd Leader Room 300.0 MAD [All Group Series]",
             "Also listed in": "Also listed in P4"
           },
           "fuzzyService": [],
@@ -21079,7 +21118,7 @@ window.ISSUE_DATA = {
           "pcMap": [
             {
               "from": "Camel Ride",
-              "value": "create new",
+              "value": "create as Add On",
               "score": null
             }
           ],
@@ -21162,7 +21201,9 @@ window.ISSUE_DATA = {
           "service": "Riad Chbanate HB",
           "packages": [
             "Atlantic shore",
-            "Atlantic shore (Rev)"
+            "Atlantic shore (Rev)",
+            "Essaouira Extension",
+            "South Morocco with Agafay"
           ],
           "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
@@ -21365,70 +21406,6 @@ window.ISSUE_DATA = {
           ]
         },
         {
-          "id": "P6::wine tasting & lunch at val d'argan",
-          "service": "Wine Tasting & Lunch at Val d'Argan",
-          "packages": [
-            "South Morocco with Agafay"
-          ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
-          "also": "Also listed in P2",
-          "fields": {
-            "TM package": "South Morocco with Agafay",
-            "Prod exists": "No",
-            "Package PCs": "Per Person",
-            "ST PCs": "Formule Dejeuner 1; Formule Dejeuner 2; Formule Dejeuner 3",
-            "Suggested PC map": "Per Person → create new",
-            "PC issue": "Package PC not on Prod or ST: Per Person",
-            "ST PCs missing on Prod": "Formule Dejeuner 1; Formule Dejeuner 2; Formule Dejeuner 3",
-            "Active price": "No",
-            "Gap": "Not on Prod",
-            "Also listed in": "Also listed in P2"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [
-            {
-              "from": "Per Person",
-              "value": "create new",
-              "score": null
-            }
-          ],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [
-            "Formule Dejeuner 1",
-            "Formule Dejeuner 2",
-            "Formule Dejeuner 3"
-          ],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Wine Tasting & Lunch at Val d'Argan",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "Per Person",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": "Service does not exist in Kaptio"
-          },
-          "stComments": [
-            "Service does not exist in Kaptio"
-          ],
-          "stCommentImport": "Service does not exist in Kaptio"
-        },
-        {
           "id": "P6::xmpx 9 days private transfer",
           "service": "XMPX 9 Days Private transfer",
           "packages": [
@@ -21589,66 +21566,8 @@ window.ISSUE_DATA = {
       "workbook": "pricing",
       "help": "Prod has Group Tour pricing only. Yes = FIT is required (FIT prices will be added). No = Group Tour only is fine; no FIT will be added.",
       "choice": "yesno",
-      "count": 14,
+      "count": 13,
       "issues": [
-        {
-          "id": "P8::bread cooking demonstration",
-          "service": "Bread cooking Demonstration",
-          "packages": [
-            "Atlas Discovery",
-            "South Morocco with Agafay",
-            "SGA XMFB",
-            "SGA XMFE",
-            "SGA XMPX"
-          ],
-          "action": "Prod has Group Tour pricing only. Add FIT prices if FIT is required; otherwise this can stay.",
-          "also": "Also listed in P9",
-          "fields": {
-            "TM package": "Atlas Discovery",
-            "Prod exists": "Yes",
-            "Prod Name": "Bread Cooking Demonstration",
-            "Prod Id": "a1HVk000000aBs7MAE",
-            "Package PCs": "Per Person",
-            "ST PCs": "Per Crew; Per Person",
-            "Price kind": "Group Tour",
-            "Gap": "Group Tour only — no FIT",
-            "Prod PCs priced": "Per Person 30.0 MAD [All Group Series]; Per Crew 0.0 MAD [All Group Series]",
-            "Also listed in": "Also listed in P9"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "a1HVk000000aBs7MAE",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Bread cooking Demonstration",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "Per Person",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": "Service already exist"
-          },
-          "stComments": [
-            "Service already exist"
-          ],
-          "stCommentImport": "Service already exist"
-        },
         {
           "id": "P8::cote ocean mogador hotel",
           "service": "Cote Ocean Mogador Hotel",
@@ -21879,7 +21798,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Hotel Swani",
             "Prod Id": "a1HVk000000aBmkMAE",
-            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
+            "Package PCs": "Double - Standard Room (FIT); Leader Room Single - Standard (FIT); Single - Standard Room (FIT); Twin - Standard Room (FIT)",
             "ST PCs": "Double - Standard Room; Double for Single Use; Leader Room Single - Standard; Sawadee - 2nd Leader Room; Single - Standard Room; Triple - Standard Room; Twin - Standard Rom",
             "Price kind": "Group Tour",
             "Gap": "Group Tour only — no FIT",
@@ -21906,7 +21825,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
+            "priceCategory": "Double - Standard Room (FIT); Leader Room Single - Standard (FIT); Single - Standard Room (FIT); Twin - Standard Room (FIT)",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -22084,6 +22003,8 @@ window.ISSUE_DATA = {
           "id": "P8::pastilla dinner fes",
           "service": "Pastilla Dinner Fes",
           "packages": [
+            "Classic Sahara Crossing (Rev)",
+            "The Imperial Table",
             "SGA XMKC",
             "SGA XMKN",
             "SGA XMPM"
@@ -22091,7 +22012,7 @@ window.ISSUE_DATA = {
           "action": "Prod has Group Tour pricing only. Add FIT prices if FIT is required; otherwise this can stay.",
           "also": "Also listed in P4",
           "fields": {
-            "TM package": "SGA XMKC",
+            "TM package": "Classic Sahara Crossing (Rev)",
             "Prod exists": "Yes",
             "Prod Name": "Pastilla Dinner Fes",
             "Prod Id": "a1HVk000000aBpeMAE",
@@ -22134,7 +22055,15 @@ window.ISSUE_DATA = {
           "stComments": [
             "Service already exist"
           ],
-          "stCommentImport": "Service already exist"
+          "stCommentImport": "Service already exist",
+          "nariComments": [
+            {
+              "package": "Classic Sahara Crossing (Rev)",
+              "note": "Use Prod",
+              "prodName": "",
+              "prodPc": ""
+            }
+          ]
         },
         {
           "id": "P8::riad atlas 4 seasons - hb",
@@ -22359,7 +22288,7 @@ window.ISSUE_DATA = {
       "workbook": "pricing",
       "help": "ST/template location does not overlap Prod. Pick Prod, keep ST, or No if neither is right.",
       "choice": "location",
-      "count": 42,
+      "count": 45,
       "issues": [
         {
           "id": "P9::10 days xmfp private transfer",
@@ -22584,22 +22513,22 @@ window.ISSUE_DATA = {
           "service": "Bread cooking Demonstration",
           "packages": [
             "Atlas Discovery",
-            "South Morocco with Agafay",
-            "SGA XMFE"
+            "SGA XMFB",
+            "SGA XMFE",
+            "SGA XMPX"
           ],
           "action": "ST/template location does not match Prod location. Confirm which location the service should use.",
-          "also": "Also listed in P8",
+          "also": "",
           "fields": {
             "TM package": "Atlas Discovery",
             "Prod exists": "Yes",
             "Prod Name": "Bread Cooking Demonstration",
-            "Prod Id": "a1HVk000000aBs7MAE",
-            "Gap": "Group Tour only — no FIT",
+            "Prod Id": "a1HSo00000Bz4d3MAB",
+            "Gap": "OK — FIT and Group Tour",
             "Template location": "Imlil",
-            "Prod location": "Armed",
+            "Prod location": "Ouirgane",
             "Template type": "Activity",
-            "Prod record type": "Activity",
-            "Also listed in": "Also listed in P8"
+            "Prod record type": "Activity"
           },
           "fuzzyService": [],
           "fuzzyPc": [],
@@ -22607,12 +22536,12 @@ window.ISSUE_DATA = {
           "stSupplier": "",
           "prodSupplier": "",
           "stLocation": "Imlil",
-          "prodLocation": "Armed",
+          "prodLocation": "Ouirgane",
           "stType": "Activity",
           "prodType": "Activity",
           "saTemplateName": "",
           "prodAgreement": "",
-          "prodId": "a1HVk000000aBs7MAE",
+          "prodId": "a1HSo00000Bz4d3MAB",
           "existingPcs": [],
           "priceCompare": [],
           "stPriceDates": "",
@@ -22688,12 +22617,13 @@ window.ISSUE_DATA = {
           "id": "P9::camel ride - sunset",
           "service": "Camel Ride - Sunset",
           "packages": [
+            "Agafay Extension",
             "South Morocco with Agafay"
           ],
           "action": "ST/template location does not match Prod location. Confirm which location the service should use.",
-          "also": "",
+          "also": "Also listed in P10",
           "fields": {
-            "TM package": "South Morocco with Agafay",
+            "TM package": "Agafay Extension",
             "Prod exists": "Yes",
             "Prod Name": "Camel Ride - Sunset",
             "Prod Id": "a1HVk000001yGcPMAU",
@@ -22701,7 +22631,8 @@ window.ISSUE_DATA = {
             "Template location": "Agafay",
             "Prod location": "Merzouga",
             "Template type": "Activity",
-            "Prod record type": "Activity"
+            "Prod record type": "Activity",
+            "Also listed in": "Also listed in P10"
           },
           "fuzzyService": [],
           "fuzzyPc": [],
@@ -23074,6 +23005,56 @@ window.ISSUE_DATA = {
           ]
         },
         {
+          "id": "P9::essaouira to marrakech transfer",
+          "service": "Essaouira to Marrakech Transfer",
+          "packages": [
+            "Essaouira Extension"
+          ],
+          "action": "ST/template location does not match Prod location. Confirm which location the service should use.",
+          "also": "Also listed in P4",
+          "fields": {
+            "TM package": "Essaouira Extension",
+            "Prod exists": "Yes",
+            "Prod Name": "Essaouira to Marrakech Transfer",
+            "Prod Id": "a1HSo00000Bz4mjMAB",
+            "Gap": "FIT only",
+            "Template location": "Marrakech",
+            "Prod location": "Essaouira",
+            "Template type": "Transport",
+            "Prod record type": "Transport",
+            "Also listed in": "Also listed in P4"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "Marrakech",
+          "prodLocation": "Essaouira",
+          "stType": "Transport",
+          "prodType": "Transport",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000Bz4mjMAB",
+          "existingPcs": [],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Essaouira to Marrakech Transfer",
+            "location": "Marrakech",
+            "businessUnit": "",
+            "serviceType": "Transport",
+            "priceCategory": "",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          }
+        },
+        {
           "id": "P9::gite omar id mansour",
           "service": "Gite Omar Id Mansour",
           "packages": [
@@ -23173,6 +23154,63 @@ window.ISSUE_DATA = {
             "supplierName": "",
             "comment": ""
           }
+        },
+        {
+          "id": "P9::home-cooked lunch",
+          "service": "Home-Cooked Lunch",
+          "packages": [
+            "Atlas Discovery"
+          ],
+          "action": "ST/template location does not match Prod location. Confirm which location the service should use.",
+          "also": "",
+          "fields": {
+            "TM package": "Atlas Discovery",
+            "Prod exists": "Yes",
+            "Prod Name": "Home-Cooked Lunch",
+            "Prod Id": "a1HSo00000Bz4YDMAZ",
+            "Gap": "OK — FIT and Group Tour",
+            "Template location": "Imlil",
+            "Prod location": "Ouirgane",
+            "Template type": "Meal",
+            "Prod record type": "Meal"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "Imlil",
+          "prodLocation": "Ouirgane",
+          "stType": "Meal",
+          "prodType": "Meal",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000Bz4YDMAZ",
+          "existingPcs": [],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Home-Cooked Lunch",
+            "location": "Imlil",
+            "businessUnit": "",
+            "serviceType": "Meal",
+            "priceCategory": "",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          },
+          "nariComments": [
+            {
+              "package": "The Sahara Loop",
+              "note": "Use Prod",
+              "prodName": "Home-Cooked Lunch",
+              "prodPc": "Per Person"
+            }
+          ]
         },
         {
           "id": "P9::hotel parador",
@@ -23876,6 +23914,63 @@ window.ISSUE_DATA = {
           ]
         },
         {
+          "id": "P9::local embroidery workshop visit",
+          "service": "Local Embroidery Workshop Visit",
+          "packages": [
+            "The Sahara Loop"
+          ],
+          "action": "ST/template location does not match Prod location. Confirm which location the service should use.",
+          "also": "",
+          "fields": {
+            "TM package": "The Sahara Loop",
+            "Prod exists": "Yes",
+            "Prod Name": "Local Embroidery Workshop Visit",
+            "Prod Id": "a1HSo00000Bz3ttMAB",
+            "Gap": "OK — FIT and Group Tour",
+            "Template location": "Ouarzazate",
+            "Prod location": "Ait Benhaddou",
+            "Template type": "Activity",
+            "Prod record type": "Activity"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "Ouarzazate",
+          "prodLocation": "Ait Benhaddou",
+          "stType": "Activity",
+          "prodType": "Activity",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000Bz3ttMAB",
+          "existingPcs": [],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Local Embroidery Workshop Visit",
+            "location": "Ouarzazate",
+            "businessUnit": "",
+            "serviceType": "Activity",
+            "priceCategory": "",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          },
+          "nariComments": [
+            {
+              "package": "The Sahara Loop",
+              "note": "Use Prod",
+              "prodName": "Local Embroidery Workshop Visit",
+              "prodPc": "Per Person"
+            }
+          ]
+        },
+        {
           "id": "P9::local guide - half day chefchaouen",
           "service": "Local Guide - Half Day Chefchaouen",
           "packages": [
@@ -24257,8 +24352,8 @@ window.ISSUE_DATA = {
           }
         },
         {
-          "id": "P9::mhamid to foum zguid via erg chigaga 4x4",
-          "service": "Mhamid to Foum Zguid via Erg Chigaga 4X4",
+          "id": "P9::mhamid to mhamid via erg chigaga 4x4",
+          "service": "Mhamid to Mhamid via Erg Chigaga 4X4",
           "packages": [
             "Draa & the deep desert"
           ],
@@ -24267,8 +24362,8 @@ window.ISSUE_DATA = {
           "fields": {
             "TM package": "Draa & the deep desert",
             "Prod exists": "Yes",
-            "Prod Name": "Mhamid to Foum Zguid via Erg Chigaga 4X4",
-            "Prod Id": "a1HVk000000aBpSMAU",
+            "Prod Name": "Mhamid to Mhamid via Erg Chigaga 4X4",
+            "Prod Id": "a1HSo00000BxjyrMAB",
             "Gap": "OK — FIT and Group Tour",
             "Template location": "Erg Chigaga",
             "Prod location": "M'hamid",
@@ -24286,12 +24381,12 @@ window.ISSUE_DATA = {
           "prodType": "Transport",
           "saTemplateName": "",
           "prodAgreement": "",
-          "prodId": "a1HVk000000aBpSMAU",
+          "prodId": "a1HSo00000BxjyrMAB",
           "existingPcs": [],
           "priceCompare": [],
           "stPriceDates": "",
           "formDefaults": {
-            "name": "Mhamid to Foum Zguid via Erg Chigaga 4X4",
+            "name": "Mhamid to Mhamid via Erg Chigaga 4X4",
             "location": "Erg Chigaga",
             "businessUnit": "",
             "serviceType": "Transport",
@@ -24320,7 +24415,7 @@ window.ISSUE_DATA = {
             "Draa & the deep desert"
           ],
           "action": "ST/template location does not match Prod location. Confirm which location the service should use.",
-          "also": "Also listed in P10",
+          "also": "",
           "fields": {
             "TM package": "Draa & the deep desert",
             "Prod exists": "Yes",
@@ -24329,9 +24424,8 @@ window.ISSUE_DATA = {
             "Gap": "OK — FIT and Group Tour",
             "Template location": "Erg Chigaga",
             "Prod location": "Erg Chegaga",
-            "Template type": "Acitivuty",
-            "Prod record type": "Activity",
-            "Also listed in": "Also listed in P10"
+            "Template type": "Activity",
+            "Prod record type": "Activity"
           },
           "fuzzyService": [],
           "fuzzyPc": [],
@@ -24340,7 +24434,7 @@ window.ISSUE_DATA = {
           "prodSupplier": "",
           "stLocation": "Erg Chigaga",
           "prodLocation": "Erg Chegaga",
-          "stType": "Acitivuty",
+          "stType": "Activity",
           "prodType": "Activity",
           "saTemplateName": "",
           "prodAgreement": "",
@@ -24352,7 +24446,7 @@ window.ISSUE_DATA = {
             "name": "One-Hour Camel ride (Camp Aladdin)",
             "location": "Erg Chigaga",
             "businessUnit": "",
-            "serviceType": "Acitivuty",
+            "serviceType": "Activity",
             "priceCategory": "",
             "priceSeason": "",
             "priceSeasonDates": "",
@@ -24847,7 +24941,7 @@ window.ISSUE_DATA = {
       "workbook": "pricing",
       "help": "Package/ST type has no overlap with the Prod record type. Pick Prod, keep ST, or No if both are wrong.",
       "choice": "type",
-      "count": 43,
+      "count": 45,
       "issues": [
         {
           "id": "P10::5 days package morocco expedition: women in focus hike",
@@ -24897,6 +24991,63 @@ window.ISSUE_DATA = {
             "supplierName": "",
             "comment": ""
           }
+        },
+        {
+          "id": "P10::amazigh brunch in the valley",
+          "service": "Amazigh Brunch in the Valley",
+          "packages": [
+            "The Sahara Loop"
+          ],
+          "action": "Package/ST type does not match Prod record type. Confirm whether this is a real type error or different picklists.",
+          "also": "",
+          "fields": {
+            "TM package": "The Sahara Loop",
+            "Prod exists": "Yes",
+            "Prod Name": "Amazigh Brunch in the Valley",
+            "Prod Id": "a1HSo00000Bz3x7MAB",
+            "Gap": "OK — FIT and Group Tour",
+            "Template location": "Todra Gorge",
+            "Prod location": "Todra Gorge",
+            "Template type": "Meal",
+            "Prod record type": "Activity"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "Todra Gorge",
+          "prodLocation": "Todra Gorge",
+          "stType": "Meal",
+          "prodType": "Activity",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000Bz3x7MAB",
+          "existingPcs": [],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Amazigh Brunch in the Valley",
+            "location": "Todra Gorge",
+            "businessUnit": "",
+            "serviceType": "Meal",
+            "priceCategory": "",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          },
+          "nariComments": [
+            {
+              "package": "The Sahara Loop",
+              "note": "Use Prod",
+              "prodName": "Amazigh Brunch in the Valley",
+              "prodPc": "Per Person"
+            }
+          ]
         },
         {
           "id": "P10::bicycle cleaning",
@@ -24998,6 +25149,64 @@ window.ISSUE_DATA = {
             "supplierName": "",
             "comment": ""
           }
+        },
+        {
+          "id": "P10::camel ride - sunset",
+          "service": "Camel Ride - Sunset",
+          "packages": [
+            "The Sahara Loop"
+          ],
+          "action": "Package/ST type does not match Prod record type. Confirm whether this is a real type error or different picklists.",
+          "also": "Also listed in P9",
+          "fields": {
+            "TM package": "The Sahara Loop",
+            "Prod exists": "Yes",
+            "Prod Name": "Camel Ride - Sunset",
+            "Prod Id": "a1HVk000001yGcPMAU",
+            "Gap": "OK — FIT and Group Tour",
+            "Template location": "Merzouga",
+            "Prod location": "Merzouga",
+            "Template type": "Accommodation",
+            "Prod record type": "Activity",
+            "Also listed in": "Also listed in P9"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "Merzouga",
+          "prodLocation": "Merzouga",
+          "stType": "Accommodation",
+          "prodType": "Activity",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HVk000001yGcPMAU",
+          "existingPcs": [],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Camel Ride - Sunset",
+            "location": "Merzouga",
+            "businessUnit": "",
+            "serviceType": "Accommodation",
+            "priceCategory": "",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          },
+          "nariComments": [
+            {
+              "package": "The Sahara Loop",
+              "note": "Use Prod",
+              "prodName": "Camel Ride - Sunset",
+              "prodPc": "Per Person"
+            }
+          ]
         },
         {
           "id": "P10::casablanca airport to city hotel group transfer",
@@ -25701,7 +25910,7 @@ window.ISSUE_DATA = {
           "id": "P10::local guide half day essaouira",
           "service": "Local Guide Half Day Essaouira",
           "packages": [
-            "Essaouira Extention",
+            "Essaouira Extension",
             "South Morocco with Agafay",
             "SGA XMPX",
             "SGA XMSC",
@@ -25710,7 +25919,7 @@ window.ISSUE_DATA = {
           "action": "Package/ST type does not match Prod record type. Confirm whether this is a real type error or different picklists.",
           "also": "Also listed in P4",
           "fields": {
-            "TM package": "Essaouira Extention",
+            "TM package": "Essaouira Extension",
             "Prod exists": "Yes",
             "Prod Name": "Local Guide Half Day Essaouira",
             "Prod Id": "a1HVk000000aBpuMAE",
@@ -25830,6 +26039,12 @@ window.ISSUE_DATA = {
             "comment": ""
           },
           "nariComments": [
+            {
+              "package": "Sahara crossing (Rev)",
+              "note": "Use Prod",
+              "prodName": "",
+              "prodPc": ""
+            },
             {
               "package": "The Blue North (Rev)",
               "note": "Use Prod",
@@ -26905,64 +27120,6 @@ window.ISSUE_DATA = {
           }
         },
         {
-          "id": "P10::one-hour camel ride (camp aladdin)",
-          "service": "One-Hour Camel ride (Camp Aladdin)",
-          "packages": [
-            "Draa & the deep desert"
-          ],
-          "action": "Package/ST type does not match Prod record type. Confirm whether this is a real type error or different picklists.",
-          "also": "Also listed in P9",
-          "fields": {
-            "TM package": "Draa & the deep desert",
-            "Prod exists": "Yes",
-            "Prod Name": "One-Hour Camel ride (Camp Aladdin)",
-            "Prod Id": "a1HSo00000BcMVpMAN",
-            "Gap": "OK — FIT and Group Tour",
-            "Template location": "Erg Chigaga",
-            "Prod location": "Erg Chegaga",
-            "Template type": "Acitivuty",
-            "Prod record type": "Activity",
-            "Also listed in": "Also listed in P9"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "Erg Chigaga",
-          "prodLocation": "Erg Chegaga",
-          "stType": "Acitivuty",
-          "prodType": "Activity",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "a1HSo00000BcMVpMAN",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "One-Hour Camel ride (Camp Aladdin)",
-            "location": "Erg Chigaga",
-            "businessUnit": "",
-            "serviceType": "Acitivuty",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": ""
-          },
-          "nariComments": [
-            {
-              "package": "Draa & the deep desert",
-              "note": "Use Prod",
-              "prodName": "One-Hour Camel ride (Camp Aladdin)",
-              "prodPc": "Per Person"
-            }
-          ]
-        },
-        {
           "id": "P10::oukaimden local guide",
           "service": "Oukaimden Local Guide",
           "packages": [
@@ -27191,7 +27348,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Tipping Kitty - XMPM",
             "Prod Id": "a1HVk000000aBrsMAE",
-            "Gap": "Group Tour only",
+            "Gap": "OK — FIT and Group Tour",
             "Template location": "Casablanca",
             "Prod location": "Casablanca",
             "Template type": "Activity",
@@ -27226,103 +27383,48 @@ window.ISSUE_DATA = {
             "supplierName": "",
             "comment": ""
           }
-        }
-      ]
-    },
-    {
-      "id": "P11",
-      "title": "PC is N/A",
-      "sheet": "P11 PC is NA",
-      "workbook": "pricing",
-      "help": "Package price category is the N/A placeholder. Yes = replace N/A with a real PC. No = not this service.",
-      "choice": "done",
-      "count": 2,
-      "issues": [
-        {
-          "id": "P11::free time",
-          "service": "Free Time",
-          "packages": [
-            "The Imperial Table"
-          ],
-          "action": "Package price category is N/A (placeholder). Replace with a real PC before import.",
-          "also": "Also listed in P1",
-          "fields": {
-            "TM package": "The Imperial Table",
-            "Prod exists": "No",
-            "Package PCs": "N/A",
-            "Gap": "Not on Prod",
-            "Also listed in": "Also listed in P1",
-            "In Service Template": "No"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "fullyMissing": true,
-          "formDefaults": {
-            "name": "Free Time",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "N/A",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": ""
-          }
         },
         {
-          "id": "P11::moulay driss couscous lunch",
-          "service": "Moulay Driss Couscous Lunch",
+          "id": "P10::wine tasting & lunch at val d'argan",
+          "service": "Wine Tasting & Lunch at Val d'Argan",
           "packages": [
-            "The Imperial Table"
+            "South Morocco with Agafay"
           ],
-          "action": "Package price category is N/A (placeholder). Replace with a real PC before import.",
-          "also": "Also listed in P2",
+          "action": "Package/ST type does not match Prod record type. Confirm whether this is a real type error or different picklists.",
+          "also": "Also listed in P4",
           "fields": {
-            "TM package": "The Imperial Table",
-            "Prod exists": "No",
-            "Package PCs": "N/A",
-            "ST PCs": "Per Crew; Per Person",
-            "Gap": "Not on Prod",
-            "Also listed in": "Also listed in P2",
-            "In Service Template": "Yes"
+            "TM package": "South Morocco with Agafay",
+            "Prod exists": "Yes",
+            "Prod Name": "Wine Tasting & Lunch at Val d'Argan",
+            "Prod Id": "a1HSo00000Bz21lMAB",
+            "Gap": "OK — FIT and Group Tour",
+            "Template location": "Essaouira",
+            "Prod location": "Essaouira",
+            "Template type": "Meal",
+            "Prod record type": "Activity",
+            "Also listed in": "Also listed in P4"
           },
           "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
+          "stLocation": "Essaouira",
+          "prodLocation": "Essaouira",
+          "stType": "Meal",
+          "prodType": "Activity",
           "saTemplateName": "",
           "prodAgreement": "",
-          "prodId": "",
+          "prodId": "a1HSo00000Bz21lMAB",
           "existingPcs": [],
           "priceCompare": [],
           "stPriceDates": "",
           "formDefaults": {
-            "name": "Moulay Driss Couscous Lunch",
-            "location": "",
+            "name": "Wine Tasting & Lunch at Val d'Argan",
+            "location": "Essaouira",
             "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "N/A",
+            "serviceType": "Meal",
+            "priceCategory": "",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -27339,13 +27441,23 @@ window.ISSUE_DATA = {
       ]
     },
     {
+      "id": "P11",
+      "title": "PC is N/A",
+      "sheet": "P11 PC is NA",
+      "workbook": "pricing",
+      "help": "Package price category is the N/A placeholder. Yes = replace N/A with a real PC. No = not this service.",
+      "choice": "done",
+      "count": 0,
+      "issues": []
+    },
+    {
       "id": "SA1",
       "title": "No Prod agreement",
       "sheet": "SA1 No Prod agreement",
       "workbook": "agreements",
       "help": "No Prod agreement. Yes = create a new supplier agreement (fill the fields). No = not needed for this service.",
       "choice": "sa-create",
-      "count": 58,
+      "count": 48,
       "issues": [
         {
           "id": "SA1::1 hour surf lesson",
@@ -27391,50 +27503,6 @@ window.ISSUE_DATA = {
             "price": "",
             "priceCurrency": "MAD",
             "supplierName": "Hotel Ocean Vagabond",
-            "comment": ""
-          }
-        },
-        {
-          "id": "SA1::afternoon hammam & massage - mythic oriental spa",
-          "service": "Afternoon Hammam & Massage - Mythic Oriental Spa",
-          "packages": [
-            "South Morocco with Agafay"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "",
-          "fields": {
-            "TM package": "South Morocco with Agafay",
-            "Prod exists": "No",
-            "Agreement": "—",
-            "Agreement source": "—"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "—",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Afternoon Hammam & Massage - Mythic Oriental Spa",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
             "comment": ""
           }
         },
@@ -27489,20 +27557,26 @@ window.ISSUE_DATA = {
           }
         },
         {
-          "id": "SA1::amazigh brunch in the valley",
-          "service": "Amazigh Brunch in the Valley",
+          "id": "SA1::agafay- marrakech",
+          "service": "Agafay- Marrakech",
           "packages": [
-            "The Sahara Loop"
+            "Agafay Extension"
           ],
           "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
           "also": "",
           "fields": {
-            "TM package": "The Sahara Loop",
+            "TM package": "Agafay Extension",
             "Prod exists": "No",
             "Agreement": "—",
             "Agreement source": "—"
           },
-          "fuzzyService": [],
+          "fuzzyService": [
+            {
+              "from": "",
+              "value": "Marrakech to Agafay Private Transfer - MOX",
+              "score": 75.0
+            }
+          ],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
@@ -27518,7 +27592,7 @@ window.ISSUE_DATA = {
           "priceCompare": [],
           "stPriceDates": "",
           "formDefaults": {
-            "name": "Amazigh Brunch in the Valley",
+            "name": "Agafay- Marrakech",
             "location": "",
             "businessUnit": "",
             "serviceType": "",
@@ -27530,15 +27604,7 @@ window.ISSUE_DATA = {
             "priceCurrency": "MAD",
             "supplierName": "",
             "comment": ""
-          },
-          "nariComments": [
-            {
-              "package": "The Sahara Loop",
-              "note": "Use Prod",
-              "prodName": "Amazigh Brunch in the Valley",
-              "prodPc": "Per Person"
-            }
-          ]
+          }
         },
         {
           "id": "SA1::azrou cedar forest & barbary macaques visit",
@@ -28017,119 +28083,6 @@ window.ISSUE_DATA = {
           }
         },
         {
-          "id": "SA1::domaine de la roseraie resort and spa hb",
-          "service": "Domaine de la Roseraie Resort and Spa HB",
-          "packages": [
-            "South Morocco with Agafay",
-            "The Sahara Loop"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "",
-          "fields": {
-            "TM package": "South Morocco with Agafay",
-            "Prod exists": "No",
-            "Agreement": "—",
-            "Agreement source": "—"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "—",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Domaine de la Roseraie Resort and Spa HB",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": ""
-          },
-          "nariComments": [
-            {
-              "package": "The Sahara Loop",
-              "note": "Use Prod",
-              "prodName": "Domaine de la Roseraie Resort and Spa HB",
-              "prodPc": "Twin - Standard Room"
-            }
-          ]
-        },
-        {
-          "id": "SA1::farewell dinner marrakech - el fassia restaurant",
-          "service": "Farewell Dinner Marrakech - El Fassia Restaurant",
-          "packages": [
-            "South Morocco with Agafay"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "",
-          "fields": {
-            "TM package": "South Morocco with Agafay",
-            "ST supplier": "DMC Morocco - Cash Paid Services",
-            "Prod exists": "No",
-            "Agreement": "—",
-            "Agreement source": "—"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Farewell Dinner",
-              "score": 92.0
-            },
-            {
-              "from": "",
-              "value": "Farewell Dinner at Restaurant",
-              "score": 68.0
-            }
-          ],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "DMC Morocco - Cash Paid Services",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "—",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Farewell Dinner Marrakech - El Fassia Restaurant",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "DMC Morocco - Cash Paid Services",
-            "comment": "Service already exist"
-          },
-          "stComments": [
-            "Service already exist"
-          ],
-          "stCommentImport": "Service already exist"
-        },
-        {
           "id": "SA1::farewell dinner riad el maha",
           "service": "Farewell dinner Riad El Maha",
           "packages": [
@@ -28176,115 +28129,6 @@ window.ISSUE_DATA = {
             "supplierName": "Riad Al Maha",
             "comment": ""
           }
-        },
-        {
-          "id": "SA1::free time",
-          "service": "Free Time",
-          "packages": [
-            "The Imperial Table"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "",
-          "fields": {
-            "TM package": "The Imperial Table",
-            "Prod exists": "No",
-            "Agreement": "—",
-            "Agreement source": "—"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "—",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Free Time",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": ""
-          }
-        },
-        {
-          "id": "SA1::home-cooked lunch",
-          "service": "Home-Cooked Lunch",
-          "packages": [
-            "Atlas Discovery",
-            "South Morocco with Agafay",
-            "The Sahara Loop"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "",
-          "fields": {
-            "TM package": "Atlas Discovery",
-            "Prod exists": "No",
-            "Agreement": "—",
-            "Agreement source": "—"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Local Home Cooked Lunch",
-              "score": 99.0
-            },
-            {
-              "from": "",
-              "value": "Luxor Home Cooked Lunch",
-              "score": 83.0
-            }
-          ],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "—",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Home-Cooked Lunch",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": ""
-          },
-          "nariComments": [
-            {
-              "package": "The Sahara Loop",
-              "note": "Use Prod",
-              "prodName": "Home-Cooked Lunch",
-              "prodPc": "Per Person"
-            }
-          ]
         },
         {
           "id": "SA1::hotel caspien",
@@ -28499,59 +28343,6 @@ window.ISSUE_DATA = {
           ]
         },
         {
-          "id": "SA1::kasbah africa hb",
-          "service": "Kasbah Africa HB",
-          "packages": [
-            "South Morocco with Agafay",
-            "The Sahara Loop"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "",
-          "fields": {
-            "TM package": "South Morocco with Agafay",
-            "Prod exists": "No",
-            "Agreement": "—",
-            "Agreement source": "—"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "—",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Kasbah Africa HB",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": ""
-          },
-          "nariComments": [
-            {
-              "package": "The Sahara Loop",
-              "note": "Use Prod",
-              "prodName": "Kasbah Africa HB",
-              "prodPc": "Twin - Standard Room"
-            }
-          ]
-        },
-        {
           "id": "SA1::kasbah itrane",
           "service": "Kasbah Itrane",
           "packages": [
@@ -28697,67 +28488,15 @@ window.ISSUE_DATA = {
           }
         },
         {
-          "id": "SA1::local embroidery workshop visit",
-          "service": "Local Embroidery Workshop Visit",
+          "id": "SA1::marrakech -agafay- late afternoon transfers for dunes and desert camel ride activity",
+          "service": "Marrakech -Agafay- Late afternoon transfers for dunes and desert Camel ride activity",
           "packages": [
-            "The Sahara Loop"
+            "Agafay Extension"
           ],
           "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
           "also": "",
           "fields": {
-            "TM package": "The Sahara Loop",
-            "Prod exists": "No",
-            "Agreement": "—",
-            "Agreement source": "—"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "—",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Local Embroidery Workshop Visit",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": ""
-          },
-          "nariComments": [
-            {
-              "package": "The Sahara Loop",
-              "note": "Use Prod",
-              "prodName": "Local Embroidery Workshop Visit",
-              "prodPc": "Per Person"
-            }
-          ]
-        },
-        {
-          "id": "SA1::lunch en route",
-          "service": "Lunch En Route",
-          "packages": [
-            "The Sahara Loop"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "",
-          "fields": {
-            "TM package": "The Sahara Loop",
+            "TM package": "Agafay Extension",
             "Prod exists": "No",
             "Agreement": "—",
             "Agreement source": "—"
@@ -28765,12 +28504,7 @@ window.ISSUE_DATA = {
           "fuzzyService": [
             {
               "from": "",
-              "value": "Lunch en route to Pushkar from Jaipur",
-              "score": 92.0
-            },
-            {
-              "from": "",
-              "value": "Lunch en route Sulawesi",
+              "value": "Camel Ride",
               "score": 92.0
             }
           ],
@@ -28789,7 +28523,63 @@ window.ISSUE_DATA = {
           "priceCompare": [],
           "stPriceDates": "",
           "formDefaults": {
-            "name": "Lunch En Route",
+            "name": "Marrakech -Agafay- Late afternoon transfers for dunes and desert Camel ride activity",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          }
+        },
+        {
+          "id": "SA1::medfouna cooking demonstration",
+          "service": "Medfouna Cooking Demonstration",
+          "packages": [
+            "Sahara Crossing",
+            "Sahara crossing (Rev)"
+          ],
+          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
+          "also": "",
+          "fields": {
+            "TM package": "Sahara Crossing",
+            "Prod exists": "No",
+            "Agreement": "—",
+            "Agreement source": "—"
+          },
+          "fuzzyService": [
+            {
+              "from": "",
+              "value": "Madfouna Cooking Demonstration",
+              "score": 73.0
+            },
+            {
+              "from": "",
+              "value": "Bread Cooking Demonstration",
+              "score": 67.0
+            }
+          ],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "—",
+          "prodId": "",
+          "existingPcs": [],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Medfouna Cooking Demonstration",
             "location": "",
             "businessUnit": "",
             "serviceType": "",
@@ -28804,10 +28594,16 @@ window.ISSUE_DATA = {
           },
           "nariComments": [
             {
-              "package": "The Sahara Loop",
+              "package": "Sahara Crossing",
               "note": "Use Prod",
-              "prodName": "Lunch En Route",
+              "prodName": "Medfouna Cooking Demonstration",
               "prodPc": "Per Person"
+            },
+            {
+              "package": "Sahara crossing (Rev)",
+              "note": "Lunch",
+              "prodName": "Use Prod",
+              "prodPc": ""
             }
           ]
         },
@@ -28962,57 +28758,6 @@ window.ISSUE_DATA = {
           "stCommentImport": "Service Has been already loaded with FIT Rates"
         },
         {
-          "id": "SA1::mia camp hb",
-          "service": "Mia Camp HB",
-          "packages": [
-            "Agafay Extension",
-            "South Morocco with Agafay"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "",
-          "fields": {
-            "TM package": "Agafay Extension",
-            "ST supplier": "Mia Hotels",
-            "Prod exists": "No",
-            "Agreement": "—",
-            "Agreement source": "—"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "Mia Hotels",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "—",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Mia Camp HB",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "Mia Hotels",
-            "comment": "Service Has been already loaded with FIT Rates"
-          },
-          "stComments": [
-            "Service Has been already loaded with FIT Rates",
-            "Service Has been already loaded with FIT Rates - Estimated Rates"
-          ],
-          "stCommentImport": "Service Has been already loaded with FIT Rates"
-        },
-        {
           "id": "SA1::moulay driss couscous lunch",
           "service": "Moulay Driss Couscous Lunch",
           "packages": [
@@ -29071,16 +28816,13 @@ window.ISSUE_DATA = {
           "id": "SA1::private vehicle & driver",
           "service": "Private Vehicle & Driver",
           "packages": [
-            "Agafay Extension",
             "Atlas Discovery",
-            "Essaouira Extention",
-            "South Morocco with Agafay",
             "The Imperial Table"
           ],
           "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
           "also": "",
           "fields": {
-            "TM package": "Agafay Extension",
+            "TM package": "Atlas Discovery",
             "Prod exists": "No",
             "Agreement": "—",
             "Agreement source": "—"
@@ -29179,8 +28921,7 @@ window.ISSUE_DATA = {
           "packages": [
             "Atlas Discovery",
             "CAS to MAR - Train",
-            "MAR to CAS - Train",
-            "South Morocco with Agafay"
+            "MAR to CAS - Train"
           ],
           "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
           "also": "",
@@ -29230,69 +28971,6 @@ window.ISSUE_DATA = {
             "Service already exists in Kaptio with same rates for FIT/Group Series for 2027"
           ],
           "stCommentImport": "Service already exists in Kaptio with same rates for FIT/Group Series for 2027"
-        },
-        {
-          "id": "SA1::riad chbanate",
-          "service": "Riad Chbanate",
-          "packages": [
-            "Essaouira Extention",
-            "South Morocco with Agafay"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "Also listed in SA3",
-          "fields": {
-            "TM package": "Essaouira Extention",
-            "ST supplier": "2 Ciels Luxury Boutique",
-            "Prod exists": "No",
-            "SA template name": "Riad Chbanate 2026-2027",
-            "Agreement": "—",
-            "Agreement source": "—",
-            "Also listed in": "Also listed in SA3"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Riad Chbanate-Standard",
-              "score": 92.0
-            },
-            {
-              "from": "",
-              "value": "Riad Chbanate HB",
-              "score": 92.0
-            }
-          ],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "2 Ciels Luxury Boutique",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "Riad Chbanate 2026-2027",
-          "prodAgreement": "—",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Riad Chbanate",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "2 Ciels Luxury Boutique",
-            "comment": "Service Already Exist"
-          },
-          "stComments": [
-            "Service Already Exist"
-          ],
-          "stCommentImport": "Service Already Exist"
         },
         {
           "id": "SA1::riad fes ziyat & spa",
@@ -29503,64 +29181,6 @@ window.ISSUE_DATA = {
             "supplierName": "Zouhair Khaznaoui  Storry telling",
             "comment": ""
           }
-        },
-        {
-          "id": "SA1::todra gorge visit",
-          "service": "Todra Gorge Visit",
-          "packages": [
-            "The Sahara Loop"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "",
-          "fields": {
-            "TM package": "The Sahara Loop",
-            "Prod exists": "No",
-            "Agreement": "—",
-            "Agreement source": "—"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Vintgar Gorge Visit",
-              "score": 64.0
-            }
-          ],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "—",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Todra Gorge Visit",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": ""
-          },
-          "nariComments": [
-            {
-              "package": "The Sahara Loop",
-              "note": "Use Prod",
-              "prodName": "Todra Gorge Visit",
-              "prodPc": "Per Group"
-            }
-          ]
         },
         {
           "id": "SA1::train ticket  1st class",
@@ -29882,61 +29502,6 @@ window.ISSUE_DATA = {
             "Service does not exist in Kaptio - Menu classique only"
           ],
           "stCommentImport": "Service does not exist in Kaptio - Menu classique + Package Dégustation Premium"
-        },
-        {
-          "id": "SA1::wine tasting & lunch at val d'argan",
-          "service": "Wine Tasting & Lunch at Val d'Argan",
-          "packages": [
-            "South Morocco with Agafay"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "",
-          "fields": {
-            "TM package": "South Morocco with Agafay",
-            "ST supplier": "LES DOMAINES DU VAL D'ARGAN",
-            "Prod exists": "No",
-            "Agreement": "—",
-            "Agreement source": "—"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Wine Tasting",
-              "score": 92.0
-            }
-          ],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "LES DOMAINES DU VAL D'ARGAN",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "—",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Wine Tasting & Lunch at Val d'Argan",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "LES DOMAINES DU VAL D'ARGAN",
-            "comment": "Service does not exist in Kaptio"
-          },
-          "stComments": [
-            "Service does not exist in Kaptio"
-          ],
-          "stCommentImport": "Service does not exist in Kaptio"
         },
         {
           "id": "SA1::xmkc & xmkn casablanca placeholder",
@@ -32298,26 +31863,23 @@ window.ISSUE_DATA = {
           "action": "SA template name does not match the Prod agreement. Align the template name or confirm the Prod agreement is the one to use.",
           "also": "",
           "fields": {
-            "Prod supplier": "Hotel Rose Valley",
-            "Prod exists": "Yes",
-            "Prod Id": "a1HVk000000aBqPMAU",
+            "Prod exists": "No",
             "SA template name": "Hotel Rose Valley 2026-2027",
-            "Prod agreement": "Jan 2026 - Dec 2027",
-            "Name match": "No",
-            "Agreement source": "Account-level"
+            "Prod agreement": "—",
+            "Agreement source": "—"
           },
           "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
-          "prodSupplier": "Hotel Rose Valley",
+          "prodSupplier": "",
           "stLocation": "",
           "prodLocation": "",
           "stType": "",
           "prodType": "",
           "saTemplateName": "Hotel Rose Valley 2026-2027",
-          "prodAgreement": "Jan 2026 - Dec 2027",
-          "prodId": "a1HVk000000aBqPMAU",
+          "prodAgreement": "—",
+          "prodId": "",
           "existingPcs": [],
           "priceCompare": [],
           "stPriceDates": "",
@@ -32332,21 +31894,13 @@ window.ISSUE_DATA = {
             "pricelist": "",
             "price": "",
             "priceCurrency": "MAD",
-            "supplierName": "Hotel Rose Valley",
+            "supplierName": "",
             "comment": "Service already in Kaptio with sames rates for IG and FIT for 2026/2027"
           },
           "stComments": [
             "Service already in Kaptio with sames rates for IG and FIT for 2026/2027"
           ],
-          "stCommentImport": "Service already in Kaptio with sames rates for IG and FIT for 2026/2027",
-          "nariComments": [
-            {
-              "package": "Draa & the deep desert",
-              "note": "Use Prod",
-              "prodName": "Hotel Rose Valley",
-              "prodPc": "Twin - Standard Room"
-            }
-          ]
+          "stCommentImport": "Service already in Kaptio with sames rates for IG and FIT for 2026/2027"
         },
         {
           "id": "SA3::hotel swani",
@@ -34002,13 +33556,12 @@ window.ISSUE_DATA = {
             "Riad Chbanate 2026-2027"
           ],
           "action": "SA template name does not match the Prod agreement. Align the template name or confirm the Prod agreement is the one to use.",
-          "also": "Also listed in SA1",
+          "also": "",
           "fields": {
             "Prod exists": "No",
             "SA template name": "Riad Chbanate 2026-2027",
             "Prod agreement": "—",
-            "Agreement source": "—",
-            "Also listed in": "Also listed in SA1"
+            "Agreement source": "—"
           },
           "fuzzyService": [],
           "fuzzyPc": [],
@@ -35714,7 +35267,7 @@ window.ISSUE_DATA = {
           "packages": [
             "Atlantic shore",
             "Atlantic shore (Rev)",
-            "Essaouira Extention",
+            "Essaouira Extension",
             "South Morocco with Agafay"
           ],
           "action": "ST supplier does not match the Prod supplier. Confirm which account this service/agreement should use.",
@@ -35937,9 +35490,9 @@ window.ISSUE_DATA = {
       ]
     }
   ],
-  "total": 476,
+  "total": 467,
   "stCommentsSource": "Service Template Comment column (20 Nov workbook + Siham CSV extras). Notes only, not Yes/No.",
-  "stCommentsCards": 175,
+  "stCommentsCards": 166,
   "nariCommentsSource": "Nari Notes on Atlantic Imperials (Rev), The Blue North, and C1 Blue North Gateway. Notes only, not Yes/No.",
-  "nariCommentsCards": 126
+  "nariCommentsCards": 123
 };

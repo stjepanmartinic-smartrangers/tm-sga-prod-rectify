@@ -1,6 +1,6 @@
 window.ISSUE_DATA = {
-  "generated": "10 Dec 2026",
-  "source": "SGA vs Prod from Templates_101202026.xlsx",
+  "generated": "11 Dec 2026",
+  "source": "SGA vs Prod from Templates_11122026.xlsx",
   "org": "IntrepidProd (read-only extract)",
   "sheets": [
     {
@@ -10,7 +10,7 @@ window.ISSUE_DATA = {
       "workbook": "pricing",
       "help": "On a TM package, not on ST, and no exact Prod Item. If Prod already has the same name, that is fine — clone from Prod (no P1 card). SGA itineraries are not listed. Yes = add it using a fuzzy Prod name if valid. No = brand new — fill the Service Template fields.",
       "choice": "fuzzy-service",
-      "count": 10,
+      "count": 9,
       "issues": [
         {
           "id": "P1::afternoon hammam experience - mythic oriental spa",
@@ -31,13 +31,7 @@ window.ISSUE_DATA = {
             "Template type": "Activity",
             "In Service Template": "No"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Afternoon Hammam Experience",
-              "score": 92.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
@@ -87,13 +81,7 @@ window.ISSUE_DATA = {
             "Template type": "Accommodation",
             "In Service Template": "No"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Hotel Xaluca Dades HB",
-              "score": 64.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
@@ -152,18 +140,7 @@ window.ISSUE_DATA = {
             "Template type": "Activity",
             "In Service Template": "No"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Madfouna Cooking Demonstration",
-              "score": 73.0
-            },
-            {
-              "from": "",
-              "value": "Bread Cooking Demonstration",
-              "score": 67.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
@@ -212,8 +189,7 @@ window.ISSUE_DATA = {
           "id": "P1::private vehicle & driver",
           "service": "Private Vehicle & Driver",
           "packages": [
-            "Atlas Discovery",
-            "The Imperial Table"
+            "Atlas Discovery"
           ],
           "action": "Not on ST and not an exact Prod Item. Add it to the Service Template, or pick a fuzzy Prod name if that match is valid.",
           "also": "",
@@ -279,13 +255,7 @@ window.ISSUE_DATA = {
             "Template type": "Transport",
             "In Service Template": "No"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Train ticket Fes to Casa - 1st class",
-              "score": 75.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
@@ -336,25 +306,8 @@ window.ISSUE_DATA = {
             "Template type": "Transport",
             "In Service Template": "No"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Hotel to Train Station",
-              "score": 92.0
-            },
-            {
-              "from": "",
-              "value": "Casablanca Hotel to Train Station Private Transfer",
-              "score": 75.0
-            }
-          ],
-          "fuzzyPc": [
-            {
-              "from": "Banded",
-              "value": "Per Vehicle (Banded) Max 17",
-              "score": 92.0
-            }
-          ],
+          "fuzzyService": [],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -404,18 +357,7 @@ window.ISSUE_DATA = {
             "Template type": "Transport",
             "In Service Template": "No"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Train Station to Hotel",
-              "score": 92.0
-            },
-            {
-              "from": "",
-              "value": "Arrival Transfer Train Station to Hotel",
-              "score": 76.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
@@ -466,13 +408,7 @@ window.ISSUE_DATA = {
             "Template type": "Transport",
             "In Service Template": "No"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Tasting Trail Fes",
-              "score": 75.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
@@ -523,13 +459,7 @@ window.ISSUE_DATA = {
             "Template type": "Transport",
             "In Service Template": "No"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Essaouira to Casablanca Transfer with Guided Tour",
-              "score": 75.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
@@ -559,56 +489,6 @@ window.ISSUE_DATA = {
             "supplierName": "",
             "comment": ""
           }
-        },
-        {
-          "id": "P1::zephyr hotel- hb",
-          "service": "Zephyr Hotel- HB",
-          "packages": [
-            "The Imperial Table"
-          ],
-          "action": "Not on ST and not an exact Prod Item. Add it to the Service Template, or pick a fuzzy Prod name if that match is valid.",
-          "also": "",
-          "fields": {
-            "TM package": "The Imperial Table",
-            "Prod exists": "No",
-            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
-            "Active price": "No",
-            "Price kind": "Not on Prod",
-            "Gap": "Not on Prod",
-            "Template location": "Ifrane",
-            "Template type": "Accommodation",
-            "In Service Template": "No"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "Ifrane",
-          "prodLocation": "",
-          "stType": "Accommodation",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "fullyMissing": true,
-          "formDefaults": {
-            "name": "Zephyr Hotel- HB",
-            "location": "Ifrane",
-            "businessUnit": "",
-            "serviceType": "Accommodation",
-            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": ""
-          }
         }
       ]
     },
@@ -619,589 +499,8 @@ window.ISSUE_DATA = {
       "workbook": "pricing",
       "help": "On package and ST, no exact Prod Item, but a close name exists. Yes = rename ST to the selected Prod name. No = treat as brand new; create from ST.",
       "choice": "fuzzy-service",
-      "count": 9,
-      "issues": [
-        {
-          "id": "P2::bread cooking demonstration",
-          "service": "Bread cooking Demonstration",
-          "packages": [
-            "Atlas Discovery",
-            "South Morocco with Agafay",
-            "SGA XMFB",
-            "SGA XMFE",
-            "SGA XMPX"
-          ],
-          "action": "If the fuzzy Prod match is valid, rename the ST service/PC to the Prod name. If not, mark it as a brand-new service.",
-          "also": "",
-          "fields": {
-            "TM package": "Atlas Discovery",
-            "ST supplier": "DMC Morocco - Cash Paid Services",
-            "Prod exists": "No",
-            "Package PCs": "Per Person",
-            "ST PCs": "Per Crew; Per Person",
-            "ST PCs missing on Prod": "Per Crew; Per Person",
-            "Active price": "No",
-            "Price kind": "Not on Prod",
-            "Gap": "Not on Prod",
-            "Template location": "Imlil",
-            "Template type": "Activity"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Madfouna Cooking Demonstration",
-              "score": 67.0
-            },
-            {
-              "from": "",
-              "value": "Couscous Cooking Demonstration",
-              "score": 64.0
-            }
-          ],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "DMC Morocco - Cash Paid Services",
-          "prodSupplier": "",
-          "stLocation": "Imlil",
-          "prodLocation": "",
-          "stType": "Activity",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Bread cooking Demonstration",
-            "location": "Imlil",
-            "businessUnit": "",
-            "serviceType": "Activity",
-            "priceCategory": "Per Person",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "DMC Morocco - Cash Paid Services",
-            "comment": "Service already exist"
-          },
-          "stComments": [
-            "Service already exist"
-          ],
-          "stCommentImport": "Service already exist"
-        },
-        {
-          "id": "P2::camp la caravane",
-          "service": "Camp la Caravane",
-          "packages": [
-            "SGA XMHA",
-            "SGA XMXC"
-          ],
-          "action": "If the fuzzy Prod match is valid, rename the ST service/PC to the Prod name. If not, mark it as a brand-new service.",
-          "also": "",
-          "fields": {
-            "TM package": "SGA XMHA",
-            "ST supplier": "Auberge La Caravane",
-            "Prod exists": "No",
-            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
-            "ST PCs": "Double - Deluxe Signature Tent; Leader Tent Single (with Shared Facilities); Leader Tent Twin (with Shared Facilities); Multishare - Tent (with Shared Facilities); Single - Deluxe Signature Tent; Twin - Deluxe Signature Tent",
-            "ST PCs missing on Prod": "Double - Deluxe Signature Tent; Leader Tent Single (with Shared Facilities); Leader Tent Twin (with Shared Facilities); Multishare - Tent (with Shared Facilities); Single - Deluxe Signature Tent; Twin - Deluxe Signature Tent",
-            "Active price": "No",
-            "Price kind": "Not on Prod",
-            "Gap": "Not on Prod",
-            "Template location": "Merzouga",
-            "Template type": "Accommodation"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Auberge la Caravane",
-              "score": 99.0
-            },
-            {
-              "from": "",
-              "value": "Camp la Caravane WeRaod",
-              "score": 92.0
-            }
-          ],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "Auberge La Caravane",
-          "prodSupplier": "",
-          "stLocation": "Merzouga",
-          "prodLocation": "",
-          "stType": "Accommodation",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Camp la Caravane",
-            "location": "Merzouga",
-            "businessUnit": "",
-            "serviceType": "Accommodation",
-            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "Auberge La Caravane",
-            "comment": "Service already in Kaptio with sames rates for IG and FIT for 2026"
-          },
-          "stComments": [
-            "Service already in Kaptio with sames rates for IG and FIT for 2026",
-            "Service exists in Kaptio.Estimated rates 20% added to 2026 Rates"
-          ],
-          "stCommentImport": "Service already in Kaptio with sames rates for IG and FIT for 2026"
-        },
-        {
-          "id": "P2::hotel caspien",
-          "service": "Hotel Caspien",
-          "packages": [
-            "Atlas Discovery",
-            "CAS to MAR - Train",
-            "MAR to CAS - Train",
-            "South Morocco with Agafay"
-          ],
-          "action": "If the fuzzy Prod match is valid, rename the ST service/PC to the Prod name. If not, mark it as a brand-new service.",
-          "also": "",
-          "fields": {
-            "TM package": "Atlas Discovery",
-            "ST supplier": "Hotel Le Caspien",
-            "Prod exists": "No",
-            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
-            "ST PCs": "Double - Standard Room; Double for Single Use; Leader Room Single - Standard; Sawadee - 2nd Leader Room; Single - Standard Room; Twin - Standard Room",
-            "ST PCs missing on Prod": "Double - Standard Room; Double for Single Use; Leader Room Single - Standard; Sawadee - 2nd Leader Room; Single - Standard Room; Twin - Standard Room",
-            "Active price": "No",
-            "Price kind": "Not on Prod",
-            "Gap": "Not on Prod",
-            "Template location": "Marrakech",
-            "Template type": "Accommodation"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Hotel Le Caspien",
-              "score": 99.0
-            }
-          ],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "Hotel Le Caspien",
-          "prodSupplier": "",
-          "stLocation": "Marrakech",
-          "prodLocation": "",
-          "stType": "Accommodation",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Hotel Caspien",
-            "location": "Marrakech",
-            "businessUnit": "",
-            "serviceType": "Accommodation",
-            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "Hotel Le Caspien",
-            "comment": "Service already exists in Kaptio with same rates for FIT/Group Series for 2027"
-          },
-          "stComments": [
-            "Service already exists in Kaptio with same rates for FIT/Group Series for 2027"
-          ],
-          "stCommentImport": "Service already exists in Kaptio with same rates for FIT/Group Series for 2027"
-        },
-        {
-          "id": "P2::mia camp",
-          "service": "Mia Camp",
-          "packages": [
-            "SGA XMPM"
-          ],
-          "action": "If the fuzzy Prod match is valid, rename the ST service/PC to the Prod name. If not, mark it as a brand-new service.",
-          "also": "Also listed in P6",
-          "fields": {
-            "TM package": "SGA XMPM",
-            "ST supplier": "Mia Hotels",
-            "Prod exists": "No",
-            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
-            "ST PCs": "Signle - Leader Tent; Single - Tent; Twin - Tent",
-            "ST PCs missing on Prod": "Signle - Leader Tent; Single - Tent; Twin - Tent",
-            "Active price": "No",
-            "Price kind": "Not on Prod",
-            "Gap": "Not on Prod",
-            "Template location": "Agafay",
-            "Template type": "Accommodation",
-            "Also listed in": "Also listed in P6"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Mia Camp Sunset Aperitif",
-              "score": 92.0
-            }
-          ],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "Mia Hotels",
-          "prodSupplier": "",
-          "stLocation": "Agafay",
-          "prodLocation": "",
-          "stType": "Accommodation",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Mia Camp",
-            "location": "Agafay",
-            "businessUnit": "",
-            "serviceType": "Accommodation",
-            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "Mia Hotels",
-            "comment": "Service Has been already loaded with FIT Rates"
-          },
-          "stComments": [
-            "Service Has been already loaded with FIT Rates",
-            "Service Has been already loaded with FIT Rates - Estimated Rates"
-          ],
-          "stCommentImport": "Service Has been already loaded with FIT Rates"
-        },
-        {
-          "id": "P2::moulay driss couscous lunch",
-          "service": "Moulay Driss Couscous Lunch",
-          "packages": [
-            "The Imperial Table"
-          ],
-          "action": "If the fuzzy Prod match is valid, rename the ST service/PC to the Prod name. If not, mark it as a brand-new service.",
-          "also": "",
-          "fields": {
-            "TM package": "The Imperial Table",
-            "ST supplier": "DMC Morocco - Cash Paid Services",
-            "Prod exists": "No",
-            "Package PCs": "Per Person; Per crew",
-            "ST PCs": "Per Crew; Per Person",
-            "ST PCs missing on Prod": "Per Crew; Per Person",
-            "Active price": "No",
-            "Price kind": "Not on Prod",
-            "Gap": "Not on Prod",
-            "Template location": "Moulday Idriss",
-            "Template type": "Activity"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Moulay Driss Couscous Lunch - Backroads",
-              "score": 92.0
-            }
-          ],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "DMC Morocco - Cash Paid Services",
-          "prodSupplier": "",
-          "stLocation": "Moulday Idriss",
-          "prodLocation": "",
-          "stType": "Activity",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Moulay Driss Couscous Lunch",
-            "location": "Moulday Idriss",
-            "businessUnit": "",
-            "serviceType": "Activity",
-            "priceCategory": "Per Person; Per crew",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "DMC Morocco - Cash Paid Services",
-            "comment": "Service does not exist in Kaptio"
-          },
-          "stComments": [
-            "Service does not exist in Kaptio"
-          ],
-          "stCommentImport": "Service does not exist in Kaptio"
-        },
-        {
-          "id": "P2::puerta azul",
-          "service": "Puerta Azul",
-          "packages": [
-            "SGA XMFB",
-            "SGA XMZF"
-          ],
-          "action": "If the fuzzy Prod match is valid, rename the ST service/PC to the Prod name. If not, mark it as a brand-new service.",
-          "also": "",
-          "fields": {
-            "TM package": "SGA XMFB",
-            "ST supplier": "Puerta Azul",
-            "Prod exists": "No",
-            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
-            "ST PCs": "Double - Standard Room; Double for Single Use; Leader Room Single - Standard; Single - Standard Room; Triple - Standard Room; Twin - Standard Room; Twin Family Room",
-            "ST PCs missing on Prod": "Double - Standard Room; Double for Single Use; Leader Room Single - Standard; Single - Standard Room; Triple - Standard Room; Twin - Standard Room; Twin Family Room",
-            "Active price": "No",
-            "Price kind": "Not on Prod",
-            "Gap": "Not on Prod",
-            "Template location": "Chefchaouen",
-            "Template type": "Accommodation"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Hotel Puerta Azul",
-              "score": 92.0
-            }
-          ],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "Puerta Azul",
-          "prodSupplier": "",
-          "stLocation": "Chefchaouen",
-          "prodLocation": "",
-          "stType": "Accommodation",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Puerta Azul",
-            "location": "Chefchaouen",
-            "businessUnit": "",
-            "serviceType": "Accommodation",
-            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "Puerta Azul",
-            "comment": "Service exists in Kaptio. Same rates for FIT and IG for 2026/2027"
-          },
-          "stComments": [
-            "Service exists in Kaptio. Same rates for FIT and IG for 2026/2027"
-          ],
-          "stCommentImport": "Service exists in Kaptio. Same rates for FIT and IG for 2026/2027"
-        },
-        {
-          "id": "P2::riad 48",
-          "service": "Riad 48",
-          "packages": [
-            "Atlas Discovery",
-            "CAS to MAR - Train",
-            "MAR to CAS - Train"
-          ],
-          "action": "If the fuzzy Prod match is valid, rename the ST service/PC to the Prod name. If not, mark it as a brand-new service.",
-          "also": "",
-          "fields": {
-            "TM package": "Atlas Discovery",
-            "ST supplier": "Riad 48",
-            "Prod exists": "No",
-            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
-            "ST PCs": "Double - Standard Room; Double for Single Use; Leader Single Room - Standard; Quad - Standard Room; Single - Standard Room; Triple - Standard Room; Twin - Standard Room",
-            "ST PCs missing on Prod": "Double - Standard Room; Double for Single Use; Leader Single Room - Standard; Quad - Standard Room; Single - Standard Room; Triple - Standard Room; Twin - Standard Room",
-            "Active price": "No",
-            "Price kind": "Not on Prod",
-            "Gap": "Not on Prod",
-            "Template location": "Marrakech",
-            "Template type": "Accommodation"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Riad 48 & Spa",
-              "score": 92.0
-            }
-          ],
-          "fuzzyPc": [
-            {
-              "from": "Leader Single Room - Standard",
-              "value": "Leader Room Single - Standard",
-              "score": 99.0
-            }
-          ],
-          "pcMap": [],
-          "stSupplier": "Riad 48",
-          "prodSupplier": "",
-          "stLocation": "Marrakech",
-          "prodLocation": "",
-          "stType": "Accommodation",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Riad 48",
-            "location": "Marrakech",
-            "businessUnit": "",
-            "serviceType": "Accommodation",
-            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "Riad 48",
-            "comment": "Service already exists in Kaptio with same rates for FIT/Group Series for 2027"
-          },
-          "stComments": [
-            "Service already exists in Kaptio with same rates for FIT/Group Series for 2027"
-          ],
-          "stCommentImport": "Service already exists in Kaptio with same rates for FIT/Group Series for 2027"
-        },
-        {
-          "id": "P2::riad jnane imlil hb",
-          "service": "Riad Jnane Imlil HB",
-          "packages": [
-            "Atlas Discovery"
-          ],
-          "action": "If the fuzzy Prod match is valid, rename the ST service/PC to the Prod name. If not, mark it as a brand-new service.",
-          "also": "",
-          "fields": {
-            "TM package": "Atlas Discovery",
-            "ST supplier": "Riad Jnane Imlil",
-            "Prod exists": "No",
-            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
-            "ST PCs": "Double - Deluxe Suite; Double - Standard Room; Double - Superior (Balcony); Double for Single Use; Leader Room Single - Standard; Single - Deluxe Suite; Single - Standard Room; Single - Superior (Balcony); Twin - Deluxe Suite; Twin - Standard Room; Twin - Superior (Balcony)",
-            "ST PCs missing on Prod": "Double - Deluxe Suite; Double - Standard Room; Double - Superior (Balcony); Double for Single Use; Leader Room Single - Standard; Single - Deluxe Suite; Single - Standard Room; Single - Superior (Balcony); Twin - Deluxe Suite; Twin - Standard Room; Twin - Superior (Balcony)",
-            "Active price": "No",
-            "Price kind": "Not on Prod",
-            "Gap": "Not on Prod",
-            "Template location": "Imlil",
-            "Template type": "Accommodation"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Riad Jnane Imlil-Standard",
-              "score": 75.0
-            }
-          ],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "Riad Jnane Imlil",
-          "prodSupplier": "",
-          "stLocation": "Imlil",
-          "prodLocation": "",
-          "stType": "Accommodation",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Riad Jnane Imlil HB",
-            "location": "Imlil",
-            "businessUnit": "",
-            "serviceType": "Accommodation",
-            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "Riad Jnane Imlil",
-            "comment": "Service exists in Kaptio"
-          },
-          "stComments": [
-            "Service exists in Kaptio"
-          ],
-          "stCommentImport": "Service exists in Kaptio"
-        },
-        {
-          "id": "P2::wine tasting & lunch at château roslane",
-          "service": "Wine Tasting & Lunch at Château Roslane",
-          "packages": [
-            "The Imperial Table"
-          ],
-          "action": "If the fuzzy Prod match is valid, rename the ST service/PC to the Prod name. If not, mark it as a brand-new service.",
-          "also": "",
-          "fields": {
-            "TM package": "The Imperial Table",
-            "ST supplier": "Château Roslane Boutique Hotel & Spa",
-            "Prod exists": "No",
-            "Package PCs": "Per Crew; Per Person",
-            "ST PCs": "Per Crew; Per Person",
-            "ST PCs missing on Prod": "Per Crew; Per Person",
-            "Active price": "No",
-            "Price kind": "Not on Prod",
-            "Gap": "Not on Prod",
-            "Template location": "Chatteau Roslane",
-            "Template type": "Meal"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Wine Tasting",
-              "score": 92.0
-            }
-          ],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "Château Roslane Boutique Hotel & Spa",
-          "prodSupplier": "",
-          "stLocation": "Chatteau Roslane",
-          "prodLocation": "",
-          "stType": "Meal",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Wine Tasting & Lunch at Château Roslane",
-            "location": "Chatteau Roslane",
-            "businessUnit": "",
-            "serviceType": "Meal",
-            "priceCategory": "Per Crew; Per Person",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "Château Roslane Boutique Hotel & Spa",
-            "comment": "Service does not exist in Kaptio - Menu classique + Package Dégustation Premium"
-          },
-          "stComments": [
-            "Service does not exist in Kaptio - Menu classique + Package Dégustation Premium",
-            "Service does not exist in Kaptio - Menu classique only"
-          ],
-          "stCommentImport": "Service does not exist in Kaptio - Menu classique + Package Dégustation Premium"
-        }
-      ]
+      "count": 0,
+      "issues": []
     },
     {
       "id": "P4",
@@ -1210,7 +509,7 @@ window.ISSUE_DATA = {
       "workbook": "pricing",
       "help": "On a package and on Prod, but pricing is missing, inactive, or missing 2027. Yes = insert the ST price (or fill prices if ST has none). No = keep the Prod price.",
       "choice": "price-st",
-      "count": 161,
+      "count": 167,
       "issues": [
         {
           "id": "P4::10 days xmfp private transfer",
@@ -1234,13 +533,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P9"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Banded)",
-              "value": "Per Vehicle Banded (Max7)",
-              "score": 76.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -1486,18 +779,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P6"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single",
-              "score": 99.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Double For Single",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -1580,7 +862,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Ain Echchaouen XMKC",
             "Prod Id": "a1HVk000000aBuWMAU",
-            "Package PCs": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
             "ST PCs missing on Prod": "Double Room; Leader Single Room; Single Room; Twin Room",
             "Active price": "Yes",
             "Price kind": "Both",
@@ -1588,28 +870,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Standard Room 812.5 MAD [FIT]; Double - Standard Room 812.5 MAD [FIT]; Single - Standard Room 750.0 MAD [FIT]; Double for Single Use 750.0 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Twin - Standard Room 600.0 MAD [All Group Series]; Single - Standard Room 500.0 MAD [All Group Series]; Double - Standard Room 600.0 MAD [All Group Series]; Double for Single Use 500.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Twin - Standard Room 650.0 MAD [All Group Series]; Double - Standard Room 650.0 MAD [All Group Series]; Single - Standard Room 650.0 MAD [All Group Series]; Double for Single Use 650.0 MAD [All Group Series]; Single - Standard Room 600.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -1623,24 +884,19 @@ window.ISSUE_DATA = {
           "existingPcs": [],
           "priceCompare": [
             {
-              "pc": "Double - Standard Room",
+              "pc": "(Prod)",
               "st": "—",
-              "prod": "812.5 MAD [FIT]; 600.0 MAD [All Group Series]; 650.0 MAD [All Group Series]"
+              "prod": "Twin - Standard Room 812.5 MAD [FIT]"
             },
             {
-              "pc": "Leader Room Single - Standard",
+              "pc": "(Prod)",
               "st": "—",
-              "prod": "0.0 MAD [FIT]; 0.0 MAD [All Group Series]"
+              "prod": "Double - Standard Room 812.5 MAD [FIT]"
             },
             {
-              "pc": "Single - Standard Room",
+              "pc": "(Prod)",
               "st": "—",
-              "prod": "750.0 MAD [FIT]; 500.0 MAD [All Group Series]; 650.0 MAD [All Group Series]; 600.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Twin - Standard Room",
-              "st": "—",
-              "prod": "812.5 MAD [FIT]; 600.0 MAD [All Group Series]; 650.0 MAD [All Group Series]"
+              "prod": "Single - Standard Room 750.0 MAD [FIT]"
             },
             {
               "pc": "(Prod)",
@@ -1650,12 +906,57 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
+              "prod": "Leader Room Single - Standard 0.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Twin - Standard Room 600.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Single - Standard Room 500.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Double - Standard Room 600.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
               "prod": "Double for Single Use 500.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
               "st": "—",
+              "prod": "Leader Room Single - Standard 0.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Twin - Standard Room 650.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Double - Standard Room 650.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Single - Standard Room 650.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
               "prod": "Double for Single Use 650.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Single - Standard Room 600.0 MAD [All Group Series]"
             }
           ],
           "stPriceDates": "",
@@ -1664,7 +965,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -1695,13 +996,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Groupe Non Banded 1000.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Groupe Non-Banded",
-              "value": "Per Groupe Non Banded",
-              "score": 100.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -1760,28 +1055,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double - Standard Room 640.0 MAD [All Group Series]; Twin - Standard Room 640.0 MAD [All Group Series]; Single - Standard Room 400.0 MAD [All Group Series]; Double for Single Use 400.0 MAD [All Group Series]; Triple Room 950.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Double - Standard Room 800.0 MAD [FIT]; Twin - Standard Room 800.0 MAD [FIT]; Single - Standard Room 500.0 MAD [FIT]; Double for Single Use 500.0 MAD [FIT]; Triple Room 1187.5 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -1886,36 +1160,15 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Auberge Chez Momo - Standard",
             "Prod Id": "a1HVk000000gdTCMAY",
-            "Package PCs": "Double Standard Room; Leader Room Single Standard; Single Standard Room; Twin Standard Room",
+            "Package PCs": "Double - Standard Room; Leader Room Single - Standard; Single Room - Standard; Twin - Standard Room",
             "ST PCs missing on Prod": "Double Room; Leader Single Room; Single Room; Twin Room",
             "Active price": "Yes",
             "Price kind": "Both",
             "Gap": "OK — FIT and Group Tour",
-            "Prod PCs priced": "Single Standard Room 1375.0 MAD [FIT]; Double Standard Room 1437.5 MAD [FIT]; Twin Standard Room 1437.5 MAD [FIT]; Double For Single Use 1375.0 MAD [FIT]; Leader Room Single Standard 0.0 MAD [FIT]; Double Standard Room 1500.0 MAD [FIT]; Twin Standard Room 1500.0 MAD [FIT]; Single Standard Room 1100.0 MAD [All Group Series]; Double Standard Room 1150.0 MAD [All Group Series]; Twin Standard Room 1150.0 MAD [All Group Series]; Double For Single Use 1100.0 MAD [All Group Series]; Leader Room Single Standard 0.0 MAD [All Group Series]; Double Standard Room 1200.0 MAD [All Group Series]; Twin Standard Room 1200.0 MAD [All Group Series]"
+            "Prod PCs priced": "Single - Standard Room 1375.0 MAD [FIT]; Double - Standard Room 1437.5 MAD [FIT]; Twin - Standard Room 1437.5 MAD [FIT]; Double For Single Use 1375.0 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Double - Standard Room 1500.0 MAD [FIT]; Twin - Standard Room 1500.0 MAD [FIT]; Single - Standard Room 1100.0 MAD [All Group Series]; Double - Standard Room 1150.0 MAD [All Group Series]; Twin - Standard Room 1150.0 MAD [All Group Series]; Double For Single Use 1100.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Double - Standard Room 1200.0 MAD [All Group Series]; Twin - Standard Room 1200.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double Standard Room",
-              "score": 60.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single Standard Room",
-              "score": 60.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -1929,29 +1182,34 @@ window.ISSUE_DATA = {
           "existingPcs": [],
           "priceCompare": [
             {
-              "pc": "Double Standard Room",
+              "pc": "Double - Standard Room",
               "st": "—",
               "prod": "1437.5 MAD [FIT]; 1500.0 MAD [FIT]; 1150.0 MAD [All Group Series]; 1200.0 MAD [All Group Series]"
             },
             {
-              "pc": "Leader Room Single Standard",
+              "pc": "Leader Room Single - Standard",
               "st": "—",
               "prod": "0.0 MAD [FIT]; 0.0 MAD [All Group Series]"
             },
             {
-              "pc": "Single Standard Room",
-              "st": "—",
-              "prod": "1375.0 MAD [FIT]; 1100.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Twin Standard Room",
+              "pc": "Twin - Standard Room",
               "st": "—",
               "prod": "1437.5 MAD [FIT]; 1500.0 MAD [FIT]; 1150.0 MAD [All Group Series]; 1200.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
               "st": "—",
+              "prod": "Single - Standard Room 1375.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
               "prod": "Double For Single Use 1375.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Single - Standard Room 1100.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -1965,7 +1223,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Double Standard Room; Leader Room Single Standard; Single Standard Room; Twin Standard Room",
+            "priceCategory": "Double - Standard Room; Leader Room Single - Standard; Single Room - Standard; Twin - Standard Room",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -2146,6 +1404,141 @@ window.ISSUE_DATA = {
           ]
         },
         {
+          "id": "P4::azrou cedar forest & barbary macaques visit",
+          "service": "Azrou Cedar Forest & Barbary Macaques Visit",
+          "packages": [
+            "The Imperial Table"
+          ],
+          "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
+          "also": "Also listed in P9",
+          "fields": {
+            "TM package": "The Imperial Table",
+            "Prod exists": "Yes",
+            "Prod Name": "Azrou Cedar Forest & Barbary Macaques Visit",
+            "Prod Id": "a1HSo00000BzaeXMAR",
+            "Package PCs": "Per Crew; Per Person",
+            "ST PCs": "Per Group",
+            "ST PCs missing on Prod": "Per Group",
+            "Active price": "Yes",
+            "Price kind": "FIT",
+            "Gap": "FIT only",
+            "ST prices": "Per Group 0 MAD [FIT] 2026-2027 All Year",
+            "ST price dates": "1/1/2026  -  31/12/2027",
+            "Prod PCs priced": "Per Person 0.0 MAD [FIT]; Per Crew 0.0 MAD [FIT]",
+            "Also listed in": "Also listed in P9"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000BzaeXMAR",
+          "existingPcs": [],
+          "priceCompare": [
+            {
+              "pc": "Per Group",
+              "st": "0 MAD [FIT] 2026-2027 All Year",
+              "prod": "—"
+            },
+            {
+              "pc": "Per Crew",
+              "st": "—",
+              "prod": "0.0 MAD [FIT]"
+            },
+            {
+              "pc": "Per Person",
+              "st": "—",
+              "prod": "0.0 MAD [FIT]"
+            }
+          ],
+          "stPriceDates": "1/1/2026  -  31/12/2027",
+          "formDefaults": {
+            "name": "Azrou Cedar Forest & Barbary Macaques Visit",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "Per Crew; Per Person",
+            "priceSeason": "",
+            "priceSeasonDates": "1/1/2026  -  31/12/2027",
+            "pricelist": "",
+            "price": "Per Group 0 MAD [FIT] 2026-2027 All Year",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": "Service does not exist in Kaptio"
+          },
+          "stComments": [
+            "Service does not exist in Kaptio"
+          ],
+          "stCommentImport": "Service does not exist in Kaptio"
+        },
+        {
+          "id": "P4::berber lunch at a local family guesthouse",
+          "service": "Berber Lunch at a Local Family Guesthouse",
+          "packages": [
+            "SGA XMFK"
+          ],
+          "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
+          "also": "",
+          "fields": {
+            "TM package": "SGA XMFK",
+            "Prod exists": "Yes",
+            "Prod Name": "Berber Lunch at a Local Family Guesthouse",
+            "Prod Id": "a1HVk000000aBoxMAE",
+            "Package PCs": "Per Crew; Per Person",
+            "ST PCs missing on Prod": "Lunch",
+            "Active price": "Yes",
+            "Price kind": "Both",
+            "Gap": "OK — FIT and Group Tour",
+            "Prod PCs priced": "Per Person 120.0 MAD [FIT]; Per Crew 0.0 MAD [FIT]; Per Person 80.0 MAD [All Group Series]; Per Crew 0.0 MAD [All Group Series]; Per Person 120.0 MAD [All Group Series]"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HVk000000aBoxMAE",
+          "existingPcs": [],
+          "priceCompare": [
+            {
+              "pc": "Per Crew",
+              "st": "—",
+              "prod": "0.0 MAD [FIT]; 0.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "Per Person",
+              "st": "—",
+              "prod": "120.0 MAD [FIT]; 80.0 MAD [All Group Series]; 120.0 MAD [All Group Series]"
+            }
+          ],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Berber Lunch at a Local Family Guesthouse",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "Per Crew; Per Person",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          }
+        },
+        {
           "id": "P4::boutaghrar to marrakech private transfer xmrw",
           "service": "Boutaghrar to Marrakech Private Transfer XMRW",
           "packages": [
@@ -2166,13 +1559,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Vehicle (Banded) Max 7 1750.0 MAD [All Group Series]; Per Vehicle (Banded) Max 17 1950.0 MAD [All Group Series]; Per Vehicle (Banded) Max 7 1950.0 MAD [All Group Series]; Per Vehicle (Banded) Max 17 2200.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Banded)",
-              "value": "Per Vehicle (Banded) Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -2215,7 +1602,9 @@ window.ISSUE_DATA = {
             "Classic Sahara Crossing (Rev)",
             "Sahara Crossing",
             "Sahara crossing (Rev)",
-            "The Sahara Loop"
+            "The Sahara Loop",
+            "SGA XMSC",
+            "SGA XMSS"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
           "also": "Also listed in P6",
@@ -2375,7 +1764,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Camp Yasmina Luxury",
             "Prod Id": "a1HVk000000aBnUMAU",
-            "Package PCs": "Double - Tent (With Shared Facilities) (FIT); Leader Tent Single (with Shared Facilities) (FIT); Single - Tent (with Shared Facilities) (FIT); Twin - Tent (with Shared Facilities) (FIT)",
+            "Package PCs": "Double - Tent (With Shared Facilities); Leader Tent Single (with Shared Facilities); Single - Tent (with Shared Facilities); Twin - Tent (with Shared Facilities)",
             "ST PCs missing on Prod": "Double Room; Leader Single Room; Single Room; Twin Room",
             "Active price": "Yes",
             "Price kind": "Both",
@@ -2383,13 +1772,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Leader Tent Single (with Shared Facilities) 0.0 MAD [FIT]; Twin - Tent (with Shared Facilities) 1000.0 MAD [FIT]; Single - Tent (with Shared Facilities) 600.0 MAD [FIT]; Double - Tent (With Shared Facilities) 1000.0 MAD [FIT]; (no PC) 10.0 MAD [FIT]; Twin - Tent (Family) 1000.0 MAD [FIT]; Triple - Tent 1500.0 MAD [FIT]; Quadruple - Tent 2000.0 MAD [FIT]; (no PC) 300.0 MAD [FIT]; Leader Tent Single (with Shared Facilities) 0.0 MAD [All Group Series]; Twin - Tent (with Shared Facilities) 1000.0 MAD [All Group Series]; Single - Tent (with Shared Facilities) 600.0 MAD [All Group Series]; Double - Tent (With Shared Facilities) 1000.0 MAD [All Group Series]; (no PC) 10.0 MAD [All Group Series]; (no PC) 300.0 MAD [All Group Series]; Twin - Tent (Family) 1000.0 MAD [All Group Series]; Triple - Tent 1500.0 MAD [All Group Series]; Quadruple - Tent 2000.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Tent Single (with Shared Facilities)",
-              "score": 48.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -2403,24 +1786,24 @@ window.ISSUE_DATA = {
           "existingPcs": [],
           "priceCompare": [
             {
-              "pc": "(Prod)",
+              "pc": "Double - Tent (With Shared Facilities)",
               "st": "—",
-              "prod": "Leader Tent Single (with Shared Facilities) 0.0 MAD [FIT]"
+              "prod": "1000.0 MAD [FIT]; 1000.0 MAD [All Group Series]"
             },
             {
-              "pc": "(Prod)",
+              "pc": "Leader Tent Single (with Shared Facilities)",
               "st": "—",
-              "prod": "Twin - Tent (with Shared Facilities) 1000.0 MAD [FIT]"
+              "prod": "0.0 MAD [FIT]; 0.0 MAD [All Group Series]"
             },
             {
-              "pc": "(Prod)",
+              "pc": "Single - Tent (with Shared Facilities)",
               "st": "—",
-              "prod": "Single - Tent (with Shared Facilities) 600.0 MAD [FIT]"
+              "prod": "600.0 MAD [FIT]; 600.0 MAD [All Group Series]"
             },
             {
-              "pc": "(Prod)",
+              "pc": "Twin - Tent (with Shared Facilities)",
               "st": "—",
-              "prod": "Double - Tent (With Shared Facilities) 1000.0 MAD [FIT]"
+              "prod": "1000.0 MAD [FIT]; 1000.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -2446,26 +1829,6 @@ window.ISSUE_DATA = {
               "pc": "(Prod)",
               "st": "—",
               "prod": "(no PC) 300.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Leader Tent Single (with Shared Facilities) 0.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Twin - Tent (with Shared Facilities) 1000.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Single - Tent (with Shared Facilities) 600.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Double - Tent (With Shared Facilities) 1000.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -2499,7 +1862,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Double - Tent (With Shared Facilities) (FIT); Leader Tent Single (with Shared Facilities) (FIT); Single - Tent (with Shared Facilities) (FIT); Twin - Tent (with Shared Facilities) (FIT)",
+            "priceCategory": "Double - Tent (With Shared Facilities); Leader Tent Single (with Shared Facilities); Single - Tent (with Shared Facilities); Twin - Tent (with Shared Facilities)",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -2536,28 +1899,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P6"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin Room (Family)",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -2719,7 +2061,7 @@ window.ISSUE_DATA = {
             "SGA XMFK",
             "SGA XMKC",
             "SGA XMKN",
-            "SGA XMSC"
+            "SGA XMPE"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
           "also": "Also listed in P10",
@@ -2737,13 +2079,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P10"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Banded)",
-              "value": "Per Vehicle (Banded) Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -3023,28 +2359,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double - Standard Room 427.0 MAD [All Group Series]; Twin - Standard Room 427.0 MAD [All Group Series]; Single - Standard Room 365.0 MAD [All Group Series]; Leader Single - Standard Room 0.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Single - Standard Room",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -3118,13 +2433,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P6"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Unit (Max 0...)",
-              "value": "Per Unit (Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -3177,7 +2486,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Casablanca to Marrakech XMKN Private Transfer",
             "Prod Id": "a1HVk000000aBvRMAU",
-            "Package PCs": "Per Vehicle (Banded) Max 14; Per Vehicle (Banded) Max 18; Per Vehicle (Banded) Max 8",
+            "Package PCs": "Per Vehicle (Banded)",
             "ST PCs missing on Prod": "Per Vehicle (Banded)",
             "Active price": "Yes",
             "Price kind": "Both",
@@ -3185,13 +2494,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Vehicle (Banded) Max 18 10000.0 MAD [FIT]; Per Vehicle (Banded) Max 14 8700.0 MAD [FIT]; Per Vehicle (Banded) Max 8 7650.0 MAD [FIT]; Per Crew 0.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 7650.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 8700.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 10000.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Banded)",
-              "value": "Per Vehicle (Banded) Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -3205,19 +2508,9 @@ window.ISSUE_DATA = {
           "existingPcs": [],
           "priceCompare": [
             {
-              "pc": "Per Vehicle (Banded) Max 14",
+              "pc": "Per Vehicle (Banded)",
               "st": "—",
-              "prod": "8700.0 MAD [FIT]; 8700.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Per Vehicle (Banded) Max 18",
-              "st": "—",
-              "prod": "10000.0 MAD [FIT]; 10000.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Per Vehicle (Banded) Max 8",
-              "st": "—",
-              "prod": "7650.0 MAD [FIT]; 7650.0 MAD [All Group Series]"
+              "prod": "Max 18 10000.0 MAD [FIT]; Max 14 8700.0 MAD [FIT]; Max 8 7650.0 MAD [FIT]; Max 8 7650.0 MAD [All Group Series]; Max 14 8700.0 MAD [All Group Series]; Max 18 10000.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -3231,7 +2524,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Per Vehicle (Banded) Max 14; Per Vehicle (Banded) Max 18; Per Vehicle (Banded) Max 8",
+            "priceCategory": "Per Vehicle (Banded)",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -3254,7 +2547,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Casablanca to Marrakech XMPE  Private Transfer",
             "Prod Id": "a1HVk000000aBqNMAU",
-            "Package PCs": "Per Vehicle (Banded) Max 14; Per Vehicle (Banded) Max 18; Per Vehicle (Banded) Max 8",
+            "Package PCs": "Per Vehicle (Banded)",
             "ST PCs missing on Prod": "Per Vehicle (Banded)",
             "Active price": "Yes",
             "Price kind": "Group Tour",
@@ -3262,13 +2555,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Crew 0.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 13600.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 14980.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 17120.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 14000.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 15500.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Banded)",
-              "value": "Per Vehicle (Banded) Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -3282,19 +2569,9 @@ window.ISSUE_DATA = {
           "existingPcs": [],
           "priceCompare": [
             {
-              "pc": "Per Vehicle (Banded) Max 14",
+              "pc": "Per Vehicle (Banded)",
               "st": "—",
-              "prod": "14980.0 MAD [All Group Series]; 15500.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Per Vehicle (Banded) Max 18",
-              "st": "—",
-              "prod": "17120.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Per Vehicle (Banded) Max 8",
-              "st": "—",
-              "prod": "13600.0 MAD [All Group Series]; 14000.0 MAD [All Group Series]"
+              "prod": "Max 8 13600.0 MAD [All Group Series]; Max 14 14980.0 MAD [All Group Series]; Max 18 17120.0 MAD [All Group Series]; Max 8 14000.0 MAD [All Group Series]; Max 14 15500.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -3308,7 +2585,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Per Vehicle (Banded) Max 14; Per Vehicle (Banded) Max 18; Per Vehicle (Banded) Max 8",
+            "priceCategory": "Per Vehicle (Banded)",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -3331,7 +2608,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Casablanca to Marrakech XMPM Private Transfer",
             "Prod Id": "a1HVk000000aBqHMAU",
-            "Package PCs": "Per Vehicle (Banded) Max 14; Per Vehicle (Banded) Max 18; Per Vehicle (Banded) Max 8",
+            "Package PCs": "Per Vehicle (Banded)",
             "ST PCs missing on Prod": "Per Vehicle (Banded)",
             "Active price": "Yes",
             "Price kind": "Both",
@@ -3339,13 +2616,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Vehicle (Banded) Max 8 7600.0 MAD [FIT]; Per Vehicle (Banded) Max 14 8000.0 MAD [FIT]; Per Vehicle (Banded) Max 18 9050.0 MAD [FIT]; Per Vehicle (Banded) Max 8 6950.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 7500.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 9050.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 7600.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 8000.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Banded)",
-              "value": "Per Vehicle (Banded) Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -3359,19 +2630,9 @@ window.ISSUE_DATA = {
           "existingPcs": [],
           "priceCompare": [
             {
-              "pc": "Per Vehicle (Banded) Max 14",
+              "pc": "Per Vehicle (Banded)",
               "st": "—",
-              "prod": "8000.0 MAD [FIT]; 7500.0 MAD [All Group Series]; 8000.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Per Vehicle (Banded) Max 18",
-              "st": "—",
-              "prod": "9050.0 MAD [FIT]; 9050.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Per Vehicle (Banded) Max 8",
-              "st": "—",
-              "prod": "7600.0 MAD [FIT]; 6950.0 MAD [All Group Series]; 7600.0 MAD [All Group Series]"
+              "prod": "Max 8 7600.0 MAD [FIT]; Max 14 8000.0 MAD [FIT]; Max 18 9050.0 MAD [FIT]; Max 8 6950.0 MAD [All Group Series]; Max 14 7500.0 MAD [All Group Series]; Max 18 9050.0 MAD [All Group Series]; Max 8 7600.0 MAD [All Group Series]; Max 14 8000.0 MAD [All Group Series]"
             }
           ],
           "stPriceDates": "",
@@ -3380,7 +2641,80 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Per Vehicle (Banded) Max 14; Per Vehicle (Banded) Max 18; Per Vehicle (Banded) Max 8",
+            "priceCategory": "Per Vehicle (Banded)",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          }
+        },
+        {
+          "id": "P4::casablanca welcome dinner",
+          "service": "Casablanca Welcome Dinner",
+          "packages": [
+            "SGA XMFK",
+            "SGA XMZF"
+          ],
+          "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
+          "also": "Also listed in P6",
+          "fields": {
+            "TM package": "SGA XMFK",
+            "Prod exists": "Yes",
+            "Prod Name": "Casablanca Welcome Dinner",
+            "Prod Id": "a1HVk000000aBrRMAU",
+            "Package PCs": "Per Crew; Per Person",
+            "ST PCs missing on Prod": "Dinner",
+            "Active price": "Yes",
+            "Price kind": "Both",
+            "Gap": "OK — FIT and Group Tour",
+            "Prod PCs priced": "Per Person 150.0 MAD [FIT]; Per Crew 0.0 MAD [FIT]; Per Person 150.0 MAD [All Group Series]; Per Crew 0.0 MAD [All Group Series]",
+            "Also listed in": "Also listed in P6"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HVk000000aBrRMAU",
+          "existingPcs": [],
+          "priceCompare": [
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Per Person 150.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Per Crew 0.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Per Person 150.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Per Crew 0.0 MAD [All Group Series]"
+            }
+          ],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Casablanca Welcome Dinner",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "Per Crew; Per Person",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -3397,27 +2731,22 @@ window.ISSUE_DATA = {
             "SGA XMSC"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
-          "also": "",
+          "also": "Also listed in P9",
           "fields": {
             "TM package": "SGA XMSC",
             "Prod exists": "Yes",
             "Prod Name": "Chefchaouen to Essaouira XMSC Private Transfer",
             "Prod Id": "a1HVk000000aBqZMAU",
-            "Package PCs": "Per Vehicle (Banded) Max 14; Per Vehicle (Banded) Max 18; Per Vehicle (Banded) Max 8",
+            "Package PCs": "Per Vehicle (Banded)",
             "ST PCs missing on Prod": "Per Vehicle (Banded)",
             "Active price": "Yes",
             "Price kind": "Both",
             "Gap": "OK — FIT and Group Tour",
-            "Prod PCs priced": "Per Vehicle (Banded) Max 8 9785.0 MAD [FIT]; Per Vehicle (Banded) Max 14 11124.0 MAD [FIT]; Per Vehicle (Banded) Max 18 12875.0 MAD [FIT]; Per Crew 0.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 8000.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 8900.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 10400.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 9500.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 10800.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 12500.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 9785.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 11124.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 12875.0 MAD [All Group Series]"
+            "Prod PCs priced": "Per Vehicle (Banded) Max 8 9785.0 MAD [FIT]; Per Vehicle (Banded) Max 14 11124.0 MAD [FIT]; Per Vehicle (Banded) Max 18 12875.0 MAD [FIT]; Per Crew 0.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 8000.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 8900.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 10400.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 9500.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 10800.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 12500.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 9785.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 11124.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 12875.0 MAD [All Group Series]",
+            "Also listed in": "Also listed in P9"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Banded)",
-              "value": "Per Vehicle (Banded) Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -3431,19 +2760,9 @@ window.ISSUE_DATA = {
           "existingPcs": [],
           "priceCompare": [
             {
-              "pc": "Per Vehicle (Banded) Max 14",
+              "pc": "Per Vehicle (Banded)",
               "st": "—",
-              "prod": "11124.0 MAD [FIT]; 8900.0 MAD [All Group Series]; 10800.0 MAD [All Group Series]; 11124.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Per Vehicle (Banded) Max 18",
-              "st": "—",
-              "prod": "12875.0 MAD [FIT]; 10400.0 MAD [All Group Series]; 12500.0 MAD [All Group Series]; 12875.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Per Vehicle (Banded) Max 8",
-              "st": "—",
-              "prod": "9785.0 MAD [FIT]; 8000.0 MAD [All Group Series]; 9500.0 MAD [All Group Series]; 9785.0 MAD [All Group Series]"
+              "prod": "Max 8 9785.0 MAD [FIT]; Max 14 11124.0 MAD [FIT]; Max 18 12875.0 MAD [FIT]; Max 8 8000.0 MAD [All Group Series]; Max 14 8900.0 MAD [All Group Series]; Max 18 10400.0 MAD [All Group Series]; Max 8 9500.0 MAD [All Group Series]; Max 14 10800.0 MAD [All Group Series]; Max 18 12500.0 MAD [All Group Series]; Max 8 9785.0 MAD [All Group Series]; Max 14 11124.0 MAD [All Group Series]; Max 18 12875.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -3457,7 +2776,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Per Vehicle (Banded) Max 14; Per Vehicle (Banded) Max 18; Per Vehicle (Banded) Max 8",
+            "priceCategory": "Per Vehicle (Banded)",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -3494,28 +2813,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P9"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Standard - Double Room",
-              "value": "Double - Standard Room",
-              "score": 60.0
-            },
-            {
-              "from": "Standard - Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Standard - Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 65.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -3664,28 +2962,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Standard Room 937.5 MAD [FIT]; Single - Standard Room 937.5 MAD [FIT]; Double - Standard Room 937.5 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Double for Single Use 937.5 MAD [FIT]; Twin - Standard Room 750.0 MAD [All Group Series]; Single - Standard Room 750.0 MAD [All Group Series]; Double - Standard Room 750.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Double for Single Use 750.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -3768,28 +3045,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Leader Room Single - Standard 0.0 MAD [FIT]; Multishare 256.25 MAD [FIT]; Single - Standard Room 256.25 MAD [FIT]; Double - Standard Room 512.5 MAD [FIT]; Twin - Standard Room 512.5 MAD [FIT]; Twin (Family) XMFE 483.125 MAD [FIT]; Twin (Family) XMFB 512.5 MAD [FIT]; Sawadee - 2nd Leader Room 256.25 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Multishare 205.0 MAD [All Group Series]; Single - Standard Room 205.0 MAD [All Group Series]; Double - Standard Room 410.0 MAD [All Group Series]; Twin - Standard Room 410.0 MAD [All Group Series]; Twin (Family) XMFE 386.4968 MAD [All Group Series]; Twin (Family) XMFB 410.0 MAD [All Group Series]; Sawadee - 2nd Leader Room 205.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -3920,13 +3176,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Vehicle (Banded) Max 8 350.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 600.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 680.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 770.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 440.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Banded)",
-              "value": "Per Vehicle (Banded) Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -3969,19 +3219,18 @@ window.ISSUE_DATA = {
             "SGA XMPM"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
-          "also": "Also listed in P6",
+          "also": "",
           "fields": {
             "TM package": "SGA XMPE",
             "Prod exists": "Yes",
             "Prod Name": "Dinner at a Restaurant Casablanca",
             "Prod Id": "a1HVk000000aBsSMAU",
-            "Package PCs": "Dinner; Dinner (Crew)",
+            "Package PCs": "Per Crew; Per Person",
             "ST PCs missing on Prod": "Dinner",
             "Active price": "Yes",
             "Price kind": "Both",
             "Gap": "OK — FIT and Group Tour",
-            "Prod PCs priced": "Per Person 400.0 MAD [FIT]; Per Crew 0.0 MAD [FIT]; Per Person 200.0 MAD [All Group Series]; Per Crew 200.0 MAD [All Group Series]; Per Person 400.0 MAD [All Group Series]; Per Crew 0.0 MAD [All Group Series]",
-            "Also listed in": "Also listed in P6"
+            "Prod PCs priced": "Per Person 400.0 MAD [FIT]; Per Crew 0.0 MAD [FIT]; Per Person 200.0 MAD [All Group Series]; Per Crew 200.0 MAD [All Group Series]; Per Person 400.0 MAD [All Group Series]; Per Crew 0.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
           "fuzzyPc": [],
@@ -3998,34 +3247,14 @@ window.ISSUE_DATA = {
           "existingPcs": [],
           "priceCompare": [
             {
-              "pc": "(Prod)",
+              "pc": "Per Crew",
               "st": "—",
-              "prod": "Per Person 400.0 MAD [FIT]"
+              "prod": "0.0 MAD [FIT]; 200.0 MAD [All Group Series]; 0.0 MAD [All Group Series]"
             },
             {
-              "pc": "(Prod)",
+              "pc": "Per Person",
               "st": "—",
-              "prod": "Per Crew 0.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Per Person 200.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Per Crew 200.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Per Person 400.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Per Crew 0.0 MAD [All Group Series]"
+              "prod": "400.0 MAD [FIT]; 200.0 MAD [All Group Series]; 400.0 MAD [All Group Series]"
             }
           ],
           "stPriceDates": "",
@@ -4034,7 +3263,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Dinner; Dinner (Crew)",
+            "priceCategory": "Per Crew; Per Person",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -4082,12 +3311,7 @@ window.ISSUE_DATA = {
             {
               "pc": "Dinner",
               "st": "—",
-              "prod": "70.0 MAD [All Group Series]; 80.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Dinner (Crew)",
-              "st": "—",
-              "prod": "0.0 MAD [All Group Series]"
+              "prod": "70.0 MAD [All Group Series]; (Crew) 0.0 MAD [All Group Series]; 80.0 MAD [All Group Series]"
             }
           ],
           "stPriceDates": "",
@@ -4129,13 +3353,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P6"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Room Single - Standard",
-              "value": "Leader Single Room - Standard",
-              "score": 99.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -4229,28 +3447,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Single Tent 1155.0 MAD [All Group Series]; Double - Tent 1310.0 MAD [All Group Series]; Twin - Tent 1310.0 MAD [All Group Series]; Triple - Tent 1615.0 MAD [All Group Series]; Single - Dome 1355.0 MAD [All Group Series]; Double - Dome 1510.0 MAD [All Group Series]; Twin - Dome 1510.0 MAD [All Group Series]; Leader Single Room - Standard 0.0 MAD [All Group Series]; Single Tent 1355.0 MAD [All Group Series]; Double - Tent 1510.0 MAD [All Group Series]; Twin - Tent 1510.0 MAD [All Group Series]; Triple - Tent 1815.0 MAD [All Group Series]; Single - Dome 1600.0 MAD [All Group Series]; Double - Dome 1755.0 MAD [All Group Series]; Twin - Dome 1755.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Dome",
-              "score": 62.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Single Room - Standard",
-              "score": 92.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Leader Single Room - Standard",
-              "score": 92.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Dome",
-              "score": 60.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -4356,84 +3553,6 @@ window.ISSUE_DATA = {
           }
         },
         {
-          "id": "P4::essaouira to marrakech transfer",
-          "service": "Essaouira to Marrakech Transfer",
-          "packages": [
-            "Essaouira Extension"
-          ],
-          "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
-          "also": "Also listed in P9",
-          "fields": {
-            "TM package": "Essaouira Extension",
-            "Prod exists": "Yes",
-            "Prod Name": "Essaouira to Marrakech Transfer",
-            "Prod Id": "a1HSo00000Bz4mjMAB",
-            "Package PCs": "Per Unit (Max 14); Per Unit (Max 17); Per Unit (Max 27); Per Unit (Max 8)",
-            "ST PCs missing on Prod": "Per Unit (Max 27)",
-            "Active price": "Yes",
-            "Price kind": "FIT",
-            "Gap": "FIT only",
-            "Prod PCs priced": "Per Unit (Max 8) 1000.0 MAD [FIT]; Per Unit (Max 14) 1200.0 MAD [FIT]; Per Unit (Max 17) 1300.0 MAD [FIT]; Per Unit (Max 30) 3000.0 MAD [FIT]",
-            "Also listed in": "Also listed in P9"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Unit (Max 27)",
-              "value": "Per Unit (Max",
-              "score": 92.0
-            }
-          ],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "a1HSo00000Bz4mjMAB",
-          "existingPcs": [],
-          "priceCompare": [
-            {
-              "pc": "Per Unit (Max 14)",
-              "st": "—",
-              "prod": "1200.0 MAD [FIT]"
-            },
-            {
-              "pc": "Per Unit (Max 17)",
-              "st": "—",
-              "prod": "1300.0 MAD [FIT]"
-            },
-            {
-              "pc": "Per Unit (Max 8)",
-              "st": "—",
-              "prod": "1000.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Per Unit (Max 30) 3000.0 MAD [FIT]"
-            }
-          ],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Essaouira to Marrakech Transfer",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "Per Unit (Max 14); Per Unit (Max 17); Per Unit (Max 27); Per Unit (Max 8)",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": ""
-          }
-        },
-        {
           "id": "P4::etoile filante d'or hb",
           "service": "Etoile Filante D'or HB",
           "packages": [
@@ -4441,7 +3560,8 @@ window.ISSUE_DATA = {
             "Marrakech & the high atlas",
             "Sahara Crossing",
             "Sahara crossing (Rev)",
-            "The Sahara Loop"
+            "The Sahara Loop",
+            "SGA XMSC"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
           "also": "",
@@ -4461,33 +3581,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Standard Room 380.0 MAD [FIT]; Double - Standard Room 380.0 MAD [FIT]; Double for Single Use 300.0 MAD [FIT]; Single - Standard Room 300.0 MAD [FIT]; Triple - Standard Room 580.0 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Crew Twin Room 0.0 MAD [FIT]; Twin - Standard Room 330.0 MAD [All Group Series]; Double - Standard Room 330.0 MAD [All Group Series]; Double for Single Use 300.0 MAD [All Group Series]; Single - Standard Room 300.0 MAD [All Group Series]; Triple - Standard Room 495.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Crew Twin Room 0.0 MAD [All Group Series]; Twin - Standard Room 380.0 MAD [All Group Series]; Double - Standard Room 380.0 MAD [All Group Series]; Triple - Standard Room 580.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Standard - Double Room",
-              "value": "Double - Standard Room",
-              "score": 60.0
-            },
-            {
-              "from": "Standard - Leader Single Room",
-              "value": "Single - Standard Room",
-              "score": 75.0
-            },
-            {
-              "from": "Standard - Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Standard - Triple Room",
-              "value": "Triple - Standard Room",
-              "score": 60.0
-            },
-            {
-              "from": "Twin - Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 64.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -4756,19 +3850,18 @@ window.ISSUE_DATA = {
             "SGA XMPM"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
-          "also": "Also listed in P6",
+          "also": "",
           "fields": {
             "TM package": "SGA XMPE",
             "Prod exists": "Yes",
             "Prod Name": "Farewell dinner Riad El Maha",
             "Prod Id": "a1HVk000002jJa1MAE",
-            "Package PCs": "Dinner; Dinner Crew",
+            "Package PCs": "Per Crew; Per Person",
             "ST PCs missing on Prod": "Dinner",
             "Active price": "Yes",
             "Price kind": "Both",
             "Gap": "OK — FIT and Group Tour",
-            "Prod PCs priced": "Per Person 450.0 MAD [FIT]; Per Crew 0.0 MAD [FIT]; Per Person 450.0 MAD [All Group Series]; Per Crew 0.0 MAD [All Group Series]",
-            "Also listed in": "Also listed in P6"
+            "Prod PCs priced": "Per Person 450.0 MAD [FIT]; Per Crew 0.0 MAD [FIT]; Per Person 450.0 MAD [All Group Series]; Per Crew 0.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
           "fuzzyPc": [],
@@ -4785,24 +3878,14 @@ window.ISSUE_DATA = {
           "existingPcs": [],
           "priceCompare": [
             {
-              "pc": "(Prod)",
+              "pc": "Per Crew",
               "st": "—",
-              "prod": "Per Person 450.0 MAD [FIT]"
+              "prod": "0.0 MAD [FIT]; 0.0 MAD [All Group Series]"
             },
             {
-              "pc": "(Prod)",
+              "pc": "Per Person",
               "st": "—",
-              "prod": "Per Crew 0.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Per Person 450.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Per Crew 0.0 MAD [All Group Series]"
+              "prod": "450.0 MAD [FIT]; 450.0 MAD [All Group Series]"
             }
           ],
           "stPriceDates": "",
@@ -4811,7 +3894,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Dinner; Dinner Crew",
+            "priceCategory": "Per Crew; Per Person",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -4834,7 +3917,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Fes to Marrakech Private Transfer XMFK",
             "Prod Id": "a1HVk000000aBs6MAE",
-            "Package PCs": "Per Vehicle (Banded) Max 14; Per Vehicle (Banded) Max 18; Per Vehicle (Banded) Max 8",
+            "Package PCs": "Per Vehicle (Banded)",
             "ST PCs missing on Prod": "Per Vehicle (Banded)",
             "Active price": "Yes",
             "Price kind": "Both",
@@ -4842,13 +3925,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Vehicle (Banded) Max 8 7600.0 MAD [FIT]; Per Vehicle (Banded) Max 14 8700.0 MAD [FIT]; Per Vehicle (Banded) Max 18 9800.0 MAD [FIT]; Per Vehicle (Banded) Max 8 7600.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 8700.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 9800.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Banded)",
-              "value": "Per Vehicle (Banded) Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -4862,19 +3939,9 @@ window.ISSUE_DATA = {
           "existingPcs": [],
           "priceCompare": [
             {
-              "pc": "Per Vehicle (Banded) Max 14",
+              "pc": "Per Vehicle (Banded)",
               "st": "—",
-              "prod": "8700.0 MAD [FIT]; 8700.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Per Vehicle (Banded) Max 18",
-              "st": "—",
-              "prod": "9800.0 MAD [FIT]; 9800.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Per Vehicle (Banded) Max 8",
-              "st": "—",
-              "prod": "7600.0 MAD [FIT]; 7600.0 MAD [All Group Series]"
+              "prod": "Max 8 7600.0 MAD [FIT]; Max 14 8700.0 MAD [FIT]; Max 18 9800.0 MAD [FIT]; Max 8 7600.0 MAD [All Group Series]; Max 14 8700.0 MAD [All Group Series]; Max 18 9800.0 MAD [All Group Series]"
             }
           ],
           "stPriceDates": "",
@@ -4883,7 +3950,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Per Vehicle (Banded) Max 14; Per Vehicle (Banded) Max 18; Per Vehicle (Banded) Max 8",
+            "priceCategory": "Per Vehicle (Banded)",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -4900,27 +3967,22 @@ window.ISSUE_DATA = {
             "SGA XMSS"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
-          "also": "",
+          "also": "Also listed in P9",
           "fields": {
             "TM package": "SGA XMSS",
             "Prod exists": "Yes",
             "Prod Name": "Fes to Marrakech XMSS Private Transfer",
             "Prod Id": "a1HVk000000aBvrMAE",
-            "Package PCs": "Per Vehicle (Banded) Max 14; Per Vehicle (Banded) Max 18; Per Vehicle (Banded) Max 28; Per Vehicle (Banded) Max 8",
+            "Package PCs": "Per Vehicle (Banded)",
             "ST PCs missing on Prod": "Per Vehicle (Banded)",
             "Active price": "Yes",
             "Price kind": "Both",
             "Gap": "OK — FIT and Group Tour",
-            "Prod PCs priced": "Per Vehicle (Banded) Max 28 16000.0 MAD [FIT]; Per Vehicle (Banded) Max 18 10000.0 MAD [FIT]; Per Vehicle (Banded) Max 14 9250.0 MAD [FIT]; Per Vehicle (Banded) Max 8 8900.0 MAD [FIT]; Per Crew 0.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 5000.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 5500.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 6000.0 MAD [All Group Series]; Per Vehicle (Banded) Max 28 9000.0 MAD [All Group Series]; Per Vehicle (Banded) Max 28 16000.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 10000.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 9250.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 8900.0 MAD [All Group Series]"
+            "Prod PCs priced": "Per Vehicle (Banded) Max 28 16000.0 MAD [FIT]; Per Vehicle (Banded) Max 18 10000.0 MAD [FIT]; Per Vehicle (Banded) Max 14 9250.0 MAD [FIT]; Per Vehicle (Banded) Max 8 8900.0 MAD [FIT]; Per Crew 0.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 5000.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 5500.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 6000.0 MAD [All Group Series]; Per Vehicle (Banded) Max 28 9000.0 MAD [All Group Series]; Per Vehicle (Banded) Max 28 16000.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 10000.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 9250.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 8900.0 MAD [All Group Series]",
+            "Also listed in": "Also listed in P9"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Banded)",
-              "value": "Per Vehicle (Banded) Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -4934,24 +3996,9 @@ window.ISSUE_DATA = {
           "existingPcs": [],
           "priceCompare": [
             {
-              "pc": "Per Vehicle (Banded) Max 14",
+              "pc": "Per Vehicle (Banded)",
               "st": "—",
-              "prod": "9250.0 MAD [FIT]; 5500.0 MAD [All Group Series]; 9250.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Per Vehicle (Banded) Max 18",
-              "st": "—",
-              "prod": "10000.0 MAD [FIT]; 6000.0 MAD [All Group Series]; 10000.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Per Vehicle (Banded) Max 28",
-              "st": "—",
-              "prod": "16000.0 MAD [FIT]; 9000.0 MAD [All Group Series]; 16000.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Per Vehicle (Banded) Max 8",
-              "st": "—",
-              "prod": "8900.0 MAD [FIT]; 5000.0 MAD [All Group Series]; 8900.0 MAD [All Group Series]"
+              "prod": "Max 28 16000.0 MAD [FIT]; Max 18 10000.0 MAD [FIT]; Max 14 9250.0 MAD [FIT]; Max 8 8900.0 MAD [FIT]; Max 8 5000.0 MAD [All Group Series]; Max 14 5500.0 MAD [All Group Series]; Max 18 6000.0 MAD [All Group Series]; Max 28 9000.0 MAD [All Group Series]; Max 28 16000.0 MAD [All Group Series]; Max 18 10000.0 MAD [All Group Series]; Max 14 9250.0 MAD [All Group Series]; Max 8 8900.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -4965,7 +4012,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Per Vehicle (Banded) Max 14; Per Vehicle (Banded) Max 18; Per Vehicle (Banded) Max 28; Per Vehicle (Banded) Max 8",
+            "priceCategory": "Per Vehicle (Banded)",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -4998,28 +4045,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P9"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -5133,28 +4159,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P9"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -5292,7 +4297,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Golden Camp",
             "Prod Id": "a1HVk000000aBodMAE",
-            "Package PCs": "Double - Tent (with Bathroom) (FIT); Maos Method Multiple Crew Room (Pax Banded) Max 16; Maos Method Multiple Crew Room (Pax Banded) Max 4; Single - Tent (with Bathroom) (FIT); Twin - Tent (with Bathroom) (FIT)",
+            "Package PCs": "Double - Tent (with Bathroom); Maos Method Multiple Crew Room (Pax Banded) Max 16; Maos Method Multiple Crew Room (Pax Banded) Max 4; Single - Tent (with Bathroom); Twin - Tent (with Bathroom)",
             "ST PCs missing on Prod": "Double Room; Leader Single Room; Single Room; Twin Room",
             "Active price": "Yes",
             "Price kind": "Both",
@@ -5300,13 +4305,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Tent (with Bathroom) 3700.0 MAD [All Group Series]; Double - Tent (with Bathroom) 3700.0 MAD [All Group Series]; Single - Tent (with Bathroom) 2700.0 MAD [All Group Series]; Leader Tent Single (with Shared Facilities) 1200.0 MAD [All Group Series]; Triple - Tent 4700.0 MAD [All Group Series]; Quad - Tent 5700.0 MAD [All Group Series]; Double - Tent (with Bathroom) 1625.0 MAD [FIT]; Twin - Tent (with Bathroom) 1625.0 MAD [FIT]; Single - Tent (with Bathroom) 1212.5 MAD [FIT]; Maos Method Multiple Crew Room (Pax Banded) Max 4 625.0 MAD [FIT]; Maos Method Multiple Crew Room (Pax Banded) Max 16 0.0 MAD [FIT]; Triple - Tent 2375.0 MAD [FIT]; Quad - Tent 2400.0 MAD [FIT]; Twin - Tent (with Bathroom) 4625.0 MAD [FIT]; Double - Tent (with Bathroom) 4625.0 MAD [FIT]; Single - Tent (with Bathroom) 3375.0 MAD [FIT]; Leader Tent Single (with Shared Facilities) 1500.0 MAD [FIT]; Triple - Tent 5875.0 MAD [FIT]; Quad - Tent 7125.0 MAD [FIT]; Single - Tent (with Bathroom) 1000.0 MAD [All Group Series]; Twin - Tent (with Bathroom) 1200.0 MAD [All Group Series]; Double - Tent (with Bathroom) 1200.0 MAD [All Group Series]; Maos Method Multiple Crew Room (Pax Banded) Max 4 400.0 MAD [All Group Series]; Maos Method Multiple Crew Room (Pax Banded) Max 16 0.0 MAD [All Group Series]; Triple - Tent 1750.0 MAD [All Group Series]; Quad - Tent 2200.0 MAD [All Group Series]; Double - Tent (with Bathroom) 3400.0 MAD [All Group Series]; Twin - Tent (with Bathroom) 3400.0 MAD [All Group Series]; Single - Tent (with Bathroom) 2300.0 MAD [All Group Series]; Triple - Tent 4500.0 MAD [All Group Series]; Quad - Tent 5600.0 MAD [All Group Series]; Maos Method Multiple Crew Room (Pax Banded) Max 4 1000.0 MAD [All Group Series]; Double - Tent (with Bathroom) 1300.0 MAD [All Group Series]; Twin - Tent (with Bathroom) 1300.0 MAD [All Group Series]; Single - Tent (with Bathroom) 1050.0 MAD [All Group Series]; Maos Method Multiple Crew Room (Pax Banded) Max 4 500.0 MAD [All Group Series]; Triple - Tent 1900.0 MAD [All Group Series]; Quad - Tent 2400.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Tent Single (with Shared Facilities)",
-              "score": 48.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -5320,6 +4319,11 @@ window.ISSUE_DATA = {
           "existingPcs": [],
           "priceCompare": [
             {
+              "pc": "Double - Tent (with Bathroom)",
+              "st": "—",
+              "prod": "3700.0 MAD [All Group Series]; 1625.0 MAD [FIT]; 4625.0 MAD [FIT]; 1200.0 MAD [All Group Series]; 3400.0 MAD [All Group Series]; 1300.0 MAD [All Group Series]"
+            },
+            {
               "pc": "Maos Method Multiple Crew Room (Pax Banded) Max 16",
               "st": "—",
               "prod": "0.0 MAD [FIT]; 0.0 MAD [All Group Series]"
@@ -5330,19 +4334,14 @@ window.ISSUE_DATA = {
               "prod": "625.0 MAD [FIT]; 400.0 MAD [All Group Series]; 1000.0 MAD [All Group Series]; 500.0 MAD [All Group Series]"
             },
             {
-              "pc": "(Prod)",
+              "pc": "Single - Tent (with Bathroom)",
               "st": "—",
-              "prod": "Twin - Tent (with Bathroom) 3700.0 MAD [All Group Series]"
+              "prod": "2700.0 MAD [All Group Series]; 1212.5 MAD [FIT]; 3375.0 MAD [FIT]; 1000.0 MAD [All Group Series]; 2300.0 MAD [All Group Series]; 1050.0 MAD [All Group Series]"
             },
             {
-              "pc": "(Prod)",
+              "pc": "Twin - Tent (with Bathroom)",
               "st": "—",
-              "prod": "Double - Tent (with Bathroom) 3700.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Single - Tent (with Bathroom) 2700.0 MAD [All Group Series]"
+              "prod": "3700.0 MAD [All Group Series]; 1625.0 MAD [FIT]; 4625.0 MAD [FIT]; 1200.0 MAD [All Group Series]; 3400.0 MAD [All Group Series]; 1300.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -5362,42 +4361,12 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Double - Tent (with Bathroom) 1625.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Twin - Tent (with Bathroom) 1625.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Single - Tent (with Bathroom) 1212.5 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
               "prod": "Triple - Tent 2375.0 MAD [FIT]"
             },
             {
               "pc": "(Prod)",
               "st": "—",
               "prod": "Quad - Tent 2400.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Twin - Tent (with Bathroom) 4625.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Double - Tent (with Bathroom) 4625.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Single - Tent (with Bathroom) 3375.0 MAD [FIT]"
             },
             {
               "pc": "(Prod)",
@@ -5417,21 +4386,6 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Single - Tent (with Bathroom) 1000.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Twin - Tent (with Bathroom) 1200.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Double - Tent (with Bathroom) 1200.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
               "prod": "Triple - Tent 1750.0 MAD [All Group Series]"
             },
             {
@@ -5442,42 +4396,12 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Double - Tent (with Bathroom) 3400.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Twin - Tent (with Bathroom) 3400.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Single - Tent (with Bathroom) 2300.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
               "prod": "Triple - Tent 4500.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
               "st": "—",
               "prod": "Quad - Tent 5600.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Double - Tent (with Bathroom) 1300.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Twin - Tent (with Bathroom) 1300.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Single - Tent (with Bathroom) 1050.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -5496,7 +4420,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Double - Tent (with Bathroom) (FIT); Maos Method Multiple Crew Room (Pax Banded) Max 16; Maos Method Multiple Crew Room (Pax Banded) Max 4; Single - Tent (with Bathroom) (FIT); Twin - Tent (with Bathroom) (FIT)",
+            "priceCategory": "Double - Tent (with Bathroom); Maos Method Multiple Crew Room (Pax Banded) Max 16; Maos Method Multiple Crew Room (Pax Banded) Max 4; Single - Tent (with Bathroom); Twin - Tent (with Bathroom)",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -5528,28 +4452,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double - Standard Room 818.75 MAD [FIT]; Twin - Standard Room 818.75 MAD [FIT]; Double for Single Use 818.75 MAD [FIT]; Triple - Standard Room 1225.0 MAD [FIT]; Single - Standard Room 818.75 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Twin Family Room XMFB 825.0 MAD [FIT]; Twin Room (Family) XMFK 818.75 MAD [FIT]; Sawadee - 2nd Leader Room 818.75 MAD [FIT]; Twin - Standard Room (FIT) 640.0 MAD [All Group Series]; Single - Standard Room (FIT) 640.0 MAD [All Group Series]; Double - Standard Room (FIT) 640.0 MAD [All Group Series]; Double for Single Use (FIT) 640.0 MAD [All Group Series]; Leader Room Single - Standard (FIT) 0.0 MAD [All Group Series]; Twin Room (Family) XMFK 640.0 MAD [All Group Series]; Twin Room (Family) XMFB 633.6 MAD [All Group Series]; Triple - Standard Room (FIT) 960.0 MAD [All Group Series]; Double - Standard Room 655.0 MAD [All Group Series]; Twin - Standard Room 655.0 MAD [All Group Series]; Double for Single Use 655.0 MAD [All Group Series]; Triple - Standard Room 980.0 MAD [All Group Series]; Single - Standard Room 655.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Twin Family Room XMFB 660.0 MAD [All Group Series]; Twin Room (Family) XMFK 655.0 MAD [All Group Series]; Sawadee - 2nd Leader Room 640.0 MAD [All Group Series]; Sawadee - 2nd Leader Room 655.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin Room (Family) XMFB",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -5720,28 +4623,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Standard Room 1100.0 MAD [All Group Series]; Single - Standard Room 1050.0 MAD [All Group Series]; Double - Standard Room 1100.0 MAD [All Group Series]; Double for Single Use 1050.0 MAD [All Group Series]; Leader Room Single - Standard Max 6 0.0 MAD [All Group Series]; Leader Room Single - Standard Max 6 525.0 MAD [All Group Series]; Double - Standard Room 1250.0 MAD [All Group Series]; Twin - Standard Room 1250.0 MAD [All Group Series]; Double for Single Use 1125.0 MAD [All Group Series]; Single - Standard Room 1125.0 MAD [All Group Series]; Leader Room Single - Standard Max 16 0.0 MAD [All Group Series]; Double for Single Use 1150.0 MAD [All Group Series]; Single - Standard Room 1150.0 MAD [All Group Series]; Leader Room Single - Standard (More than 3 rooms) 0.0 MAD [All Group Series]; Leader Room Single - Standard (Less than 3 rooms) 525.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard Max",
-              "score": 58.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -6140,28 +5022,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Standard Room 550.0 MAD [All Group Series]; Single - Standard Room 420.0 MAD [All Group Series]; Double - Standard Room 550.0 MAD [All Group Series]; Triple - Standard Room 750.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Double for Single Use 520.0 MAD [All Group Series]; Double for Single Use 530.0 MAD [All Group Series]; Single - Standard Room 430.0 MAD [All Group Series]; Triple - Standard Room 800.0 MAD [All Group Series]; Double - Standard Room 570.0 MAD [All Group Series]; Twin - Standard Room 570.0 MAD [All Group Series]; Single - Standard Room 440.0 MAD [All Group Series]; Triple - Standard Room 820.0 MAD [All Group Series]; Double - Standard Room 580.0 MAD [All Group Series]; Twin - Standard Room 580.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -6287,18 +5148,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double Rooom 1102.5 MAD [All Group Series]; Twin Room 1102.5 MAD [All Group Series]; Single Room 787.5 MAD [All Group Series]; Leader Room Single 0.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double Rooom",
-              "score": 73.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single",
-              "score": 99.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -6372,13 +5222,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double - Superior 957.0 MAD [FIT]; Twin - Superior 957.0 MAD [FIT]; Single - Superior 814.5 MAD [FIT]; (no PC) 16.5 MAD [FIT]; Single - Deluxe 864.5 MAD [FIT]; Double - Deluxe 1007.0 MAD [FIT]; Twin - Deluxe 1007.0 MAD [FIT]; Single Pool View 914.5 MAD [FIT]; Double Pool View 1057.0 MAD [FIT]; Twin Pool View 1057.0 MAD [FIT]; Double - Superior 1212.5 MAD [FIT]; Twin - Superior 1212.5 MAD [FIT]; Single - Superior 1047.5 MAD [FIT]; Triple - Superior 1546.0 MAD [FIT]; Single - Deluxe 1112.5 MAD [FIT]; Double - Deluxe 1227.5 MAD [FIT]; Twin - Deluxe 1227.5 MAD [FIT]; Triple - Deluxe 1629.0 MAD [FIT]; Single Pool View 1178.75 MAD [FIT]; Double Pool View 1345.0 MAD [FIT]; Twin Pool View 1345.0 MAD [FIT]; Triple Pool View 1715.0 MAD [FIT]; Leader Room Single - Standard 500.0 MAD [FIT]; Twin Family Room 1307.5 MAD [FIT]; Twin Room (Family) 1307.5 MAD [FIT]; Twin - Standard Room 800.0 MAD [All Group Series]; Single - Standard Room 690.0 MAD [All Group Series]; Double - Standard Room 800.0 MAD [All Group Series]; Triple - Standard Room 1200.0 MAD [All Group Series]; Leader Room Single - Standard 690.0 MAD [All Group Series]; (no PC) 16.5 MAD [All Group Series]; (no PC) 1800.0 MAD [All Group Series]; Twin - Standard Room 913.0 MAD [All Group Series]; Single - Standard Room 776.5 MAD [All Group Series]; Double - Standard Room 913.0 MAD [All Group Series]; Triple - Standard Room 1369.5 MAD [All Group Series]; Leader Room Single - Standard 350.0 MAD [All Group Series]; (no PC) 0.0 MAD [All Group Series]; Twin - Standard Room 880.0 MAD [All Group Series]; Single - Standard Room 759.0 MAD [All Group Series]; Double - Standard Room 880.0 MAD [All Group Series]; Triple - Standard Room 1320.0 MAD [All Group Series]; Leader Room Single - Standard 759.0 MAD [All Group Series]; (no PC) 1980.0 MAD [All Group Series]; Double - Superior 924.0 MAD [All Group Series]; Twin - Superior 924.0 MAD [All Group Series]; Single - Superior 798.0 MAD [All Group Series]; Triple - Superior 1386.0 MAD [All Group Series]; Single - Deluxe 850.5 MAD [All Group Series]; Double - Deluxe 976.5 MAD [All Group Series]; Twin - Deluxe 976.5 MAD [All Group Series]; Triple - Deluxe 1438.5 MAD [All Group Series]; Single Pool View 903.0 MAD [All Group Series]; Double Pool View 1029.0 MAD [All Group Series]; Twin Pool View 1029.0 MAD [All Group Series]; Triple Pool View 1491.0 MAD [All Group Series]; Leader Room Single - Standard 400.0 MAD [All Group Series]; Twin Room (Family) 920.303 MAD [All Group Series]; Double - Superior 970.0 MAD [All Group Series]; Twin - Superior 970.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -6607,28 +5451,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double - Standard Room 960.0 MAD [All Group Series]; Twin - Standard Room 960.0 MAD [All Group Series]; Single - Standard Room 730.0 MAD [All Group Series]; (no PC) 16.5 MAD [All Group Series]; Leader Room Single - Standard 730.0 MAD [All Group Series]; Double - Standard Room 1200.0 MAD [FIT]; Twin - Standard Room 1200.0 MAD [FIT]; Single - Standard Room 912.5 MAD [FIT]; (no PC) 16.5 MAD [FIT]; Leader Room Single - Standard 912.5 MAD [FIT]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room - Standard",
-              "value": "Double - Standard Room",
-              "score": 99.0
-            },
-            {
-              "from": "Leader Single Room - Standard",
-              "value": "Leader Room Single - Standard",
-              "score": 99.0
-            },
-            {
-              "from": "Single Room - Standard",
-              "value": "Single - Standard Room",
-              "score": 99.0
-            },
-            {
-              "from": "Twin Room - Standard",
-              "value": "Twin - Standard Room",
-              "score": 99.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -6733,7 +5556,10 @@ window.ISSUE_DATA = {
             "Classic Sahara Crossing",
             "Draa & the deep desert",
             "Marrakech & the high atlas",
-            "Sahara Crossing"
+            "Sahara Crossing",
+            "SGA XMSC",
+            "SGA XMSF",
+            "SGA XMSS"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
           "also": "",
@@ -6750,18 +5576,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Sawadee - 2nd Leader Room 511.0 MAD [All Group Series]; Sawadee - 2nd Leader Room 638.75 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Double - Standard Room 765.0 MAD [FIT]; Twin - Standard Room 765.0 MAD [FIT]; Double for Single Use 638.75 MAD [FIT]; Single - Standard Room 638.75 MAD [FIT]; Twin - Standard Room 422.0 MAD [All Group Series]; Single - Standard Room 351.0 MAD [All Group Series]; Double - Standard Room 422.0 MAD [All Group Series]; Triple - Standard Room 633.0 MAD [All Group Series]; Double for Single Use 351.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Double - Standard Room 462.0 MAD [All Group Series]; Twin - Standard Room 462.0 MAD [All Group Series]; Double for Single Use 462.0 MAD [All Group Series]; Single - Standard Room 462.0 MAD [All Group Series]; Double - Standard Room 612.0 MAD [All Group Series]; Twin - Standard Room 612.0 MAD [All Group Series]; Double for Single Use 511.0 MAD [All Group Series]; Single - Standard Room 511.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single -  Standard Room",
-              "value": "Single - Standard Room",
-              "score": 100.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -6904,28 +5719,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Single - Standard Room 412.5 MAD [FIT]; Double - Standard Room 525.0 MAD [FIT]; Twin - Standard Room 525.0 MAD [FIT]; Double for Single Use 412.5 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Twin - Standard Room 616.0 MAD [All Group Series]; Single - Standard Room 408.0 MAD [All Group Series]; Double - Standard Room 616.0 MAD [All Group Series]; Double for Single Use 408.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Single - Standard Room 330.0 MAD [All Group Series]; Double - Standard Room 420.0 MAD [All Group Series]; Twin - Standard Room 420.0 MAD [All Group Series]; Double for Single Use 330.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -6994,18 +5788,17 @@ window.ISSUE_DATA = {
           "id": "P4::hotel madrid",
           "service": "Hotel Madrid",
           "packages": [
-            "SGA XMSC",
             "SGA XMSS",
             "SGA XMXC"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
           "also": "",
           "fields": {
-            "TM package": "SGA XMSC",
+            "TM package": "SGA XMSS",
             "Prod exists": "Yes",
             "Prod Name": "Hotel Madrid",
             "Prod Id": "a1HVk000000aBwxMAE",
-            "Package PCs": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
             "ST PCs missing on Prod": "Double Room; Leader Single Room; Single Room; Twin Room",
             "Active price": "Yes",
             "Price kind": "Both",
@@ -7013,28 +5806,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Standard Room 485.0 MAD [FIT]; Single - Standard Room 392.5 MAD [FIT]; Double - Standard Room 485.0 MAD [FIT]; Double for Single Use 392.5 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Leader Room Twin - Standard 0.0 MAD [FIT]; Sawadee - 2nd Leader Room 392.5 MAD [FIT]; Twin - Standard Room 388.0 MAD [All Group Series]; Single - Standard Room 314.0 MAD [All Group Series]; Double - Standard Room 388.0 MAD [All Group Series]; Double for Single Use 314.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Leader Room Twin - Standard 0.0 MAD [All Group Series]; Sawadee - 2nd Leader Room 314.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -7124,7 +5896,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -7157,28 +5929,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Standard Room 633.0 MAD [All Group Series]; Single - Standard Room 516.0 MAD [All Group Series]; Double - Standard Room 633.0 MAD [All Group Series]; Triple - Standard Room 904.0 MAD [All Group Series]; Quad - Standard Room 1176.0 MAD [All Group Series]; Double for Single Use 516.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Maos Method Multiple Crew Room (Pax Banded) Max 11 516.0 MAD [All Group Series]; Maos Method Multiple Crew Room (Pax Banded) Max 50 0.0 MAD [All Group Series]; Double - Standard Room 613.0 MAD [All Group Series]; Twin - Standard Room 613.0 MAD [All Group Series]; Single - Standard Room 516.5 MAD [All Group Series]; Triple - Standard Room 876.0 MAD [All Group Series]; Quad - Standard Room 1139.0 MAD [All Group Series]; Leader Room Single - Standard 516.5 MAD [All Group Series]; Single - Standard Room 540.0 MAD [All Group Series]; Double - Standard Room 650.0 MAD [All Group Series]; Twin - Standard Room 650.0 MAD [All Group Series]; Triple - Standard Room 930.0 MAD [All Group Series]; Quad - Standard Room 1207.45 MAD [All Group Series]; Leader Room Single - Standard 16.5 MAD [All Group Series]; Twin Family Room 694.0 MAD [All Group Series]; Sawadee - 2nd Leader Room 516.5 MAD [All Group Series]; Sawadee - 2nd Leader Room 540.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin Family Room",
-              "score": 61.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -7353,23 +6104,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P8"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Room Single - Standard (Less than 6 rooms)",
-              "value": "Leader Room Single (Less than 6 Rooms)",
-              "score": 94.0
-            },
-            {
-              "from": "Leader Room Single - Standard (More than 6 rooms)",
-              "value": "Leader Room Single (More than 6 Rooms)",
-              "score": 94.0
-            },
-            {
-              "from": "Triple - Standard Room",
-              "value": "Triple- Standard Room",
-              "score": 100.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -7478,19 +6213,17 @@ window.ISSUE_DATA = {
           "id": "P4::hotel mounia",
           "service": "Hotel Mounia",
           "packages": [
-            "SGA XMSC",
-            "SGA XMSS",
             "SGA XMXC",
             "SGA XMZF"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
           "also": "",
           "fields": {
-            "TM package": "SGA XMSC",
+            "TM package": "SGA XMXC",
             "Prod exists": "Yes",
             "Prod Name": "Hotel Mounia",
             "Prod Id": "a1HVk000000aBoFMAU",
-            "Package PCs": "Double - Standard Room; Double for Single Use; Leader Room Single - Standard; Twin - Standard Room",
+            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
             "ST PCs missing on Prod": "Double Room; Leader Single Room; Single Room; Twin Room",
             "Active price": "Yes",
             "Price kind": "Both",
@@ -7498,28 +6231,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double - Standard Room 462.5 MAD [FIT]; Double - Standard Room ZMSH 462.5 MAD [FIT]; Twin - Standard Room 462.5 MAD [FIT]; Twin - Standard Room ZMSH 462.5 MAD [FIT]; Double for  Single Use ZMSH 406.25 MAD [FIT]; Double for Single Use 406.25 MAD [FIT]; Single - Standard Room 368.75 MAD [FIT]; Single - Standard Room ZMSH 368.75 MAD [FIT]; Triple - Standard Room 662.5 MAD [FIT]; Triple - Standard Room ZMSH 662.5 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Leader Room Single - Standard Room ZMSH 0.0 MAD [FIT]; Leader Room Twin - Standard 0.0 MAD [FIT]; Sawadee - 2nd Leader Room 368.75 MAD [FIT]; Double - Standard Room ZMSH 350.0 MAD [All Group Series]; Single - Standard Room 280.0 MAD [All Group Series]; Double - Standard Room 350.0 MAD [All Group Series]; Double for Single Use 310.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Double - Standard Room 370.0 MAD [All Group Series]; Double for Single Use 325.0 MAD [All Group Series]; Single - Standard Room 295.0 MAD [All Group Series]; Triple - Standard Room 530.0 MAD [All Group Series]; Leader Room Twin - Standard 0.0 MAD [All Group Series]; Double - Standard Room ZMSH 360.0 MAD [All Group Series]; Single - Standard Room ZMSH 290.0 MAD [All Group Series]; Leader Room Single - Standard Room ZMSH 0.0 MAD [All Group Series]; Triple - Standard Room ZMSH 520.0 MAD [All Group Series]; Twin - Standard Room 370.0 MAD [All Group Series]; Twin - Standard Room ZMSH 360.0 MAD [All Group Series]; Double for  Single Use ZMSH 310.0 MAD [All Group Series]; Double - Standard Room ZMSH 370.0 MAD [All Group Series]; Twin - Standard Room ZMSH 370.0 MAD [All Group Series]; Double for  Single Use ZMSH 325.0 MAD [All Group Series]; Single - Standard Room ZMSH 295.0 MAD [All Group Series]; Triple - Standard Room ZMSH 530.0 MAD [All Group Series]; Sawadee - 2nd Leader Room 290.0 MAD [All Group Series]; Sawadee - 2nd Leader Room 295.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -7729,7 +6441,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Double - Standard Room; Double for Single Use; Leader Room Single - Standard; Twin - Standard Room",
+            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -7764,13 +6476,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P8"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader - Single Standard Room",
-              "value": "Leader Room Single - Standard",
-              "score": 99.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -7848,7 +6554,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Hotel Riad Ouinz  HB",
             "Prod Id": "a1HVk000000aBuwMAE",
-            "Package PCs": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin Room (Family)",
+            "Package PCs": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
             "ST PCs": "Leader Single Room; Sawadee - 2nd Leader Room; Standard - Double Room; Standard - Single Room; Standard - Triple Room; Standard - Twin Room; Twin Room (Family)",
             "ST PCs missing on Prod": "Leader Single Room; Standard - Double Room; Standard - Single Room; Standard - Triple Room; Standard - Twin Room",
             "Active price": "Yes",
@@ -7859,33 +6565,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Standard Room 500.0 MAD [All Group Series]; Single - Standard Room 400.0 MAD [All Group Series]; Double - Standard Room 500.0 MAD [All Group Series]; Triple - Standard Room 750.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Twin Room (Family) 500.0 MAD [All Group Series]; Sawadee - 2nd Leader Room 400.0 MAD [All Group Series]; Twin - Standard Room 625.0 MAD [FIT]; Single - Standard Room 500.0 MAD [FIT]; Double - Standard Room 625.0 MAD [FIT]; Triple - Standard Room 937.5 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Twin Room (Family) 625.0 MAD [FIT]; Sawadee - 2nd Leader Room 500.0 MAD [FIT]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Standard - Double Room",
-              "value": "Double - Standard Room",
-              "score": 60.0
-            },
-            {
-              "from": "Standard - Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Standard - Triple Room",
-              "value": "Triple - Standard Room",
-              "score": 60.0
-            },
-            {
-              "from": "Standard - Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 65.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -7949,19 +6629,14 @@ window.ISSUE_DATA = {
               "prod": "400.0 MAD [All Group Series]; 500.0 MAD [FIT]"
             },
             {
-              "pc": "(Prod)",
+              "pc": "Twin - Standard Room",
               "st": "—",
-              "prod": "Twin - Standard Room 500.0 MAD [All Group Series]"
+              "prod": "500.0 MAD [All Group Series]; 625.0 MAD [FIT]"
             },
             {
               "pc": "(Prod)",
               "st": "—",
               "prod": "Triple - Standard Room 750.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Twin - Standard Room 625.0 MAD [FIT]"
             },
             {
               "pc": "(Prod)",
@@ -7975,7 +6650,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin Room (Family)",
+            "priceCategory": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
             "priceSeason": "",
             "priceSeasonDates": "1/1/2026  -  31/12/2027",
             "pricelist": "",
@@ -8002,7 +6677,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Hotel Souiri",
             "Prod Id": "a1HVk000000aBoJMAU",
-            "Package PCs": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
             "ST PCs missing on Prod": "Double Room; Leader Single Room; Single Room; Twin Room",
             "Active price": "Yes",
             "Price kind": "Both",
@@ -8010,28 +6685,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double - Standard Room 350.0 MAD [FIT]; Twin - Standard Room 350.0 MAD [FIT]; Double for Single Use 287.5 MAD [FIT]; Single - Standard Room 287.5 MAD [FIT]; Triple - Standard Room 562.5 MAD [FIT]; Quad - Standard Room 687.5 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Sawadee - 2nd Leader Room 287.5 MAD [FIT]; Twin - Standard Room 270.0 MAD [All Group Series]; Single - Standard Room 205.0 MAD [All Group Series]; Double - Standard Room 270.0 MAD [All Group Series]; Triple - Standard Room 400.0 MAD [All Group Series]; Double for Single Use 205.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Double - Standard Room 280.0 MAD [All Group Series]; Twin - Standard Room 280.0 MAD [All Group Series]; Single - Standard Room 250.0 MAD [All Group Series]; Triple - Standard Room 450.0 MAD [All Group Series]; Quad - Standard Room 550.0 MAD [All Group Series]; Twin Room (Family) 284.7 MAD [All Group Series]; Double for Single Use 230.0 MAD [All Group Series]; Single - Standard Room 230.0 MAD [All Group Series]; Sawadee - 2nd Leader Room 250.0 MAD [All Group Series]; Sawadee - 2nd Leader Room 230.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin Room (Family)",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -8045,29 +6699,29 @@ window.ISSUE_DATA = {
           "existingPcs": [],
           "priceCompare": [
             {
-              "pc": "Double - Standard Room",
+              "pc": "Twin Room",
               "st": "—",
-              "prod": "350.0 MAD [FIT]; 270.0 MAD [All Group Series]; 280.0 MAD [All Group Series]"
+              "prod": "(Family) 284.7 MAD [All Group Series]"
             },
             {
-              "pc": "Leader Room Single - Standard",
+              "pc": "(Prod)",
               "st": "—",
-              "prod": "0.0 MAD [FIT]; 0.0 MAD [All Group Series]"
+              "prod": "Double - Standard Room 350.0 MAD [FIT]"
             },
             {
-              "pc": "Single - Standard Room",
+              "pc": "(Prod)",
               "st": "—",
-              "prod": "287.5 MAD [FIT]; 205.0 MAD [All Group Series]; 250.0 MAD [All Group Series]; 230.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Twin - Standard Room",
-              "st": "—",
-              "prod": "350.0 MAD [FIT]; 270.0 MAD [All Group Series]; 280.0 MAD [All Group Series]"
+              "prod": "Twin - Standard Room 350.0 MAD [FIT]"
             },
             {
               "pc": "(Prod)",
               "st": "—",
               "prod": "Double for Single Use 287.5 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Single - Standard Room 287.5 MAD [FIT]"
             },
             {
               "pc": "(Prod)",
@@ -8082,7 +6736,27 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
+              "prod": "Leader Room Single - Standard 0.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
               "prod": "Sawadee - 2nd Leader Room 287.5 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Twin - Standard Room 270.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Single - Standard Room 205.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Double - Standard Room 270.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -8097,6 +6771,26 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
+              "prod": "Leader Room Single - Standard 0.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Double - Standard Room 280.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Twin - Standard Room 280.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Single - Standard Room 250.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
               "prod": "Triple - Standard Room 450.0 MAD [All Group Series]"
             },
             {
@@ -8107,12 +6801,12 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Twin Room (Family) 284.7 MAD [All Group Series]"
+              "prod": "Double for Single Use 230.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
               "st": "—",
-              "prod": "Double for Single Use 230.0 MAD [All Group Series]"
+              "prod": "Single - Standard Room 230.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -8131,7 +6825,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -8145,8 +6839,7 @@ window.ISSUE_DATA = {
           "id": "P4::hotel swani",
           "service": "Hotel Swani",
           "packages": [
-            "The Imperial Table",
-            "SGA XMKC"
+            "The Imperial Table"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
           "also": "",
@@ -8155,7 +6848,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Hotel Swani",
             "Prod Id": "a1HVk000000aBmkMAE",
-            "Package PCs": "Double - Standard Room (FIT); Leader Room Single - Standard (FIT); Single - Standard Room (FIT); Twin - Standard Room (FIT)",
+            "Package PCs": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
             "ST PCs": "Double - Standard Room; Double for Single Use; Leader Room Single - Standard; Sawadee - 2nd Leader Room; Single - Standard Room; Triple - Standard Room; Twin - Standard Rom",
             "ST PCs missing on Prod": "Twin - Standard Rom",
             "Active price": "Yes",
@@ -8166,13 +6859,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double - Standard Room 475.0 MAD [FIT]; Twin - Standard Room 475.0 MAD [FIT]; Double for Single Use 348.75 MAD [FIT]; Single - Standard Room 348.75 MAD [FIT]; Triple - Standard Room 637.5 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Sawadee - 2nd Leader Room 348.75 MAD [FIT]; Twin - Standard Room 380.0 MAD [All Group Series]; Single - Standard Room 279.0 MAD [All Group Series]; Double - Standard Room 380.0 MAD [All Group Series]; Triple - Standard Room 510.0 MAD [All Group Series]; Double for Single Use 279.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Sawadee - 2nd Leader Room 279.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Twin - Standard Rom",
-              "value": "Twin - Standard Room",
-              "score": 82.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -8221,14 +6908,9 @@ window.ISSUE_DATA = {
               "prod": "—"
             },
             {
-              "pc": "(Prod)",
+              "pc": "Twin - Standard Room",
               "st": "—",
-              "prod": "Twin - Standard Room 475.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Twin - Standard Room 380.0 MAD [All Group Series]"
+              "prod": "475.0 MAD [FIT]; 380.0 MAD [All Group Series]"
             }
           ],
           "stPriceDates": "1/1/2026 - 31/12/2027",
@@ -8237,7 +6919,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Double - Standard Room (FIT); Leader Room Single - Standard (FIT); Single - Standard Room (FIT); Twin - Standard Room (FIT)",
+            "priceCategory": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
             "priceSeason": "",
             "priceSeasonDates": "1/1/2026 - 31/12/2027",
             "pricelist": "",
@@ -8273,13 +6955,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Unit (Max 8, Non-Banded) 200.0 MAD [FIT]; Per Unit (Max 14, Non-Banded) 300.0 MAD [FIT]; Per Unit (Max 15, Non-Banded) 350.0 MAD [FIT]; Per Unit (Max 17, Non-Banded) 400.0 MAD [FIT]; Per Unit (Max 17, Non-Banded) 200.0 MAD [All Group Series]; Per Unit (Max 8, Non-Banded) 200.0 MAD [All Group Series]; Per Unit (Max 14, Non-Banded) 300.0 MAD [All Group Series]; Per Unit (Max 15, Non-Banded) 350.0 MAD [All Group Series]; Per Unit (Max 17, Non-Banded) 400.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Unit (Max 1...)",
-              "value": "Per Unit (Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -8375,13 +7051,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Unit (Max 03, Non-Banded) 70.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Unit (Max 0...)",
-              "value": "Per Unit (Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -8438,13 +7108,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double - Standard Room 1450.0 MAD [FIT]; Twin - Standard Room 1450.0 MAD [FIT]; Single - Standard Room 1037.5 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Double - Standard Room 1108.8 MAD [All Group Series]; Twin - Standard Room 1108.8 MAD [All Group Series]; Single - Standard Room 804.8 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Double - Standard Room 1160.0 MAD [All Group Series]; Twin - Standard Room 1160.0 MAD [All Group Series]; Single - Standard Room 830.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Single Room - Standard",
-              "value": "Leader Room Single - Standard",
-              "score": 99.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -8514,6 +7178,84 @@ window.ISSUE_DATA = {
           ]
         },
         {
+          "id": "P4::hotel transatlantique hb",
+          "service": "Hotel Transatlantique HB",
+          "packages": [
+            "The Imperial Table",
+            "SGA XMKC"
+          ],
+          "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
+          "also": "Also listed in P6",
+          "fields": {
+            "TM package": "The Imperial Table",
+            "Prod exists": "Yes",
+            "Prod Name": "Hotel Transatlantique HB",
+            "Prod Id": "a1HSo00000Bzb5xMAB",
+            "Package PCs": "City Tax; Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "ST PCs missing on Prod": "City Tax",
+            "Active price": "Yes",
+            "Price kind": "FIT",
+            "Gap": "FIT only",
+            "Prod PCs priced": "Twin - Standard Room 1530.0 MAD [FIT]; Double - Standard Room 1530.0 MAD [FIT]; Single - Standard Room 990.0 MAD [FIT]; Leader Room Single - Standard 990.0 MAD [FIT]; (no PC) 19.8 MAD [FIT]; Twin - Standard Room 1836.0 MAD [FIT]; Double - Standard Room 1836.0 MAD [FIT]; Single - Standard Room 1188.0 MAD [FIT]; Leader Room Single - Standard 1188.0 MAD [FIT]",
+            "Also listed in": "Also listed in P6"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000Bzb5xMAB",
+          "existingPcs": [],
+          "priceCompare": [
+            {
+              "pc": "Double - Standard Room",
+              "st": "—",
+              "prod": "1530.0 MAD [FIT]; 1836.0 MAD [FIT]"
+            },
+            {
+              "pc": "Leader Room Single - Standard",
+              "st": "—",
+              "prod": "990.0 MAD [FIT]; 1188.0 MAD [FIT]"
+            },
+            {
+              "pc": "Single - Standard Room",
+              "st": "—",
+              "prod": "990.0 MAD [FIT]; 1188.0 MAD [FIT]"
+            },
+            {
+              "pc": "Twin - Standard Room",
+              "st": "—",
+              "prod": "1530.0 MAD [FIT]; 1836.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "(no PC) 19.8 MAD [FIT]"
+            }
+          ],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Hotel Transatlantique HB",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "City Tax; Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          }
+        },
+        {
           "id": "P4::hotel xaluca dades hb",
           "service": "Hotel Xaluca Dades HB",
           "packages": [
@@ -8544,28 +7286,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P9"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Standard - Double Room",
-              "value": "Double - Standard Room (Max",
-              "score": 75.0
-            },
-            {
-              "from": "Standard - Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 60.0
-            },
-            {
-              "from": "Standard - Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Twin - Twin Room",
-              "value": "Twin - Standard Room (Max",
-              "score": 51.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -8898,23 +7619,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "(no PC) 16.5 MAD [FIT]; Double - Standard Room (Min 11 pax) 1700.0 MAD [FIT]; Single - Standard Room (Min 11 pax) 1287.5 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Twin - Standard Room (Min 11 pax) 1700.0 MAD [FIT]; Single - Standard Room (Max 10 pax) 1375.0 MAD [FIT]; Double - Standard Room (Max 10 pax) 1875.0 MAD [FIT]; Twin - Standard Room (Max 10 pax) 1875.0 MAD [FIT]; Single - Standard Room (Min 11 pax) 1262.5 MAD [FIT]; Double - Standard Room (Min 11 pax) 1650.0 MAD [FIT]; Twin - Standard Room (Min 11 pax) 1650.0 MAD [FIT]; Single - Standard Room (Max 10 pax) 1350.0 MAD [FIT]; Double - Standard Room (Max 10 pax) 1825.0 MAD [FIT]; Twin - Standard Room (Max 10 pax) 1825.0 MAD [FIT]; Double - Standard Room (Min 11 pax) 3700.0 MAD [FIT]; Single - Standard Room (Min 11 pax) 2287.5 MAD [FIT]; Double - Standard Room (Max 10 pax) 3875.0 MAD [FIT]; Single - Standard Room (Max 10 pax) 2375.0 MAD [FIT]; Twin - Standard Room (Max 10 pax) 3875.0 MAD [FIT]; Twin - Standard Room (Min 11 pax) 3700.0 MAD [FIT]; (no PC) 16.5 MAD [All Group Series]; Double - Standard Room (Min 11 pax) 1360.0 MAD [All Group Series]; Single - Standard Room (Min 11 pax) 1030.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Twin - Standard Room (Min 11 pax) 1360.0 MAD [All Group Series]; Single - Standard Room (Max 10 pax) 1100.0 MAD [All Group Series]; Double - Standard Room (Max 10 pax) 1500.0 MAD [All Group Series]; Twin - Standard Room (Max 10 pax) 1500.0 MAD [All Group Series]; Double - Standard Room (Min 11 pax) 2960.0 MAD [All Group Series]; Single - Standard Room (Min 11 pax) 1830.0 MAD [All Group Series]; Double - Standard Room (Max 10 pax) 3100.0 MAD [All Group Series]; Single - Standard Room (Max 10 pax) 1900.0 MAD [All Group Series]; Twin - Standard Room (Max 10 pax) 3100.0 MAD [All Group Series]; Twin - Standard Room (Min 11 pax) 2960.0 MAD [All Group Series]; Single - Standard Room (Min 11 pax) 1010.0 MAD [All Group Series]; Double - Standard Room (Min 11 pax) 1320.0 MAD [All Group Series]; Twin - Standard Room (Min 11 pax) 1320.0 MAD [All Group Series]; Single - Standard Room (Max 10 pax) 1080.0 MAD [All Group Series]; Double - Standard Room (Max 10 pax) 1460.0 MAD [All Group Series]; Twin - Standard Room (Max 10 pax) 1460.0 MAD [All Group Series]; Twin - Standard Room (Min 11 pax) 1240.0 MAD [All Group Series]; Single - Standard Room (Min 11 pax) 970.0 MAD [All Group Series]; Double - Standard Room (Min 11 pax) 1240.0 MAD [All Group Series]; Leader Room Single - Standard 970.0 MAD [All Group Series]; Leader Room Single - Standard 1030.0 MAD [All Group Series]; Double - Standard Room (Min 11 pax) 1300.0 MAD [All Group Series]; Twin - Standard Room (Min 11 pax) 1300.0 MAD [All Group Series]; Single - Standard Room (Min 11 pax) 1000.0 MAD [All Group Series]; Single - Standard Room (Min 11 pax) 950.0 MAD [All Group Series]; Double - Standard Room (Min 11 pax) 1200.0 MAD [All Group Series]; Twin - Standard Room (Min 11 pax) 1200.0 MAD [All Group Series]; (no PC) 0.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room (Max",
-              "score": 46.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room (Max",
-              "score": 46.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -9324,13 +8029,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P6"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Single Room - Standard",
-              "value": "Leader Room Single - Standard",
-              "score": 99.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -9428,6 +8127,83 @@ window.ISSUE_DATA = {
               "prodPc": ""
             }
           ]
+        },
+        {
+          "id": "P4::hotel zephyr ifrane hb",
+          "service": "Hotel Zephyr Ifrane HB",
+          "packages": [
+            "The Imperial Table"
+          ],
+          "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
+          "also": "Also listed in P6",
+          "fields": {
+            "TM package": "The Imperial Table",
+            "Prod exists": "Yes",
+            "Prod Name": "Hotel Zephyr Ifrane HB",
+            "Prod Id": "a1HSo00000Bza6fMAB",
+            "Package PCs": "City Tax; Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "ST PCs missing on Prod": "City Tax",
+            "Active price": "Yes",
+            "Price kind": "FIT",
+            "Gap": "FIT only",
+            "Prod PCs priced": "Twin - Standard Room 1430.0 MAD [FIT]; Double - Standard Room 1430.0 MAD [FIT]; Single - Standard Room 1065.0 MAD [FIT]; Leader Room Single - Standard 1065.0 MAD [FIT]; (no PC) 19.8 MAD [FIT]",
+            "Also listed in": "Also listed in P6"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000Bza6fMAB",
+          "existingPcs": [],
+          "priceCompare": [
+            {
+              "pc": "Double - Standard Room",
+              "st": "—",
+              "prod": "1430.0 MAD [FIT]"
+            },
+            {
+              "pc": "Leader Room Single - Standard",
+              "st": "—",
+              "prod": "1065.0 MAD [FIT]"
+            },
+            {
+              "pc": "Single - Standard Room",
+              "st": "—",
+              "prod": "1065.0 MAD [FIT]"
+            },
+            {
+              "pc": "Twin - Standard Room",
+              "st": "—",
+              "prod": "1430.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "(no PC) 19.8 MAD [FIT]"
+            }
+          ],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Hotel Zephyr Ifrane HB",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "City Tax; Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          }
         },
         {
           "id": "P4::kasbah africa hb",
@@ -9544,13 +8320,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Standard - Twin Room 1000.0 MAD [FIT]; Standard - Double Room 1000.0 MAD [FIT]; Standard - Single Room 800.0 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Standard - Leader Single Room",
-              "value": "Standard - Single Room",
-              "score": 76.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -9614,6 +8384,7 @@ window.ISSUE_DATA = {
           "service": "Kasbah Amazir BB",
           "packages": [
             "SGA XMFK",
+            "SGA XMSC",
             "SGA XMXM"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
@@ -9623,7 +8394,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Kasbah Amazir BB",
             "Prod Id": "a1HVk000000aBvZMAU",
-            "Package PCs": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin Family Room",
+            "Package PCs": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
             "ST PCs missing on Prod": "Double Room; Leader Single Room; Single Room; Twin Room",
             "Active price": "Yes",
             "Price kind": "Both",
@@ -9631,28 +8402,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Standard Room 537.5 MAD [FIT]; Single - Standard Room 437.5 MAD [FIT]; Double - Standard Room 537.5 MAD [FIT]; Triple - Standard Room 787.5 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Leader Room Twin- Standard 0.0 MAD [FIT]; Twin Family Room 539.0 MAD [FIT]; Twin - Standard Room 430.0 MAD [All Group Series]; Single - Standard Room 350.0 MAD [All Group Series]; Double - Standard Room 430.0 MAD [All Group Series]; Triple - Standard Room 650.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Leader Room Twin- Standard 0.0 MAD [All Group Series]; Twin Family Room 430.97 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin Family Room",
-              "score": 61.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -9742,7 +8492,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin Family Room",
+            "priceCategory": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -9773,28 +8523,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Standard Room 712.5 MAD [FIT]; Single - Standard Room 562.5 MAD [FIT]; Double - Standard Room 712.5 MAD [FIT]; Triple - Standard Room 1062.5 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Twin - Standard Room 570.0 MAD [All Group Series]; Single - Standard Room 450.0 MAD [All Group Series]; Double - Standard Room 570.0 MAD [All Group Series]; Triple - Standard Room 850.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -9875,28 +8604,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double - Standard Room 2750.0 MAD [All Group Series]; Twin - Standard Room 2750.0 MAD [All Group Series]; Single - Standard Room 2420.0 MAD [All Group Series]; Leader Single - Standard Room 2420.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Single - Standard Room",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -9970,13 +8678,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double - Standard Room 1612.5 MAD [FIT]; Twin - Standard Room 1612.5 MAD [FIT]; Single - Standard Room 1300.0 MAD [FIT]; Leader Room Single - Standard 1300.0 MAD [FIT]; Junior Double Room 1737.5 MAD [FIT]; Junior Twin Room 1737.5 MAD [FIT]; Junior Single Room 1425.0 MAD [FIT]; Double Standard Suite 1812.5 MAD [FIT]; Twin Standard Suite 1812.5 MAD [FIT]; Single Standard Suite 1500.0 MAD [FIT]; Double Senior Suite 1300.0 MAD [FIT]; Twin Junior Suite 1937.5 MAD [FIT]; Single Junior Suite 1625.0 MAD [FIT]; Twin Senior Suite 2062.5 MAD [FIT]; Single Senior Suite 1750.0 MAD [FIT]; Triple Junior Suite 2250.0 MAD [FIT]; Double Junior Suite 1937.5 MAD [FIT]; Triple Senior Suite 2375.0 MAD [FIT]; Double - Standard Room 1737.5 MAD [FIT]; Twin - Standard Room 1737.5 MAD [FIT]; Single - Standard Room 1425.0 MAD [FIT]; Leader Room Single - Standard 1425.0 MAD [FIT]; Junior Double Room 1862.5 MAD [FIT]; Junior Twin Room 1862.5 MAD [FIT]; Junior Single Room 1550.0 MAD [FIT]; Double Standard Suite 1875.0 MAD [FIT]; Twin Standard Suite 1875.0 MAD [FIT]; Single Standard Suite 1562.5 MAD [FIT]; Double Junior Suite 2000.0 MAD [FIT]; Twin Junior Suite 2000.0 MAD [FIT]; Single Junior Suite 1687.5 MAD [FIT]; Triple Junior Suite 2312.5 MAD [FIT]; Twin Senior Suite 2187.5 MAD [FIT]; Double Senior Suite 2187.5 MAD [FIT]; Single Senior Suite 1875.0 MAD [FIT]; Triple Senior Suite 2500.0 MAD [FIT]; Double - Standard Room 1290.0 MAD [All Group Series]; Twin - Standard Room 1290.0 MAD [All Group Series]; Single - Standard Room 1040.0 MAD [All Group Series]; Leader Room Single - Standard 1040.0 MAD [All Group Series]; Double - Standard Room 1390.0 MAD [All Group Series]; Twin - Standard Room 1390.0 MAD [All Group Series]; Single - Standard Room 1140.0 MAD [All Group Series]; Leader Room Single - Standard 1140.0 MAD [All Group Series]; Junior Double Room 1390.0 MAD [All Group Series]; Junior Twin Room 1390.0 MAD [All Group Series]; Junior Single Room 1140.0 MAD [All Group Series]; Double Standard Suite 1450.0 MAD [All Group Series]; Twin Standard Suite 1450.0 MAD [All Group Series]; Single Standard Suite 1200.0 MAD [All Group Series]; Double Senior Suite 1040.0 MAD [All Group Series]; Twin Junior Suite 1550.0 MAD [All Group Series]; Single Junior Suite 1300.0 MAD [All Group Series]; Twin Senior Suite 1650.0 MAD [All Group Series]; Single Senior Suite 1400.0 MAD [All Group Series]; Junior Double Room 1490.0 MAD [All Group Series]; Junior Twin Room 1490.0 MAD [All Group Series]; Junior Single Room 1240.0 MAD [All Group Series]; Double Standard Suite 1500.0 MAD [All Group Series]; Twin Standard Suite 1500.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Single Leader - Standard",
-              "value": "Leader Room Single - Standard",
-              "score": 99.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -10279,28 +8981,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Single - Standard Room 300.0 MAD [FIT]; Double - Standard Room 350.0 MAD [FIT]; Twin - Standard Room 350.0 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Single - Standard Room 300.0 MAD [All Group Series]; Double - Standard Room 350.0 MAD [All Group Series]; Twin - Standard Room 350.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Room",
-              "value": "Leader Room Single - Standard",
-              "score": 92.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -10404,13 +9085,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P9"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -10545,28 +9220,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P9"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin Room (Family)",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -10712,28 +9366,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Standard Room 330.0 MAD [All Group Series]; Single - Standard Room 220.0 MAD [All Group Series]; Double - Standard Room 330.0 MAD [All Group Series]; Leader Room Twin - Standard 0.0 MAD [All Group Series]; Triple - Standard Room 440.0 MAD [All Group Series]; Quad - Standard Room 495.0 MAD [All Group Series]; Double for Single Use 220.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Sawadee - 2nd Leader Room 220.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -10934,28 +9567,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Triple - Standard Room 562.5 MAD [FIT]; Twin - Standard Room 375.0 MAD [FIT]; Single - Standard Room 350.0 MAD [FIT]; Double - Standard Room 375.0 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Leader Room Twin - Standard 0.0 MAD [FIT]; Twin Room (Family) XMFK 360.5 MAD [FIT]; Twin Room (Family) XMFB 425.0 MAD [FIT]; Triple - Standard Room 450.0 MAD [All Group Series]; Twin - Standard Room 300.0 MAD [All Group Series]; Single - Standard Room 280.0 MAD [All Group Series]; Double - Standard Room 300.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Leader Room Twin - Standard 0.0 MAD [All Group Series]; Twin Room (Family) XMFK 288.43 MAD [All Group Series]; Twin Room (Family) XMFB 239.99 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin Room (Family) XMFB",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -11075,13 +9687,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Standard Room 640.0 MAD [FIT]; Leader Single Room - Standard 0.0 MAD [FIT]; Single - Standard Room 440.0 MAD [FIT]; Double - Standard Room 640.0 MAD [FIT]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Room Single - Basic",
-              "value": "Leader Single Room - Standard",
-              "score": 56.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -11153,7 +9759,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "La Fibule D Or",
             "Prod Id": "a1HVk000000aBoBMAU",
-            "Package PCs": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
             "ST PCs missing on Prod": "Double Room; Leader Single Room; Single Room; Twin Room",
             "Active price": "Yes",
             "Price kind": "Both",
@@ -11161,28 +9767,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Standard Room 520.0 MAD [FIT]; Single - Standard Room 262.5 MAD [FIT]; Double - Standard Room 520.0 MAD [FIT]; Double for Single Use 262.5 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Twin - Standard Room 416.0 MAD [All Group Series]; Single - Standard Room 210.0 MAD [All Group Series]; Double - Standard Room 416.0 MAD [All Group Series]; Double for Single Use 210.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -11196,24 +9781,19 @@ window.ISSUE_DATA = {
           "existingPcs": [],
           "priceCompare": [
             {
-              "pc": "Double - Standard Room",
+              "pc": "(Prod)",
               "st": "—",
-              "prod": "520.0 MAD [FIT]; 416.0 MAD [All Group Series]"
+              "prod": "Twin - Standard Room 520.0 MAD [FIT]"
             },
             {
-              "pc": "Leader Room Single - Standard",
+              "pc": "(Prod)",
               "st": "—",
-              "prod": "0.0 MAD [FIT]; 0.0 MAD [All Group Series]"
+              "prod": "Single - Standard Room 262.5 MAD [FIT]"
             },
             {
-              "pc": "Single - Standard Room",
+              "pc": "(Prod)",
               "st": "—",
-              "prod": "262.5 MAD [FIT]; 210.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Twin - Standard Room",
-              "st": "—",
-              "prod": "520.0 MAD [FIT]; 416.0 MAD [All Group Series]"
+              "prod": "Double - Standard Room 520.0 MAD [FIT]"
             },
             {
               "pc": "(Prod)",
@@ -11223,7 +9803,32 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
+              "prod": "Leader Room Single - Standard 0.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Twin - Standard Room 416.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Single - Standard Room 210.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Double - Standard Room 416.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
               "prod": "Double for Single Use 210.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Leader Room Single - Standard 0.0 MAD [All Group Series]"
             }
           ],
           "stPriceDates": "",
@@ -11232,7 +9837,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -11263,28 +9868,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double - Standard Room 325.0 MAD [FIT]; Twin - Standard Room 325.0 MAD [FIT]; Single - Standard Room 212.5 MAD [FIT]; Double for Single Use 212.5 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Twin - Standard Room 250.0 MAD [All Group Series]; Single - Standard Room 160.0 MAD [All Group Series]; Double - Standard Room 250.0 MAD [All Group Series]; Double for Single Use 160.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Double - Standard Room 260.0 MAD [All Group Series]; Twin - Standard Room 260.0 MAD [All Group Series]; Single - Standard Room 170.0 MAD [All Group Series]; Double for Single Use 170.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -11350,6 +9934,114 @@ window.ISSUE_DATA = {
           }
         },
         {
+          "id": "P4::le palais des cerisiers - hb",
+          "service": "Le Palais des Cerisiers - HB",
+          "packages": [
+            "The Imperial Table"
+          ],
+          "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
+          "also": "",
+          "fields": {
+            "TM package": "The Imperial Table",
+            "Prod exists": "Yes",
+            "Prod Name": "Le Palais des Cerisiers HB",
+            "Prod Id": "a1HSo00000BzbtxMAB",
+            "Package PCs": "City Tax; Double - Classic Room; Leader Room Single - Classic; Single - Classic Room; Twin - Classic Room",
+            "ST PCs": "City Tax PP (Add-ons); Double - Standard Room; Leader Single Room - Standard; Single - Standard Room; Twin - Standard Room",
+            "ST PCs missing on Prod": "City Tax PP (Add-ons); Double - Standard Room; Leader Single Room - Standard; Single - Standard Room; Twin - Standard Room",
+            "Active price": "Yes",
+            "Price kind": "FIT",
+            "Gap": "FIT only — no Group Tour",
+            "ST prices": "Double - Standard Room 1775 MAD [FIT/Group Series] 2026 All Year; Twin - Standard Room 1775 MAD [FIT/Group Series] 2026 All Year; Single - Standard Room 1355 MAD [FIT/Group Series] 2026 All Year; Leader Single Room - Standard 1355 MAD [FIT/Group Series] 2026 All Year; City Tax PP (Add-ons) 31 MAD [FIT/Group Series] 2026 All Year; Double - Standard Room 1945 MAD [FIT/Group Series] 2027 All Year; Twin - Standard Room 1945 MAD [FIT/Group Series] 2027 All Year; Single - Standard Room 1495 MAD [FIT/Group Series] 2027 All Year; Leader Single Room - Standard 1495 MAD [FIT/Group Series] 2027 All Year; Double - Standard Room 2139.5 MAD [FIT/Group Series] 2027 All Year; Twin - Standard Room 2139.5 MAD [FIT/Group Series] 2027 All Year; Single - Standard Room 1644.5 MAD [FIT/Group Series] 2027 All Year; Leader Single Room - Standard 1644.5 MAD [FIT/Group Series] 2027 All Year",
+            "ST price dates": "1/1/2026 - 31/12/2026; 1/1/2027 - 31/12/2027",
+            "Prod PCs priced": "Twin - Classic Room 1945.0 MAD [FIT]; Double - Classic Room 1945.0 MAD [FIT]; Single - Classic Room 1495.0 MAD [FIT]; Leader Single Room - Classic 1495.0 MAD [FIT]; (no PC) 31.0 MAD [FIT]"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000BzbtxMAB",
+          "existingPcs": [],
+          "priceCompare": [
+            {
+              "pc": "City Tax PP (Add-ons)",
+              "st": "31 MAD [FIT/Group Series] 2026 All Year",
+              "prod": "—"
+            },
+            {
+              "pc": "Double - Standard Room",
+              "st": "1775 MAD [FIT/Group Series] 2026 All Year; 1945 MAD [FIT/Group Series] 2027 All Year; 2139.5 MAD [FIT/Group Series] 2027 All Year",
+              "prod": "—"
+            },
+            {
+              "pc": "Leader Single Room - Standard",
+              "st": "1355 MAD [FIT/Group Series] 2026 All Year; 1495 MAD [FIT/Group Series] 2027 All Year; 1644.5 MAD [FIT/Group Series] 2027 All Year",
+              "prod": "—"
+            },
+            {
+              "pc": "Single - Standard Room",
+              "st": "1355 MAD [FIT/Group Series] 2026 All Year; 1495 MAD [FIT/Group Series] 2027 All Year; 1644.5 MAD [FIT/Group Series] 2027 All Year",
+              "prod": "—"
+            },
+            {
+              "pc": "Twin - Standard Room",
+              "st": "1775 MAD [FIT/Group Series] 2026 All Year; 1945 MAD [FIT/Group Series] 2027 All Year; 2139.5 MAD [FIT/Group Series] 2027 All Year",
+              "prod": "—"
+            },
+            {
+              "pc": "Double - Classic Room",
+              "st": "—",
+              "prod": "1945.0 MAD [FIT]"
+            },
+            {
+              "pc": "Single - Classic Room",
+              "st": "—",
+              "prod": "1495.0 MAD [FIT]"
+            },
+            {
+              "pc": "Twin - Classic Room",
+              "st": "—",
+              "prod": "1945.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Leader Single Room - Classic 1495.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "(no PC) 31.0 MAD [FIT]"
+            }
+          ],
+          "stPriceDates": "1/1/2026 - 31/12/2026; 1/1/2027 - 31/12/2027",
+          "formDefaults": {
+            "name": "Le Palais des Cerisiers - HB",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "City Tax; Double - Classic Room; Leader Room Single - Classic; Single - Classic Room; Twin - Classic Room",
+            "priceSeason": "",
+            "priceSeasonDates": "1/1/2026 - 31/12/2026; 1/1/2027 - 31/12/2027",
+            "pricelist": "",
+            "price": "Double - Standard Room 1775 MAD [FIT/Group Series] 2026 All Year; Twin - Standard Room 1775 MAD [FIT/Group Series] 2026 All Year; Single - Standard Room 1355 MAD [FIT/Group Series] 2026 All Year; Leader Single Room - Standard 1355 MAD [FIT/Group Series] 2026 All Year; City Tax PP (Add-ons) 31 MAD [FIT/Group Series] 2026 All Year; Double - Standard Room 1945 MAD [FIT/Group Series] 2027 All Year; Twin - Standard Room 1945 MAD [FIT/Group Series] 2027 All Year; Single - Standard Room 1495 MAD [FIT/Group Series] 2027 All Year; Leader Single Room - Standard 1495 MAD [FIT/Group Series] 2027 All Year; Double - Standard Room 2139.5 MAD [FIT/Group Series] 2027 All Year; Twin - Standard Room 2139.5 MAD [FIT/Group Series] 2027 All Year; Single - Standard Room 1644.5 MAD [FIT/Group Series] 2027 All Year; Leader Single Room - Standard 1644.5 MAD [FIT/Group Series] 2027 All Year",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": "Only Supplier account exists.Same rates for IG and FIT for 2026"
+          },
+          "stComments": [
+            "Only Supplier account exists.Same rates for IG and FIT for 2026"
+          ],
+          "stCommentImport": "Only Supplier account exists.Same rates for IG and FIT for 2026"
+        },
+        {
           "id": "P4::le relais des sables",
           "service": "Le Relais Des Sables",
           "packages": [
@@ -11370,28 +10062,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double - Standard Room 743.75 MAD [FIT]; Twin - Standard Room 743.75 MAD [FIT]; Single - Standard Room 487.5 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Twin - Standard Room 500.0 MAD [All Group Series]; Single - Standard Room 330.0 MAD [All Group Series]; Double - Standard Room 500.0 MAD [All Group Series]; Leader Room Single - Standard 330.0 MAD [All Group Series]; Maos Method Multiple Crew Room (Pax Banded) Max 24 0.0 MAD [All Group Series]; Double - Standard Room 540.0 MAD [All Group Series]; Twin - Standard Room 540.0 MAD [All Group Series]; Single - Standard Room 355.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Double - Standard Room 595.0 MAD [All Group Series]; Twin - Standard Room 595.0 MAD [All Group Series]; Single - Standard Room 390.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -11467,28 +10138,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Leader Single Tent 0.0 MAD [All Group Series]; Twin - Tent 1500.0 MAD [All Group Series]; Double - Tent 1500.0 MAD [All Group Series]; Single - Tent 1500.0 MAD [All Group Series]; Double For Single - Tent 1500.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Tent",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Single Tent",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Tent",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Tent",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -11657,13 +10307,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P10"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Group Per Day",
-              "value": "Per Group Per Day (Non-Banded)",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -11720,13 +10364,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P10"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Group Per Day",
-              "value": "Per Group Per Day (Non-Banded)",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -11786,13 +10424,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Group Per Day (Non-Banded) 400.0 MAD [FIT]; Per Group Per Day (Non-Banded) 300.0 MAD [All Group Series]; Per Group Per Day (Non-Banded) 400.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Group",
-              "value": "Per Group Per Day (Non-Banded)",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -11871,13 +10503,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P10"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Group Per Day",
-              "value": "Per Group Per Day (Non-Banded)",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -11938,13 +10564,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P10"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Group",
-              "value": "Per Group Per Day (Non-Banded)",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -12019,13 +10639,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P10"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Group",
-              "value": "Per Group Per Day (Non-Banded)",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -12113,13 +10727,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P8; P10"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Group",
-              "value": "Per Group Per Day",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -12187,13 +10795,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P9; P10"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Group Per Day",
-              "value": "Per Group Per Day (Non-Banded)",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -12272,13 +10874,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P10"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Group",
-              "value": "Per Group Per Day (Non-Banded)",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -12376,7 +10972,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Local Guide Half Day Meknes",
             "Prod Id": "a1HVk000000aBphMAE",
-            "Package PCs": "Per Group",
+            "Package PCs": "Per Group Per Day (Non-Banded)",
             "ST PCs": "Per Group",
             "ST PCs missing on Prod": "Per Group",
             "Active price": "Yes",
@@ -12388,13 +10984,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P10"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Group",
-              "value": "Per Group Per Day (Non-Banded)",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -12424,7 +11014,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Per Group",
+            "priceCategory": "Per Group Per Day (Non-Banded)",
             "priceSeason": "",
             "priceSeasonDates": "1/1/2026  -  31/12/2026; 1/1/2027  -  31/12/2027",
             "pricelist": "",
@@ -12463,13 +11053,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P10"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Group",
-              "value": "Per Group Per Day (Non-Banded)",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -12550,13 +11134,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P10"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Group",
-              "value": "Per Group Per Day (Banded) Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -12622,13 +11200,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P10"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Group Per Day",
-              "value": "Per Group Per Day (Non-Banded)",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -12742,13 +11314,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P10"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Group Per Day",
-              "value": "Per Group Per Day (Non-Banded)",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -12808,23 +11374,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P5; P9"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double - Standard Bangalow",
-              "value": "Double - Bungalow Room",
-              "score": 46.0
-            },
-            {
-              "from": "Leader - Standard Bangalow",
-              "value": "Leader Room Single - Standard",
-              "score": 56.0
-            },
-            {
-              "from": "Single - Standard Bangalow",
-              "value": "Leader Room Single - Standard",
-              "score": 56.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -13000,6 +11550,67 @@ window.ISSUE_DATA = {
           }
         },
         {
+          "id": "P4::lunch in todgha",
+          "service": "Lunch in Todgha",
+          "packages": [
+            "SGA XMFK"
+          ],
+          "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
+          "also": "",
+          "fields": {
+            "TM package": "SGA XMFK",
+            "Prod exists": "Yes",
+            "Prod Name": "Lunch in Todgha",
+            "Prod Id": "a1HVk000000lAOvMAM",
+            "Package PCs": "Per Crew; Per Person",
+            "ST PCs missing on Prod": "Lunch",
+            "Active price": "Yes",
+            "Price kind": "Both",
+            "Gap": "OK — FIT and Group Tour",
+            "Prod PCs priced": "Per Person 100.0 MAD [FIT]; Per crew 0.0 MAD [FIT]; Per Person 100.0 MAD [All Group Series]; Per crew 0.0 MAD [All Group Series]"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HVk000000lAOvMAM",
+          "existingPcs": [],
+          "priceCompare": [
+            {
+              "pc": "Per Crew",
+              "st": "—",
+              "prod": "0.0 MAD [FIT]; 0.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "Per Person",
+              "st": "—",
+              "prod": "100.0 MAD [FIT]; 100.0 MAD [All Group Series]"
+            }
+          ],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Lunch in Todgha",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "Per Crew; Per Person",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          }
+        },
+        {
           "id": "P4::mama bia boutaghrar tour",
           "service": "Mama Bia Boutaghrar Tour",
           "packages": [
@@ -13021,13 +11632,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P10"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Group Per Day",
-              "value": "Per Group Per Day (Non-Banded)",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -13088,43 +11693,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double Room - Standard (Marina View) 1310.0 MAD [FIT]; Double Room - Standard (Marina View) 1500.0 MAD [FIT]; Double Room - Standard (Marina View) 1830.0 MAD [FIT]; Twin Room - Standard (Marina View) 1310.0 MAD [FIT]; Twin Room - Standard (Marina View) 1500.0 MAD [FIT]; Twin Room - Standard (Marina View) 1830.0 MAD [FIT]; Single Room - Standard (Marina View) 1180.0 MAD [FIT]; Single Room - Standard (Marina View) 1340.0 MAD [FIT]; Single Room - Standard (Marina View) 1640.0 MAD [FIT]; Leader Single Room - Standard (Marina View) 1180.0 MAD [FIT]; Leader Single Room - Standard (Marina View) 1340.0 MAD [FIT]; Leader Single Room - Standard (Marina View) 1640.0 MAD [FIT]; (no PC) 19.8 MAD [FIT]; Twin Room - Standard (Pool View) 1110.0 MAD [FIT]; Twin Room - Standard (Pool View) 1300.0 MAD [FIT]; Twin Room - Standard (Pool View) 1580.0 MAD [FIT]; Double Room - Standard (Pool View) 1110.0 MAD [FIT]; Double Room - Standard (Pool View) 1300.0 MAD [FIT]; Double Room - Standard (Pool View) 1580.0 MAD [FIT]; Single Room - Standard (Pool View) 980.0 MAD [FIT]; Single Room - Standard (Pool View) 1140.0 MAD [FIT]; Single Room - Standard (Pool View) 1390.0 MAD [FIT]; Leader Single Room - Standard (Pool View) 980.0 MAD [FIT]; Leader Single Room - Standard (Pool View) 1140.0 MAD [FIT]; Leader Single Room - Standard (Pool View) 1390.0 MAD [FIT]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double - Standard Room Marina View",
-              "value": "Double Room - Standard (Marina View)",
-              "score": 99.0
-            },
-            {
-              "from": "Double - Standard Room Pool View",
-              "value": "Double Room - Standard (Pool View)",
-              "score": 99.0
-            },
-            {
-              "from": "Leader Room Single - Standard",
-              "value": "Leader Single Room - Standard (Marina View)",
-              "score": 68.0
-            },
-            {
-              "from": "Single - Standard Room Marina View",
-              "value": "Single Room - Standard (Marina View)",
-              "score": 99.0
-            },
-            {
-              "from": "Single - Standard Room Pool View",
-              "value": "Single Room - Standard (Pool View)",
-              "score": 99.0
-            },
-            {
-              "from": "Twin - Standard Room Marina View",
-              "value": "Twin Room - Standard (Marina View)",
-              "score": 99.0
-            },
-            {
-              "from": "Twin - Standard Room Pool View",
-              "value": "Twin Room - Standard (Pool View)",
-              "score": 99.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -13311,7 +11880,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "MARLY BOUTIQUE HOTEL",
             "Prod Id": "a1HVk000002jIhBMAU",
-            "Package PCs": "Deluxe Double; Deluxe Twin; Leader Roon Single; Single Twin",
+            "Package PCs": "Deluxe Double; Deluxe Single; Deluxe Twin; Leader Room Single - Standard",
             "ST PCs missing on Prod": "Double Room; Leader Single Room; Single Room; Twin Room",
             "Active price": "Yes",
             "Price kind": "Both",
@@ -13319,28 +11888,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Deluxe Double 2310.83 MAD [FIT]; Deluxe Twin 2310.83 MAD [FIT]; Deluxe Single 2098.67 MAD [FIT]; Leader Room Single - Standard 625.0 MAD [FIT]; Deluxe Double 1848.67 MAD [All Group Series]; Deluxe Twin 1848.67 MAD [All Group Series]; Deluxe Single 1678.94 MAD [All Group Series]; Leader Room Single - Standard 500.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Deluxe Double",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Deluxe Single",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Deluxe Twin",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -13359,29 +11907,19 @@ window.ISSUE_DATA = {
               "prod": "2310.83 MAD [FIT]; 1848.67 MAD [All Group Series]"
             },
             {
+              "pc": "Deluxe Single",
+              "st": "—",
+              "prod": "2098.67 MAD [FIT]; 1678.94 MAD [All Group Series]"
+            },
+            {
               "pc": "Deluxe Twin",
               "st": "—",
               "prod": "2310.83 MAD [FIT]; 1848.67 MAD [All Group Series]"
             },
             {
-              "pc": "(Prod)",
+              "pc": "Leader Room Single - Standard",
               "st": "—",
-              "prod": "Deluxe Single 2098.67 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Leader Room Single - Standard 625.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Deluxe Single 1678.94 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Leader Room Single - Standard 500.0 MAD [All Group Series]"
+              "prod": "625.0 MAD [FIT]; 500.0 MAD [All Group Series]"
             }
           ],
           "stPriceDates": "",
@@ -13390,7 +11928,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Deluxe Double; Deluxe Twin; Leader Roon Single; Single Twin",
+            "priceCategory": "Deluxe Double; Deluxe Single; Deluxe Twin; Leader Room Single - Standard",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -13503,13 +12041,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Unit (Max 04, Non-Banded) 1000.0 MAD [FIT]; Per Unit (Max 12, Non-Banded) 1000.0 MAD [FIT]; Per Unit (Max 04, Non-Banded) 800.0 MAD [All Group Series]; Per Unit (Max 12, Non-Banded) 800.0 MAD [All Group Series]; Per Unit (Max 04, Non-Banded) 1000.0 MAD [All Group Series]; Per Unit (Max 12, Non-Banded) 1000.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Unit (Max 1...)",
-              "value": "Per Unit (Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -13580,13 +12112,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Vehicle (Banded) Max 7 1750.0 MAD [All Group Series]; Per Vehicle (Banded) Max 17 1950.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 1950.0 MAD [All Group Series]; Per Vehicle (Banded) Max 7 1950.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 2200.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Banded)",
-              "value": "Per Vehicle (Banded) Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -13696,7 +12222,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Marrakech to Essaouira 7 Days XMSF Private Transfer",
             "Prod Id": "a1HVk000000aBn6MAE",
-            "Package PCs": "Per Vehicle (Banded) Max 14; Per Vehicle (Banded) Max 18; Per Vehicle (Banded) Max 8",
+            "Package PCs": "Per Vehicle (Banded)",
             "ST PCs missing on Prod": "Per Vehicle (Banded)",
             "Active price": "Yes",
             "Price kind": "Both",
@@ -13704,13 +12230,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Vehicle (Banded) Max 8 7700.0 MAD [FIT]; Per Vehicle (Banded) Max 14 8000.0 MAD [FIT]; Per Vehicle (Banded) Max 18 9500.0 MAD [FIT]; Per Vehicle (Banded) Max 8 7000.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 8000.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 9000.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 7700.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 9500.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Banded)",
-              "value": "Per Vehicle (Banded) Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -13724,19 +12244,9 @@ window.ISSUE_DATA = {
           "existingPcs": [],
           "priceCompare": [
             {
-              "pc": "Per Vehicle (Banded) Max 14",
+              "pc": "Per Vehicle (Banded)",
               "st": "—",
-              "prod": "8000.0 MAD [FIT]; 8000.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Per Vehicle (Banded) Max 18",
-              "st": "—",
-              "prod": "9500.0 MAD [FIT]; 9000.0 MAD [All Group Series]; 9500.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Per Vehicle (Banded) Max 8",
-              "st": "—",
-              "prod": "7700.0 MAD [FIT]; 7000.0 MAD [All Group Series]; 7700.0 MAD [All Group Series]"
+              "prod": "Max 8 7700.0 MAD [FIT]; Max 14 8000.0 MAD [FIT]; Max 18 9500.0 MAD [FIT]; Max 8 7000.0 MAD [All Group Series]; Max 14 8000.0 MAD [All Group Series]; Max 18 9000.0 MAD [All Group Series]; Max 8 7700.0 MAD [All Group Series]; Max 18 9500.0 MAD [All Group Series]"
             }
           ],
           "stPriceDates": "",
@@ -13745,7 +12255,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Per Vehicle (Banded) Max 14; Per Vehicle (Banded) Max 18; Per Vehicle (Banded) Max 8",
+            "priceCategory": "Per Vehicle (Banded)",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -13776,13 +12286,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Crew 0.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 5463.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 6038.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 7475.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 5300.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 6000.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 6500.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Banded)",
-              "value": "Per Vehicle (Banded) Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -13843,13 +12347,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Crew 0.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 24200.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 26400.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 28600.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 25410.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 27720.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 30030.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Banded)",
-              "value": "Per Vehicle (Banded) Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -13911,13 +12409,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P9"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Banded)",
-              "value": "Per Vehicle (Banded) Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -13978,13 +12470,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Overnight Transport (PP) 370.0 MAD [All Group Series]; Overnight Transport Per Crew 370.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Overnight Transport",
-              "value": "Overnight Transport (PP)",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -14043,13 +12529,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Unit (Max 03, Non-Banded) 70.0 MAD [FIT]; Per Unit (Max 03, Non-Banded) 50.0 MAD [All Group Series]; Per Unit (Max 03, Non-Banded) 60.0 MAD [All Group Series]; Per Unit (Max 03, Non-Banded) 70.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Unit (Max 0...)",
-              "value": "Per Unit (Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -14120,13 +12600,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Unit (Max 03, Non-Banded) 50.0 MAD [All Group Series]; Per Unit (Max 03, Non-Banded) 60.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Unit (Max 0...)",
-              "value": "Per Unit (Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -14187,28 +12661,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Standard Room 370.0 MAD [All Group Series]; Single - Standard Room 269.0 MAD [All Group Series]; Double - Standard Room 370.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Double - Standard Room 380.0 MAD [All Group Series]; Twin - Standard Room 380.0 MAD [All Group Series]; Single - Standard Room 380.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -14294,13 +12747,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Unit (Max 04, Non-Banded) 250.0 MAD [All Group Series]; Per Unit (Max 05, Non-Banded) 300.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Unit (Max 0...)",
-              "value": "Per Unit (Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -14361,28 +12808,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Standard Room 600.0 MAD [All Group Series]; Single - Standard Room 300.0 MAD [All Group Series]; Double - Standard Room 600.0 MAD [All Group Series]; Double for Single Use 600.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -14458,13 +12884,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Vehicle (Banded) Max 4 1890.0 MAD [FIT]; Per Vehicle (Banded) Max 9 3780.0 MAD [FIT]; Per Vehicle (Banded) Max 14 5670.0 MAD [FIT]; Per Vehicle (Banded) Max 17 7560.0 MAD [FIT]; Per Vehicle (Banded) Max 19 9450.0 MAD [FIT]; Per Vehicle (Banded) Max 4 1890.0 MAD [All Group Series]; Per Vehicle (Banded) Max 9 3780.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 5670.0 MAD [All Group Series]; Per Vehicle (Banded) Max 17 7560.0 MAD [All Group Series]; Per Vehicle (Banded) Max 19 9450.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Banded)",
-              "value": "Per Vehicle (Banded) Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -14530,7 +12950,9 @@ window.ISSUE_DATA = {
             "Sahara crossing (Rev)",
             "The Blue North",
             "The Blue North (Rev)",
-            "The Imperial Table"
+            "The Imperial Table",
+            "SGA XMSC",
+            "SGA XMSS"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
           "also": "Also listed in P5",
@@ -14551,13 +12973,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P5"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader - Single Standard Room",
-              "value": "Leader Room Single - Standard",
-              "score": 99.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -14668,17 +13084,16 @@ window.ISSUE_DATA = {
           "id": "P4::moroccan house hotel casablanca",
           "service": "Moroccan House Hotel Casablanca",
           "packages": [
-            "SGA XMSS",
             "SGA XMZF"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
           "also": "",
           "fields": {
-            "TM package": "SGA XMSS",
+            "TM package": "SGA XMZF",
             "Prod exists": "Yes",
             "Prod Name": "Moroccan House Hotel Casablanca",
             "Prod Id": "a1HVk000000aBo6MAE",
-            "Package PCs": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
             "ST PCs missing on Prod": "Double Room; Leader Single Room; Single Room; Twin Room",
             "Active price": "Yes",
             "Price kind": "Both",
@@ -14686,28 +13101,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Standard Room 565.0 MAD [FIT]; Single - Standard Room 412.5 MAD [FIT]; Double - Standard Room 565.0 MAD [FIT]; Triple - Standard Room 820.0 MAD [FIT]; Quad - Standard Room 1048.75 MAD [FIT]; Double for Single Use 412.5 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Twin - Standard Room 452.0 MAD [All Group Series]; Single - Standard Room 330.0 MAD [All Group Series]; Double - Standard Room 452.0 MAD [All Group Series]; Triple - Standard Room 656.0 MAD [All Group Series]; Quad - Standard Room 839.0 MAD [All Group Series]; Double for Single Use 330.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -14797,7 +13191,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -14806,111 +13200,6 @@ window.ISSUE_DATA = {
             "supplierName": "",
             "comment": ""
           }
-        },
-        {
-          "id": "P4::moroccan house hotel marrakech",
-          "service": "Moroccan House Hotel Marrakech",
-          "packages": [
-            "SGA XMSC",
-            "SGA XMSF",
-            "SGA XMSS"
-          ],
-          "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
-          "also": "",
-          "fields": {
-            "TM package": "SGA XMSC",
-            "Prod exists": "Yes",
-            "Prod Name": "Moroccan House Hotel Marrakech",
-            "Prod Id": "a1HVk000000aBpaMAE",
-            "Package PCs": "City Tax; Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
-            "ST PCs": "City Tax; Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
-            "ST PCs missing on Prod": "City Tax",
-            "Active price": "Yes",
-            "Price kind": "Both",
-            "Gap": "OK — FIT and Group Tour",
-            "ST prices": "Double - Standard Room 398 MAD [FIT/Group Series] 2026-2027 All Year; Twin - Standard Room 398 MAD [FIT/Group Series] 2026-2027 All Year; Single - Standard Room 298 MAD [FIT/Group Series] 2026-2027 All Year; Leader Room Single - Standard 0 MAD [FIT/Group Series] 2026-2027 All Year; City Tax 11 MAD [FIT/Group Series] 2026-2027 All Year",
-            "ST price dates": "1/1/2026  -  31/12/2027",
-            "Prod PCs priced": "Double - Standard Room 497.5 MAD [FIT]; Twin - Standard Room 497.5 MAD [FIT]; Single - Standard Room 372.5 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; (no PC) 0.0 MAD [FIT]; Twin - Standard Room 360.0 MAD [All Group Series]; Single - Standard Room 285.0 MAD [All Group Series]; Double - Standard Room 360.0 MAD [All Group Series]; Triple - Standard Room 530.0 MAD [All Group Series]; Double for Single Use 285.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Double - Standard Room 398.0 MAD [All Group Series]; Twin - Standard Room 398.0 MAD [All Group Series]; Single - Standard Room 298.0 MAD [All Group Series]; (no PC) 0.0 MAD [All Group Series]"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "a1HVk000000aBpaMAE",
-          "existingPcs": [],
-          "priceCompare": [
-            {
-              "pc": "City Tax",
-              "st": "11 MAD [FIT/Group Series] 2026-2027 All Year",
-              "prod": "—"
-            },
-            {
-              "pc": "Double - Standard Room",
-              "st": "398 MAD [FIT/Group Series] 2026-2027 All Year",
-              "prod": "497.5 MAD [FIT]; 360.0 MAD [All Group Series]; 398.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Leader Room Single - Standard",
-              "st": "0 MAD [FIT/Group Series] 2026-2027 All Year",
-              "prod": "0.0 MAD [FIT]; 0.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Single - Standard Room",
-              "st": "298 MAD [FIT/Group Series] 2026-2027 All Year",
-              "prod": "372.5 MAD [FIT]; 285.0 MAD [All Group Series]; 298.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Twin - Standard Room",
-              "st": "398 MAD [FIT/Group Series] 2026-2027 All Year",
-              "prod": "497.5 MAD [FIT]; 360.0 MAD [All Group Series]; 398.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "(no PC) 0.0 MAD [FIT]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Triple - Standard Room 530.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "Double for Single Use 285.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "(Prod)",
-              "st": "—",
-              "prod": "(no PC) 0.0 MAD [All Group Series]"
-            }
-          ],
-          "stPriceDates": "1/1/2026  -  31/12/2027",
-          "formDefaults": {
-            "name": "Moroccan House Hotel Marrakech",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "City Tax; Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
-            "priceSeason": "",
-            "priceSeasonDates": "1/1/2026  -  31/12/2027",
-            "pricelist": "",
-            "price": "Double - Standard Room 398 MAD [FIT/Group Series] 2026-2027 All Year; Twin - Standard Room 398 MAD [FIT/Group Series] 2026-2027 All Year; Single - Standard Room 298 MAD [FIT/Group Series] 2026-2027 All Year; Leader Room Single - Standard 0 MAD [FIT/Group Series] 2026-2027 All Year; City Tax 11 MAD [FIT/Group Series] 2026-2027 All Year",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": "Service exisitng in Kaptio. Same rates for IG and FIT 2026/2027"
-          },
-          "stComments": [
-            "Service exisitng in Kaptio. Same rates for IG and FIT 2026/2027"
-          ],
-          "stCommentImport": "Service exisitng in Kaptio. Same rates for IG and FIT 2026/2027"
         },
         {
           "id": "P4::moulay driss to chefchaouen private transfer xmsb",
@@ -14933,13 +13222,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Vehicle (Banded) Max 8 1600.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 2050.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 2280.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 1700.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 2300.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 2900.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Banded)",
-              "value": "Per Vehicle (Banded) Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -14995,13 +13278,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Unit (Max 04, Non-Banded) 500.0 MAD [All Group Series]; Per Unit (Max 04, Non-Banded) 600.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Unit (Max 0...)",
-              "value": "Per Unit (Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -15062,13 +13339,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Vehicle (Banded) Max 8 10800.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 11664.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Banded)",
-              "value": "Per Vehicle (Banded) Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -15126,13 +13397,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P10"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Group Per Day",
-              "value": "Per Group Per Day (Non-Banded)",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -15264,13 +13529,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Group - (Non- Banded) 3000.0 MAD [All Group Series]; Per Group - (Non- Banded) 3200.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Group (Non-Banded)",
-              "value": "Per Group - (Non- Banded)",
-              "score": 100.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -15311,6 +13570,110 @@ window.ISSUE_DATA = {
           }
         },
         {
+          "id": "P4::palais houyam",
+          "service": "Palais Houyam",
+          "packages": [
+            "SGA XMPE"
+          ],
+          "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
+          "also": "Also listed in P5",
+          "fields": {
+            "TM package": "SGA XMPE",
+            "Prod exists": "Yes",
+            "Prod Name": "Palais Houyam",
+            "Prod Id": "a1HVk00000240BZMAY",
+            "Package PCs": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "ST PCs": "Double for Single Use; Leader Single Room; Standard - Double Room; Standard - Single Room; Standard - Twin Room",
+            "ST PCs missing on Prod": "Leader Single Room; Standard - Double Room; Standard - Single Room; Standard - Twin Room",
+            "Active price": "Yes",
+            "Price kind": "Both",
+            "Gap": "OK — FIT and Group Tour",
+            "ST prices": "Standard - Twin Room 1100 MAD [FIT/Group Series] 2026-27 All Year; Standard - Double Room 1100 MAD [FIT/Group Series] 2026-27 All Year; Double for Single Use 880 MAD [FIT/Group Series] 2026-27 All Year; Standard - Single Room 880 MAD [FIT/Group Series] 2026-27 All Year; Leader Single Room 0 MAD [FIT/Group Series] 2026-27 All Year",
+            "ST price dates": "1/1/2026  -  31/12/2027",
+            "Prod PCs priced": "Twin - Standard Room 1375.0 MAD [FIT]; Double - Standard Room 1375.0 MAD [FIT]; Double for Single Use 1100.0 MAD [FIT]; Single - Standard Room 1100.0 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Twin - Standard Room 1100.0 MAD [All Group Series]; Double - Standard Room 1100.0 MAD [All Group Series]; Double for Single Use 880.0 MAD [All Group Series]; Single - Standard Room 880.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]",
+            "Also listed in": "Also listed in P5"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HVk00000240BZMAY",
+          "existingPcs": [],
+          "priceCompare": [
+            {
+              "pc": "Double for Single Use",
+              "st": "880 MAD [FIT/Group Series] 2026-27 All Year",
+              "prod": "1100.0 MAD [FIT]; 880.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "Leader Single Room",
+              "st": "0 MAD [FIT/Group Series] 2026-27 All Year",
+              "prod": "—"
+            },
+            {
+              "pc": "Standard - Double Room",
+              "st": "1100 MAD [FIT/Group Series] 2026-27 All Year",
+              "prod": "—"
+            },
+            {
+              "pc": "Standard - Single Room",
+              "st": "880 MAD [FIT/Group Series] 2026-27 All Year",
+              "prod": "—"
+            },
+            {
+              "pc": "Standard - Twin Room",
+              "st": "1100 MAD [FIT/Group Series] 2026-27 All Year",
+              "prod": "—"
+            },
+            {
+              "pc": "Double - Standard Room",
+              "st": "—",
+              "prod": "1375.0 MAD [FIT]; 1100.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "Leader Room Single - Standard",
+              "st": "—",
+              "prod": "0.0 MAD [FIT]; 0.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "Single - Standard Room",
+              "st": "—",
+              "prod": "1100.0 MAD [FIT]; 880.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "Twin - Standard Room",
+              "st": "—",
+              "prod": "1375.0 MAD [FIT]; 1100.0 MAD [All Group Series]"
+            }
+          ],
+          "stPriceDates": "1/1/2026  -  31/12/2027",
+          "formDefaults": {
+            "name": "Palais Houyam",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "priceSeason": "",
+            "priceSeasonDates": "1/1/2026  -  31/12/2027",
+            "pricelist": "",
+            "price": "Standard - Twin Room 1100 MAD [FIT/Group Series] 2026-27 All Year; Standard - Double Room 1100 MAD [FIT/Group Series] 2026-27 All Year; Double for Single Use 880 MAD [FIT/Group Series] 2026-27 All Year; Standard - Single Room 880 MAD [FIT/Group Series] 2026-27 All Year; Leader Single Room 0 MAD [FIT/Group Series] 2026-27 All Year",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": "Service already in Kaptio with sames rates for IG and FIT for 2026/2027"
+          },
+          "stComments": [
+            "Service already in Kaptio with sames rates for IG and FIT for 2026/2027"
+          ],
+          "stCommentImport": "Service already in Kaptio with sames rates for IG and FIT for 2026/2027"
+        },
+        {
           "id": "P4::palmeras y dunas luxury camp - hb",
           "service": "Palmeras Y Dunas Luxury Camp - HB",
           "packages": [
@@ -15318,7 +13681,8 @@ window.ISSUE_DATA = {
             "Classic Sahara Crossing (Rev)",
             "Sahara Crossing",
             "Sahara crossing (Rev)",
-            "The Sahara Loop"
+            "The Sahara Loop",
+            "SGA XMKC"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
           "also": "Also listed in P6",
@@ -15499,7 +13863,15 @@ window.ISSUE_DATA = {
             "Sahara Crossing",
             "Sahara crossing (Rev)",
             "South Morocco with Agafay",
-            "The Sahara Loop"
+            "The Sahara Loop",
+            "SGA XMFK",
+            "SGA XMKC",
+            "SGA XMKN",
+            "SGA XMPE",
+            "SGA XMPM",
+            "SGA XMSC",
+            "SGA XMSF",
+            "SGA XMSS"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
           "also": "Also listed in P9",
@@ -15520,43 +13892,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P9"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Max14)",
-              "value": "Relocation Per Vehicle (Max14) less Than",
-              "score": 92.0
-            },
-            {
-              "from": "Per Vehicle (Max17)",
-              "value": "Relocation Per Vehicle (Max17) less Than",
-              "score": 92.0
-            },
-            {
-              "from": "Per Vehicle (Max18)",
-              "value": "Relocation Per Vehicle (Max18) less Than",
-              "score": 92.0
-            },
-            {
-              "from": "Per Vehicle (Max28)",
-              "value": "Relocation Per Vehicle (Max28) less Than",
-              "score": 92.0
-            },
-            {
-              "from": "Per Vehicle (Max38)",
-              "value": "Relocation Per Vehicle (Max38) less Than",
-              "score": 92.0
-            },
-            {
-              "from": "Per Vehicle (Max48)",
-              "value": "Relocation Per Vehicle (Max48) less Than",
-              "score": 92.0
-            },
-            {
-              "from": "Per Vehicle (Max8)",
-              "value": "Relocation Per Vehicle (Max8) less Than",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -15737,6 +14073,7 @@ window.ISSUE_DATA = {
             "Marrakech & the high atlas",
             "Sahara Crossing",
             "South Morocco with Agafay",
+            "SGA XMKC",
             "SGA XMPX"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
@@ -15754,18 +14091,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double - Standard Room 1100.0 MAD [All Group Series]; Twin - Standard Room 1100.0 MAD [All Group Series]; Single - Standard Room 1100.0 MAD [All Group Series]; Double for Single Use 1100.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Double - Standard Room 1437.5 MAD [FIT]; Twin - Standard Room 1437.5 MAD [FIT]; Single - Standard Room 1375.0 MAD [FIT]; Double for Single Use 1375.0 MAD [FIT]; Triple - Standard Room 1875.0 MAD [FIT]; Quad - Standard Room 2250.0 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Double - Standard Room 1150.0 MAD [All Group Series]; Twin - Standard Room 1150.0 MAD [All Group Series]; Triple - Standard Room 1500.0 MAD [All Group Series]; Quad - Standard Room 1800.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single -  Standard Room",
-              "value": "Single - Standard Room",
-              "score": 100.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -15928,28 +14254,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Standard Room 1212.5 MAD [FIT]; Double - Standard Room 1212.5 MAD [FIT]; Single - Standard Room 1087.5 MAD [FIT]; Double for Single Use 1087.5 MAD [FIT]; Triple - Standard Room 1550.0 MAD [FIT]; Quad - Standard Room 2050.0 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Twin - Standard Room 950.0 MAD [All Group Series]; Single - Standard Room 850.0 MAD [All Group Series]; Double - Standard Room 950.0 MAD [All Group Series]; Triple - Standard Room 1200.0 MAD [All Group Series]; Quad - Standard Room 1600.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Twin - Standard Room 990.0 MAD [All Group Series]; Double - Standard Room 990.0 MAD [All Group Series]; Single - Standard Room 880.0 MAD [All Group Series]; Double for Single Use 990.0 MAD [All Group Series]; Triple - Standard Room 1280.0 MAD [All Group Series]; Quad - Standard Room 1680.0 MAD [All Group Series]; Leader Room Single ( 3 Room Booked ) 459.0 MAD [All Group Series]; Leader Room Single ( 4 Room or more ) 0.0 MAD [All Group Series]; Twin - Standard Room 970.0 MAD [All Group Series]; Double - Standard Room 970.0 MAD [All Group Series]; Single - Standard Room 870.0 MAD [All Group Series]; Double for Single Use 870.0 MAD [All Group Series]; Triple - Standard Room 1240.0 MAD [All Group Series]; Quad - Standard Room 1640.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single (",
-              "score": 99.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -16160,7 +14465,7 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Riad Blue Eyes",
             "Prod Id": "a1HVk000000aBuCMAU",
-            "Package PCs": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "Package PCs": "Double Room; Leader Single Room; Single Room; Twin Room",
             "ST PCs missing on Prod": "Double Room; Leader Single Room; Single Room; Twin Room",
             "Active price": "Yes",
             "Price kind": "Both",
@@ -16168,28 +14473,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double - Standard Room 1000.0 MAD [FIT]; Twin - Standard Room 1000.0 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Double For Single 862.5 MAD [FIT]; Single - Standard Room 862.5 MAD [FIT]; Triple - Standard Room 1500.0 MAD [FIT]; Twin - Standard Room 710.0 MAD [All Group Series]; Single - Standard Room 625.0 MAD [All Group Series]; Double - Standard Room 650.0 MAD [All Group Series]; Triple - Standard Room 975.0 MAD [All Group Series]; Twin - Standard Room 950.0 MAD [All Group Series]; Single - Standard Room 900.0 MAD [All Group Series]; Double - Standard Room 900.0 MAD [All Group Series]; Triple - Standard Room 1100.0 MAD [All Group Series]; Leader Room Single - Standard 900.0 MAD [All Group Series]; Double - Standard Room 750.0 MAD [All Group Series]; Twin - Standard Room 750.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Double For Single 650.0 MAD [All Group Series]; Single - Standard Room 650.0 MAD [All Group Series]; Triple - Standard Room 1125.0 MAD [All Group Series]; Double - Standard Room 800.0 MAD [All Group Series]; Twin - Standard Room 800.0 MAD [All Group Series]; Double For Single 690.0 MAD [All Group Series]; Single - Standard Room 690.0 MAD [All Group Series]; Triple - Standard Room 1200.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -16203,24 +14487,19 @@ window.ISSUE_DATA = {
           "existingPcs": [],
           "priceCompare": [
             {
-              "pc": "Double - Standard Room",
+              "pc": "(Prod)",
               "st": "—",
-              "prod": "1000.0 MAD [FIT]; 650.0 MAD [All Group Series]; 900.0 MAD [All Group Series]; 750.0 MAD [All Group Series]; 800.0 MAD [All Group Series]"
+              "prod": "Double - Standard Room 1000.0 MAD [FIT]"
             },
             {
-              "pc": "Leader Room Single - Standard",
+              "pc": "(Prod)",
               "st": "—",
-              "prod": "0.0 MAD [FIT]; 900.0 MAD [All Group Series]; 0.0 MAD [All Group Series]"
+              "prod": "Twin - Standard Room 1000.0 MAD [FIT]"
             },
             {
-              "pc": "Single - Standard Room",
+              "pc": "(Prod)",
               "st": "—",
-              "prod": "862.5 MAD [FIT]; 625.0 MAD [All Group Series]; 900.0 MAD [All Group Series]; 650.0 MAD [All Group Series]; 690.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Twin - Standard Room",
-              "st": "—",
-              "prod": "1000.0 MAD [FIT]; 710.0 MAD [All Group Series]; 950.0 MAD [All Group Series]; 750.0 MAD [All Group Series]; 800.0 MAD [All Group Series]"
+              "prod": "Leader Room Single - Standard 0.0 MAD [FIT]"
             },
             {
               "pc": "(Prod)",
@@ -16230,7 +14509,27 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
+              "prod": "Single - Standard Room 862.5 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
               "prod": "Triple - Standard Room 1500.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Twin - Standard Room 710.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Single - Standard Room 625.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Double - Standard Room 650.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -16240,7 +14539,42 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
+              "prod": "Twin - Standard Room 950.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Single - Standard Room 900.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Double - Standard Room 900.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
               "prod": "Triple - Standard Room 1100.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Leader Room Single - Standard 900.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Double - Standard Room 750.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Twin - Standard Room 750.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Leader Room Single - Standard 0.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -16250,12 +14584,32 @@ window.ISSUE_DATA = {
             {
               "pc": "(Prod)",
               "st": "—",
+              "prod": "Single - Standard Room 650.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
               "prod": "Triple - Standard Room 1125.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
               "st": "—",
+              "prod": "Double - Standard Room 800.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Twin - Standard Room 800.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
               "prod": "Double For Single 690.0 MAD [All Group Series]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Single - Standard Room 690.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -16269,7 +14623,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "priceCategory": "Double Room; Leader Single Room; Single Room; Twin Room",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -16395,13 +14749,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Deluxe Single Room 800.0 MAD [All Group Series]; Deluxe Double Room 1000.0 MAD [All Group Series]; Deluxe Twin Room 1000.0 MAD [All Group Series]; Suite Single Room 900.0 MAD [All Group Series]; Suite Double Room 1300.0 MAD [All Group Series]; Suite Twin Room 1300.0 MAD [All Group Series]; Leader Room Single - Standard 800.0 MAD [All Group Series]; Deluxe Single Room 1000.0 MAD [FIT]; Deluxe Double Room 1250.0 MAD [FIT]; Deluxe Twin Room 1250.0 MAD [FIT]; Suite Single Room 1125.0 MAD [FIT]; Suite Double Room 1625.0 MAD [FIT]; Suite Twin Room 1625.0 MAD [FIT]; Leader Room Single - Standard 1000.0 MAD [FIT]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Single Room - Standard",
-              "value": "Leader Room Single - Standard",
-              "score": 99.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -16521,23 +14869,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Standard - Double Room 950.0 MAD [All Group Series]; Standard - Twin Room 950.0 MAD [All Group Series]; Double for Single Use 850.0 MAD [All Group Series]; Standard - Single Room 850.0 MAD [All Group Series]; Standard - Triple Room 1200.0 MAD [All Group Series]; Standard - Quadruple Room 1600.0 MAD [All Group Series]; Leader Single Room 0.0 MAD [All Group Series]; Standard - Double Room 970.0 MAD [All Group Series]; Standard - Twin Room 970.0 MAD [All Group Series]; Double for Single Use 870.0 MAD [All Group Series]; Standard - Single Room 870.0 MAD [All Group Series]; Standard - Triple Room 1240.0 MAD [All Group Series]; Standard - Quadruple Room 1640.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Standard - Double Room",
-              "score": 92.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Leader Single Room",
-              "score": 92.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Standard - Twin Room",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -16660,23 +14992,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double - Suite 3340.0 MAD [FIT]; Twin - Suite 3340.0 MAD [FIT]; Single - Suite 2950.0 MAD [FIT]; Double - Suite 4343.75 MAD [FIT]; Twin - Suite 4343.75 MAD [FIT]; Single - Suite 4887.5 MAD [FIT]; Double - Suite 3340.0 MAD [All Group Series]; Twin - Suite 3340.0 MAD [All Group Series]; Single - Suite 2950.0 MAD [All Group Series]; Double - Superior Room 2710.0 MAD [All Group Series]; Twin - Superior Room 2710.0 MAD [All Group Series]; (no PC) 31.0 MAD [All Group Series]; Single - Superior Room 2320.0 MAD [All Group Series]; Double - Suite 3475.0 MAD [All Group Series]; Twin - Suite 3475.0 MAD [All Group Series]; Single - Suite 3910.0 MAD [All Group Series]; Double - Superior Room 2790.0 MAD [All Group Series]; Twin - Superior Room 2790.0 MAD [All Group Series]; Single - Superior Room 2355.0 MAD [All Group Series]; Double - Superior Room 2710.0 MAD [FIT]; Twin - Superior Room 2710.0 MAD [FIT]; (no PC) 31.0 MAD [FIT]; Single - Superior Room 2320.0 MAD [FIT]; Leader Room Single - Standard 2943.75 MAD [FIT]; Leader Room Single - Standard 2355.0 MAD [All Group Series]; Single - Superior Room 1300.0 MAD [All Group Series]; Leader Room Single - Standard 1200.0 MAD [All Group Series]; Twin - Deluxe 2005.0 MAD [All Group Series]; Single - Deluxe 1755.0 MAD [All Group Series]; Twin - Suite 2570.0 MAD [All Group Series]; Twin - Superior Room 1550.0 MAD [All Group Series]; Single - Suite 2320.0 MAD [All Group Series]; Double - Deluxe 2005.0 MAD [All Group Series]; Double - Suite 2570.0 MAD [All Group Series]; Double - Superior Room 1550.0 MAD [All Group Series]; (no PC) 22.0 MAD [All Group Series]; (no PC) 250.0 MAD [All Group Series]; (no PC) 200.0 MAD [All Group Series]; Single - Superior Room 1100.0 MAD [All Group Series]; Leader Room Single - Standard 1000.0 MAD [All Group Series]; Twin - Deluxe 1805.0 MAD [All Group Series]; Single - Deluxe 1555.0 MAD [All Group Series]; Twin - Suite 2370.0 MAD [All Group Series]; Twin - Superior Room 1350.0 MAD [All Group Series]; Single - Suite 2120.0 MAD [All Group Series]; Double - Deluxe 1805.0 MAD [All Group Series]; Double - Suite 2370.0 MAD [All Group Series]; Double - Superior Room 1350.0 MAD [All Group Series]; (no PC) 800.0 MAD [All Group Series]; Single - Superior Room 1000.0 MAD [All Group Series]; Leader Room Single - Standard 900.0 MAD [All Group Series]; Twin - Deluxe 1705.0 MAD [All Group Series]; Single - Deluxe 1455.0 MAD [All Group Series]; Twin - Suite 2270.0 MAD [All Group Series]; Twin - Superior Room 1250.0 MAD [All Group Series]; Single - Suite 2020.0 MAD [All Group Series]; Double - Deluxe 1705.0 MAD [All Group Series]; Double - Suite 2270.0 MAD [All Group Series]; Double - Superior Room 1250.0 MAD [All Group Series]; (no PC) 1500.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double - Superior",
-              "value": "Double - Superior Room",
-              "score": 92.0
-            },
-            {
-              "from": "Single - Superior",
-              "value": "Single - Superior Room",
-              "score": 92.0
-            },
-            {
-              "from": "Twin - Superior",
-              "value": "Twin - Superior Room",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -16898,13 +15214,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double - Superior Standard 2200.0 MAD [All Group Series]; Twin - Superior Standard 2200.0 MAD [All Group Series]; Single - Superior Standard 2200.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -16988,28 +15298,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P6"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Standard - Double Room",
-              "value": "Double - Standard Room",
-              "score": 60.0
-            },
-            {
-              "from": "Standard - Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Standard - Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 65.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -17324,33 +15613,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Single - Standard Room 972.5 MAD [FIT]; Leader Room Single - Standard 972.5 MAD [FIT]; Double - Standard Room 1195.0 MAD [FIT]; Twin - Standard Room 1195.0 MAD [FIT]; Triple - Standard Room 1542.5 MAD [FIT]; Single - Standard Room 778.0 MAD [All Group Series]; Leader Room Single - Standard 778.0 MAD [All Group Series]; Double - Standard Room 956.0 MAD [All Group Series]; Twin - Standard Room 956.0 MAD [All Group Series]; Triple - Standard Room 1234.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room - Standard",
-              "value": "Double - Standard Room",
-              "score": 99.0
-            },
-            {
-              "from": "Leader Single Room - Standard",
-              "value": "Leader Room Single - Standard",
-              "score": 99.0
-            },
-            {
-              "from": "Single Room - Standard",
-              "value": "Single - Standard Room",
-              "score": 99.0
-            },
-            {
-              "from": "Triple Room - Standard",
-              "value": "Triple - Standard Room",
-              "score": 99.0
-            },
-            {
-              "from": "Twin Room - Standard",
-              "value": "Twin - Standard Room",
-              "score": 99.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -17455,7 +15718,8 @@ window.ISSUE_DATA = {
             "Marrakech & the high atlas",
             "Sahara Crossing",
             "Sahara crossing (Rev)",
-            "The Sahara Loop"
+            "The Sahara Loop",
+            "SGA XMKC"
           ],
           "action": "Pricing is incomplete. Use Prod prices if they exist, or add ST/Prod prices for the missing PCs.",
           "also": "",
@@ -17475,33 +15739,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double - Standard Room 600.0 MAD [FIT]; Twin - Standard Room 600.0 MAD [FIT]; Single - Standard Room 450.0 MAD [FIT]; Leader Single Room - Standard 0.0 MAD [FIT]; Triple - Standard Room 900.0 MAD [FIT]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Single Room - Standard",
-              "score": 92.0
-            },
-            {
-              "from": "Standard - Double Room",
-              "value": "Double - Standard Room",
-              "score": 60.0
-            },
-            {
-              "from": "Standard - Single Room",
-              "value": "Leader Single Room - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Standard - Triple Room",
-              "value": "Triple - Standard Room",
-              "score": 60.0
-            },
-            {
-              "from": "Standard - Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 65.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -17636,13 +15874,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double - Standard Room 750.0 MAD [FIT]; Twin - Standard Room 750.0 MAD [FIT]; Double for Single Use 593.75 MAD [FIT]; Single - Standard Room 593.75 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]; Crew Twin Room 0.0 MAD [FIT]; Twin - Standard Room 600.0 MAD [All Group Series]; Single - Standard Room 475.0 MAD [All Group Series]; Double - Standard Room 600.0 MAD [All Group Series]; Double for Single Use 475.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Crew Twin Room 0.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader - Single Standard Room",
-              "value": "Leader Room Single - Standard",
-              "score": 99.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -17737,33 +15969,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P6; P9"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double - Tent",
-              "value": "Double - Standard Room",
-              "score": 48.0
-            },
-            {
-              "from": "Leader Tent Single",
-              "value": "Leader Room Single - Standard",
-              "score": 55.0
-            },
-            {
-              "from": "Single - Tent",
-              "value": "Single - Standard Room",
-              "score": 48.0
-            },
-            {
-              "from": "Triple - Tent",
-              "value": "Triple - Standard Room",
-              "score": 48.0
-            },
-            {
-              "from": "Twin - Tent",
-              "value": "Twin - Standard Room",
-              "score": 46.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -17940,13 +16146,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "(no PC) 100.0 MAD [All Group Series]; Double - Standard Room 690.0 MAD [All Group Series]; Twin - Standard Room 690.0 MAD [All Group Series]; Single - Standard Room 420.0 MAD [All Group Series]; Double for Single Use 420.0 MAD [All Group Series]; Triple - Standard Room 1045.0 MAD [All Group Series]; Quadruple - Standard Room 1320.0 MAD [All Group Series]; Leader Room Twin - Standard 0.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Single - Standard Room 390.0 MAD [All Group Series]; Double for Single Use 390.0 MAD [All Group Series]; (no PC) 100.0 MAD [FIT]; Double - Standard Room 862.5 MAD [FIT]; Twin - Standard Room 862.5 MAD [FIT]; Single - Standard Room 525.0 MAD [FIT]; Double for Single Use 525.0 MAD [FIT]; Triple - Standard Room 1306.25 MAD [FIT]; Quadruple - Standard Room 1650.0 MAD [FIT]; Leader Room Twin - Standard 0.0 MAD [FIT]; Leader Room Single - Standard 0.0 MAD [FIT]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Quad - Standard Room",
-              "value": "Quadruple - Standard Room",
-              "score": 61.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -18131,13 +16331,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Unit (Max 03, Non-Banded) 60.0 MAD [FIT]; Per Unit (Max 03, Non-Banded) 50.0 MAD [All Group Series]; Per Unit (Max 03, Non-Banded) 60.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Unit (Max 0...)",
-              "value": "Per Unit (Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -18205,13 +16399,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Vehicle (Banded) Max 7 1450.0 MAD [FIT]; Per Vehicle (Banded) Max 15 1600.0 MAD [FIT]; Per Vehicle (Banded) Max 16 1750.0 MAD [FIT]; Per Vehicle (Banded) Max 7 1450.0 MAD [All Group Series]; Per Vehicle (Banded) Max 15 1600.0 MAD [All Group Series]; Per Vehicle (Banded) Max 16 1750.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Banded)",
-              "value": "Per Vehicle (Banded) Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -18285,13 +16473,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Crew 0.0 MAD [All Group Series]; Per Vehicle (Banded) Max 7 1450.0 MAD [All Group Series]; Per Vehicle (Banded) Max 15 1600.0 MAD [All Group Series]; Per Vehicle (Banded) Max 16 1750.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Banded)",
-              "value": "Per Vehicle (Banded) Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -18352,13 +16534,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Vehicle (Banded) Max 8 8800.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 9700.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 10700.0 MAD [All Group Series]; Per Vehicle (Banded) Max 30 21000.0 MAD [All Group Series]; Per Vehicle (Banded) Max 8 13200.0 MAD [All Group Series]; Per Vehicle (Banded) Max 14 14800.0 MAD [All Group Series]; Per Vehicle (Banded) Max 18 16200.0 MAD [All Group Series]; Per Vehicle (Banded) Max 30 29500.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Banded)",
-              "value": "Per Vehicle (Banded) Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -18414,13 +16590,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Per Unit (Max 03, Non-Banded) 70.0 MAD [FIT]; Per Unit (Max 03, Non-Banded) 60.0 MAD [All Group Series]; Per Unit (Max 03, Non-Banded) 70.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Unit (Max 0...)",
-              "value": "Per Unit (Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -18468,21 +16638,15 @@ window.ISSUE_DATA = {
             "Prod exists": "Yes",
             "Prod Name": "Villa Akabar",
             "Prod Id": "a1HVk000002gW2LMAU",
-            "Package PCs": "Double Room; Leader Room Single; Single Room; Twin Room",
-            "ST PCs missing on Prod": "Leader Single Room",
+            "Package PCs": "Double - Standard Room; Leader Room Single - Standard; Single Room - Standard; Twin - Standard Room",
+            "ST PCs missing on Prod": "Double Room; Leader Single Room; Single Room; Twin Room",
             "Active price": "Yes",
             "Price kind": "Both",
             "Gap": "OK — FIT and Group Tour",
-            "Prod PCs priced": "Double Room 1500.0 MAD [FIT]; Twin Room 1500.0 MAD [FIT]; Single Room 1312.5 MAD [FIT]; Leader Room Single 625.0 MAD [FIT]; (no PC) 30.0 MAD [FIT]; Double Room 1200.0 MAD [All Group Series]; Twin Room 1200.0 MAD [All Group Series]; Single Room 1050.0 MAD [All Group Series]; Leader Room Single 500.0 MAD [All Group Series]; (no PC) 30.0 MAD [All Group Series]"
+            "Prod PCs priced": "Double - Standard Room 1500.0 MAD [FIT]; Twin - Standard Room 1500.0 MAD [FIT]; Single - Standard Room 1312.5 MAD [FIT]; Leader Room Single - Standard 625.0 MAD [FIT]; (no PC) 30.0 MAD [FIT]; Double - Standard Room 1200.0 MAD [All Group Series]; Twin - Standard Room 1200.0 MAD [All Group Series]; Single - Standard Room 1050.0 MAD [All Group Series]; Leader Room Single - Standard 500.0 MAD [All Group Series]; (no PC) 30.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single",
-              "score": 99.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -18496,29 +16660,34 @@ window.ISSUE_DATA = {
           "existingPcs": [],
           "priceCompare": [
             {
-              "pc": "Double Room",
+              "pc": "Double - Standard Room",
               "st": "—",
               "prod": "1500.0 MAD [FIT]; 1200.0 MAD [All Group Series]"
             },
             {
-              "pc": "Leader Room Single",
+              "pc": "Leader Room Single - Standard",
               "st": "—",
               "prod": "625.0 MAD [FIT]; 500.0 MAD [All Group Series]"
             },
             {
-              "pc": "Single Room",
-              "st": "—",
-              "prod": "1312.5 MAD [FIT]; 1050.0 MAD [All Group Series]"
-            },
-            {
-              "pc": "Twin Room",
+              "pc": "Twin - Standard Room",
               "st": "—",
               "prod": "1500.0 MAD [FIT]; 1200.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
               "st": "—",
+              "prod": "Single - Standard Room 1312.5 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
               "prod": "(no PC) 30.0 MAD [FIT]"
+            },
+            {
+              "pc": "(Prod)",
+              "st": "—",
+              "prod": "Single - Standard Room 1050.0 MAD [All Group Series]"
             },
             {
               "pc": "(Prod)",
@@ -18532,7 +16701,7 @@ window.ISSUE_DATA = {
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Double Room; Leader Room Single; Single Room; Twin Room",
+            "priceCategory": "Double - Standard Room; Leader Room Single - Standard; Single Room - Standard; Twin - Standard Room",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -18563,28 +16732,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Superior 1419.91 MAD [All Group Series]; Double - Superior 1419.91 MAD [All Group Series]; Single - Superior 1375.96 MAD [All Group Series]; Double for Single Use Superior 1375.96 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Twin - Superior 1641.9 MAD [All Group Series]; Double - Superior 1641.9 MAD [All Group Series]; Single - Superior 1597.96 MAD [All Group Series]; Double for Single Use Superior 1597.96 MAD [All Group Series]; Single - Superior 1239.6 MAD [All Group Series]; Double for Single Use Superior 1239.6 MAD [All Group Series]; Twin - Superior 1279.2 MAD [All Group Series]; Double - Superior 1279.2 MAD [All Group Series]; Single - Superior 1439.6 MAD [All Group Series]; Double for Single Use Superior 1439.6 MAD [All Group Series]; Twin - Superior 1479.2 MAD [All Group Series]; Double - Superior 1479.2 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Superior",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Superior",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Superior",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -18720,28 +16868,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double - Superior 2141.91 MAD [All Group Series]; Twin - Superior 2141.91 MAD [All Group Series]; Single - Superior 2041.96 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Double - Superior 2363.91 MAD [All Group Series]; Twin - Superior 2363.91 MAD [All Group Series]; Single - Superior 1958.96 MAD [All Group Series]; Single - Superior 1539.6 MAD [All Group Series]; Twin - Superior 1879.2 MAD [All Group Series]; Double - Superior 1879.2 MAD [All Group Series]; Double for Single Use 1539.6 MAD [All Group Series]; Single - Superior 1739.6 MAD [All Group Series]; Twin - Superior 2079.2 MAD [All Group Series]; Double - Superior 2079.2 MAD [All Group Series]; Double for Single Use 1739.6 MAD [All Group Series]; Double - Superior 1979.2 MAD [All Group Series]; Twin - Superior 1979.2 MAD [All Group Series]; Single - Superior 1589.6 MAD [All Group Series]; Double - Superior 2179.2 MAD [All Group Series]; Twin - Superior 2179.2 MAD [All Group Series]; Single - Superior 1789.6 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Superior",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Superior",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Superior",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -18982,28 +17109,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Standard Room 570.0 MAD [All Group Series]; Single - Standard Room 460.0 MAD [All Group Series]; Double - Standard Room 570.0 MAD [All Group Series]; Triple - Standard Room 788.0 MAD [All Group Series]; Double for Single Use 570.0 MAD [All Group Series]; Leader Room Single - Standard 153.0 MAD [All Group Series]; Twin - Standard Room 620.0 MAD [All Group Series]; Single - Standard Room 500.0 MAD [All Group Series]; Double - Standard Room 620.0 MAD [All Group Series]; Triple - Standard Room 850.0 MAD [All Group Series]; Double for Single Use 500.0 MAD [All Group Series]; Leader Room Single - Standard 350.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -19115,13 +17221,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P6"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Non-Banded)",
-              "value": "Per Vehicle (Non Banded) Max",
-              "score": 83.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -19188,28 +17288,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P6"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double Room - Standard",
-              "score": 92.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single",
-              "score": 99.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Leader Room Single",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin Room - Standard",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -19280,13 +17359,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Standard Room (FIT) 425.0 MAD [All Group Series]; Single - Standard Room (FIT) 350.0 MAD [All Group Series]; Double - Standard Room (FIT) 425.0 MAD [All Group Series]; Triple - Standard Room (FIT) 637.5 MAD [All Group Series]; Double for Single Use (FIT) 350.0 MAD [All Group Series]; Leader Room Single - Standard (FIT) 0.0 MAD [All Group Series]; Single - Standard Room (FIT) 365.0 MAD [All Group Series]; Double - Standard Room (FIT) 440.0 MAD [All Group Series]; Triple - Standard Room (FIT) 660.0 MAD [All Group Series]; Twin - Standard Room (FIT) 440.0 MAD [All Group Series]; Double for Single Use (FIT) 365.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard (FIT)",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -19392,28 +17465,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Standard Room 377.0 MAD [All Group Series]; Single - Standard Room 377.0 MAD [All Group Series]; Double - Standard Room 377.0 MAD [All Group Series]; Double for Single Use 377.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -19489,28 +17541,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Single - Standard 550.0 MAD [All Group Series]; Double - Standard 550.0 MAD [All Group Series]; Twin - Standard 550.0 MAD [All Group Series]; Leader Room Single 0.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single",
-              "score": 99.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Leader Room Single",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -19581,28 +17612,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Single - Standard 500.0 MAD [All Group Series]; Double - Standard 500.0 MAD [All Group Series]; Twin - Standard 500.0 MAD [All Group Series]; Leader Room Single 0.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single",
-              "score": 99.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Leader Room Single",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -19674,28 +17684,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Twin - Standard Room 350.0 MAD [All Group Series]; Single - Standard Room 270.0 MAD [All Group Series]; Double - Standard Room 350.0 MAD [All Group Series]; Double for Single Use 270.0 MAD [All Group Series]; Leader Room Single - Standard 0.0 MAD [All Group Series]; Single - Standard Room 280.0 MAD [All Group Series]; Double for Single Use 280.0 MAD [All Group Series]; Double - Standard Room 349.5 MAD [All Group Series]; Twin - Standard Room 349.5 MAD [All Group Series]; Single - Standard Room 300.0 MAD [All Group Series]; Double for Single Use 300.0 MAD [All Group Series]; Double - Standard Room 369.0 MAD [All Group Series]; Twin - Standard Room 369.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -19812,28 +17801,7 @@ window.ISSUE_DATA = {
             "Prod PCs priced": "Double - Standard 500.0 MAD [All Group Series]; Twin - Standard 500.0 MAD [All Group Series]; Leader Room Single 0.0 MAD [All Group Series]; Single - Standard 500.0 MAD [All Group Series]"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single",
-              "score": 99.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Leader Room Single",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin - Standard",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
           "prodSupplier": "",
@@ -19892,7 +17860,7 @@ window.ISSUE_DATA = {
       "workbook": "pricing",
       "help": "ST supplier does not match Prod. Pick the Prod account, keep ST, or No if a different / new account is needed.",
       "choice": "supplier",
-      "count": 8,
+      "count": 9,
       "issues": [
         {
           "id": "P5::2 ciels luxury boutique",
@@ -20329,7 +18297,9 @@ window.ISSUE_DATA = {
             "Sahara crossing (Rev)",
             "The Blue North",
             "The Blue North (Rev)",
-            "The Imperial Table"
+            "The Imperial Table",
+            "SGA XMSC",
+            "SGA XMSS"
           ],
           "action": "ST supplier does not match the Prod supplier. Confirm which account this service should use.",
           "also": "Also listed in P4",
@@ -20425,7 +18395,7 @@ window.ISSUE_DATA = {
             "SGA XMPE"
           ],
           "action": "ST supplier does not match the Prod supplier. Confirm which account this service should use.",
-          "also": "",
+          "also": "Also listed in P4",
           "fields": {
             "TM package": "SGA XMPE",
             "ST supplier": "Riad Houyam",
@@ -20436,7 +18406,8 @@ window.ISSUE_DATA = {
             "Prod Id": "a1HVk00000240BZMAY",
             "Active price": "Yes",
             "Price kind": "Both",
-            "Gap": "OK — FIT and Group Tour"
+            "Gap": "OK — FIT and Group Tour",
+            "Also listed in": "Also listed in P4"
           },
           "fuzzyService": [],
           "fuzzyPc": [],
@@ -20471,6 +18442,62 @@ window.ISSUE_DATA = {
             "Service already in Kaptio with sames rates for IG and FIT for 2026/2027"
           ],
           "stCommentImport": "Service already in Kaptio with sames rates for IG and FIT for 2026/2027"
+        },
+        {
+          "id": "P5::wine tasting & lunch at château roslane",
+          "service": "Wine Tasting & Lunch at Château Roslane",
+          "packages": [
+            "The Imperial Table"
+          ],
+          "action": "ST supplier does not match the Prod supplier. Confirm which account this service should use.",
+          "also": "Also listed in P9; P10",
+          "fields": {
+            "TM package": "The Imperial Table",
+            "ST supplier": "Château Roslane Boutique Hotel & Spa",
+            "Prod supplier": "Chateau Roslane Boutique Hotel & Spa",
+            "Match type": "Same (accent/punctuation)",
+            "Prod exists": "Yes",
+            "Prod Name": "Wine Tasting & Lunch at Château Roslane",
+            "Prod Id": "a1HSo00000BzaQ1MAJ",
+            "Active price": "Yes",
+            "Price kind": "FIT",
+            "Gap": "FIT only",
+            "Also listed in": "Also listed in P9; P10"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "Château Roslane Boutique Hotel & Spa",
+          "prodSupplier": "Chateau Roslane Boutique Hotel & Spa",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000BzaQ1MAJ",
+          "existingPcs": [],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Wine Tasting & Lunch at Château Roslane",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "Château Roslane Boutique Hotel & Spa",
+            "comment": "Service does not exist in Kaptio - Menu classique + Package Dégustation Premium"
+          },
+          "stComments": [
+            "Service does not exist in Kaptio - Menu classique + Package Dégustation Premium",
+            "Service does not exist in Kaptio - Menu classique only"
+          ],
+          "stCommentImport": "Service does not exist in Kaptio - Menu classique + Package Dégustation Premium"
         }
       ]
     },
@@ -20481,7 +18508,7 @@ window.ISSUE_DATA = {
       "workbook": "pricing",
       "help": "Only package occupancies that are not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / unnamed price when it exists). This tab blocks Ready. Yes = create a new PC. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC. Occupancies that already exist on Prod or ST are not listed — ST names used on the package are created from ST.",
       "choice": "pc-map",
-      "count": 32,
+      "count": 33,
       "issues": [
         {
           "id": "P6::aday hotel",
@@ -20506,18 +18533,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P4"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single",
-              "score": 99.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Double For Single",
-              "score": 58.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [
             {
               "from": "Single Room",
@@ -20675,72 +18691,13 @@ window.ISSUE_DATA = {
           ]
         },
         {
-          "id": "P6::azrou cedar forest & barbary macaques visit",
-          "service": "Azrou Cedar Forest & Barbary Macaques Visit",
-          "packages": [
-            "The Imperial Table"
-          ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
-          "also": "",
-          "fields": {
-            "TM package": "The Imperial Table",
-            "Prod exists": "No",
-            "Package PCs": "Per Crew; Per Group",
-            "ST PCs": "Per Group",
-            "Suggested PC map": "Per Crew → create new",
-            "PC issue": "Package PC not on Prod or ST: Per Crew",
-            "ST PCs missing on Prod": "Per Group",
-            "Active price": "No",
-            "Gap": "Not on Prod"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [
-            {
-              "from": "Per Crew",
-              "value": "create new",
-              "score": null
-            }
-          ],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "",
-          "existingPcs": [
-            "Per Group"
-          ],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Azrou Cedar Forest & Barbary Macaques Visit",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "Per Crew; Per Group",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": "Service does not exist in Kaptio"
-          },
-          "stComments": [
-            "Service does not exist in Kaptio"
-          ],
-          "stCommentImport": "Service does not exist in Kaptio"
-        },
-        {
           "id": "P6::camp la caravane - hb",
           "service": "Camp la Caravane - HB",
           "packages": [
             "Sahara Crossing",
-            "The Sahara Loop"
+            "The Sahara Loop",
+            "SGA XMSC",
+            "SGA XMSS"
           ],
           "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
@@ -20855,8 +18812,7 @@ window.ISSUE_DATA = {
           "id": "P6::camp yasmina original",
           "service": "Camp Yasmina Original",
           "packages": [
-            "SGA XMKN",
-            "SGA XMSS"
+            "SGA XMKN"
           ],
           "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
@@ -20875,28 +18831,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P4"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Single - Standard Room",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin Room (Family)",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [
             {
               "from": "Camel Ride - Sunset",
@@ -21101,13 +19036,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P4"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Unit (Max 0...)",
-              "value": "Per Unit (Max",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [
             {
               "from": "Per Vehicle (Banded)",
@@ -21145,25 +19074,25 @@ window.ISSUE_DATA = {
           }
         },
         {
-          "id": "P6::dinner at a restaurant casablanca",
-          "service": "Dinner at a Restaurant Casablanca",
+          "id": "P6::casablanca welcome dinner",
+          "service": "Casablanca Welcome Dinner",
           "packages": [
-            "SGA XMPE"
+            "SGA XMZF"
           ],
           "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
           "fields": {
-            "TM package": "SGA XMPE",
+            "TM package": "SGA XMZF",
             "Prod exists": "Yes",
-            "Prod Name": "Dinner at a Restaurant Casablanca",
-            "Prod Id": "a1HVk000000aBsSMAU",
-            "Package PCs": "Dinner; Dinner (Crew)",
-            "Suggested PC map": "Dinner → create as Add On; Dinner (Crew) → create as Add On",
-            "PC issue": "Package PC not on Prod or ST: Dinner; Dinner (Crew)",
+            "Prod Name": "Casablanca Welcome Dinner",
+            "Prod Id": "a1HVk000000aBrRMAU",
+            "Package PCs": "Dinner",
+            "Suggested PC map": "Dinner → create as Add On",
+            "PC issue": "Package PC not on Prod or ST: Dinner",
             "ST PCs missing on Prod": "Dinner",
             "Active price": "Yes",
             "Gap": "OK — FIT and Group Tour",
-            "Prod PCs priced": "Per Person 400.0 MAD [FIT]; Per Crew 0.0 MAD [FIT]; Per Person 200.0 MAD [All Group Series]; Per Crew 200.0 MAD [All Group Series]; Per Person 400.0 MAD [All Group Series]; Per Crew 0.0 MAD [All Group Series]",
+            "Prod PCs priced": "Per Person 150.0 MAD [FIT]; Per Crew 0.0 MAD [FIT]; Per Person 150.0 MAD [All Group Series]; Per Crew 0.0 MAD [All Group Series]",
             "Also listed in": "Also listed in P4"
           },
           "fuzzyService": [],
@@ -21171,11 +19100,6 @@ window.ISSUE_DATA = {
           "pcMap": [
             {
               "from": "Dinner",
-              "value": "create as Add On",
-              "score": null
-            },
-            {
-              "from": "Dinner (Crew)",
               "value": "create as Add On",
               "score": null
             }
@@ -21188,7 +19112,7 @@ window.ISSUE_DATA = {
           "prodType": "",
           "saTemplateName": "",
           "prodAgreement": "",
-          "prodId": "a1HVk000000aBsSMAU",
+          "prodId": "a1HVk000000aBrRMAU",
           "existingPcs": [
             "Per Person",
             "Per Crew"
@@ -21196,11 +19120,11 @@ window.ISSUE_DATA = {
           "priceCompare": [],
           "stPriceDates": "",
           "formDefaults": {
-            "name": "Dinner at a Restaurant Casablanca",
+            "name": "Casablanca Welcome Dinner",
             "location": "",
             "businessUnit": "",
             "serviceType": "",
-            "priceCategory": "Dinner; Dinner (Crew)",
+            "priceCategory": "Dinner",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -21293,13 +19217,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P4"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Room Single - Standard",
-              "value": "Leader Single Room - Standard",
-              "score": 99.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [
             {
               "from": "City Tax",
@@ -21347,72 +19265,6 @@ window.ISSUE_DATA = {
               "prodPc": "Twin - Standard Room"
             }
           ]
-        },
-        {
-          "id": "P6::farewell dinner riad el maha",
-          "service": "Farewell dinner Riad El Maha",
-          "packages": [
-            "SGA XMPE"
-          ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
-          "also": "Also listed in P4",
-          "fields": {
-            "TM package": "SGA XMPE",
-            "Prod exists": "Yes",
-            "Prod Name": "Farewell dinner Riad El Maha",
-            "Prod Id": "a1HVk000002jJa1MAE",
-            "Package PCs": "Dinner; Dinner Crew",
-            "Suggested PC map": "Dinner → create as Add On; Dinner Crew → create as Add On",
-            "PC issue": "Package PC not on Prod or ST: Dinner; Dinner Crew",
-            "ST PCs missing on Prod": "Dinner",
-            "Active price": "Yes",
-            "Gap": "OK — FIT and Group Tour",
-            "Prod PCs priced": "Per Person 450.0 MAD [FIT]; Per Crew 0.0 MAD [FIT]; Per Person 450.0 MAD [All Group Series]; Per Crew 0.0 MAD [All Group Series]",
-            "Also listed in": "Also listed in P4"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [
-            {
-              "from": "Dinner",
-              "value": "create as Add On",
-              "score": null
-            },
-            {
-              "from": "Dinner Crew",
-              "value": "create as Add On",
-              "score": null
-            }
-          ],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "a1HVk000002jJa1MAE",
-          "existingPcs": [
-            "Per Person",
-            "Per Crew"
-          ],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Farewell dinner Riad El Maha",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "Dinner; Dinner Crew",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": ""
-          }
         },
         {
           "id": "P6::hotel belere rabat bb",
@@ -21492,6 +19344,70 @@ window.ISSUE_DATA = {
               "prodPc": "Twin - Standard Room"
             }
           ]
+        },
+        {
+          "id": "P6::hotel transatlantique hb",
+          "service": "Hotel Transatlantique HB",
+          "packages": [
+            "The Imperial Table"
+          ],
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "also": "Also listed in P4",
+          "fields": {
+            "TM package": "The Imperial Table",
+            "Prod exists": "Yes",
+            "Prod Name": "Hotel Transatlantique HB",
+            "Prod Id": "a1HSo00000Bzb5xMAB",
+            "Package PCs": "City Tax; Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "Suggested PC map": "City Tax → create as Add On",
+            "PC issue": "Package PC not on Prod or ST: City Tax",
+            "ST PCs missing on Prod": "City Tax",
+            "Active price": "Yes",
+            "Gap": "FIT only",
+            "Prod PCs priced": "Twin - Standard Room 1530.0 MAD [FIT]; Double - Standard Room 1530.0 MAD [FIT]; Single - Standard Room 990.0 MAD [FIT]; Leader Room Single - Standard 990.0 MAD [FIT]; (no PC) 19.8 MAD [FIT]; Twin - Standard Room 1836.0 MAD [FIT]; Double - Standard Room 1836.0 MAD [FIT]; Single - Standard Room 1188.0 MAD [FIT]; Leader Room Single - Standard 1188.0 MAD [FIT]",
+            "Also listed in": "Also listed in P4"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [
+            {
+              "from": "City Tax",
+              "value": "create as Add On",
+              "score": null
+            }
+          ],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000Bzb5xMAB",
+          "existingPcs": [
+            "Twin - Standard Room",
+            "Double - Standard Room",
+            "Single - Standard Room",
+            "Leader Room Single - Standard",
+            "(no PC)"
+          ],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Hotel Transatlantique HB",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "City Tax; Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          }
         },
         {
           "id": "P6::hotel xaluca lac aguelmame - hb",
@@ -21594,13 +19510,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P4"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Single Room - Standard",
-              "value": "Leader Room Single - Standard",
-              "score": 99.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [
             {
               "from": "City Tax",
@@ -21660,6 +19570,70 @@ window.ISSUE_DATA = {
               "prodPc": ""
             }
           ]
+        },
+        {
+          "id": "P6::hotel zephyr ifrane hb",
+          "service": "Hotel Zephyr Ifrane HB",
+          "packages": [
+            "The Imperial Table"
+          ],
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "also": "Also listed in P4",
+          "fields": {
+            "TM package": "The Imperial Table",
+            "Prod exists": "Yes",
+            "Prod Name": "Hotel Zephyr Ifrane HB",
+            "Prod Id": "a1HSo00000Bza6fMAB",
+            "Package PCs": "City Tax; Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "Suggested PC map": "City Tax → create as Add On",
+            "PC issue": "Package PC not on Prod or ST: City Tax",
+            "ST PCs missing on Prod": "City Tax",
+            "Active price": "Yes",
+            "Gap": "FIT only",
+            "Prod PCs priced": "Twin - Standard Room 1430.0 MAD [FIT]; Double - Standard Room 1430.0 MAD [FIT]; Single - Standard Room 1065.0 MAD [FIT]; Leader Room Single - Standard 1065.0 MAD [FIT]; (no PC) 19.8 MAD [FIT]",
+            "Also listed in": "Also listed in P4"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [
+            {
+              "from": "City Tax",
+              "value": "create as Add On",
+              "score": null
+            }
+          ],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000Bza6fMAB",
+          "existingPcs": [
+            "Twin - Standard Room",
+            "Double - Standard Room",
+            "Single - Standard Room",
+            "Leader Room Single - Standard",
+            "(no PC)"
+          ],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Hotel Zephyr Ifrane HB",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "City Tax; Double - Standard Room; Leader Room Single - Standard; Single - Standard Room; Twin - Standard Room",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          }
         },
         {
           "id": "P6::kasbah africa hb",
@@ -21740,8 +19714,7 @@ window.ISSUE_DATA = {
           "packages": [
             "Atlantic Imperials",
             "Atlantic Imperials (Rev)",
-            "C1 Blue North Gateway",
-            "SGA XMPE"
+            "C1 Blue North Gateway"
           ],
           "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
@@ -21818,115 +19791,6 @@ window.ISSUE_DATA = {
           ]
         },
         {
-          "id": "P6::lunch at tawesna association",
-          "service": "Lunch at Tawesna Association",
-          "packages": [
-            "SGA XMFK",
-            "SGA XMPE"
-          ],
-          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
-          "also": "",
-          "fields": {
-            "TM package": "SGA XMFK",
-            "Prod exists": "Yes",
-            "Prod Name": "Lunch at Tawesna Association",
-            "Prod Id": "a1HVk000000aBq2MAE",
-            "Package PCs": "Lunch; Lunch (Crew)",
-            "Suggested PC map": "Lunch → create new; Lunch (Crew) → create new",
-            "PC issue": "Package PC not on Prod or ST: Lunch; Lunch (Crew)",
-            "Active price": "Yes",
-            "Gap": "OK — FIT and Group Tour",
-            "Prod PCs priced": "Per Person 120.0 MAD [FIT]; Per Crew 0.0 MAD [FIT]; Per Person 120.0 MAD [All Group Series]; Per Crew 120.0 MAD [All Group Series]; Per Crew 0.0 MAD [All Group Series]"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [
-            {
-              "from": "Lunch",
-              "value": "create new",
-              "score": null
-            },
-            {
-              "from": "Lunch (Crew)",
-              "value": "create new",
-              "score": null
-            }
-          ],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "",
-          "prodId": "a1HVk000000aBq2MAE",
-          "existingPcs": [
-            "Per Person",
-            "Per Crew"
-          ],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Lunch at Tawesna Association",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "Lunch; Lunch (Crew)",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": ""
-          },
-          "nariComments": [
-            {
-              "package": "Sahara Crossing",
-              "note": "Use Prod",
-              "prodName": "Lunch at Tawesna",
-              "prodPc": "Per Person"
-            },
-            {
-              "package": "Sahara crossing (Rev)",
-              "note": "Lunch",
-              "prodName": "Use Prod",
-              "prodPc": ""
-            },
-            {
-              "package": "Sahara crossing (Rev)",
-              "note": "Lunch (Crew)",
-              "prodName": "Use Prod",
-              "prodPc": ""
-            },
-            {
-              "package": "Classic Sahara Crossing",
-              "note": "Lunch",
-              "prodName": "Use Prod",
-              "prodPc": ""
-            },
-            {
-              "package": "Classic Sahara Crossing",
-              "note": "Lunch (Crew)",
-              "prodName": "Use Prod",
-              "prodPc": ""
-            },
-            {
-              "package": "Classic Sahara Crossing (Rev)",
-              "note": "Lunch",
-              "prodName": "Use Prod",
-              "prodPc": ""
-            },
-            {
-              "package": "Classic Sahara Crossing (Rev)",
-              "note": "Lunch (Crew)",
-              "prodName": "Use Prod",
-              "prodPc": ""
-            }
-          ]
-        },
-        {
           "id": "P6::lunch in marrakech",
           "service": "Lunch in Marrakech",
           "packages": [
@@ -21978,6 +19842,70 @@ window.ISSUE_DATA = {
             "businessUnit": "",
             "serviceType": "",
             "priceCategory": "Lunch",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          }
+        },
+        {
+          "id": "P6::madfouna lunch at khamliya",
+          "service": "Madfouna Lunch at Khamliya",
+          "packages": [
+            "SGA XMPE"
+          ],
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "also": "",
+          "fields": {
+            "TM package": "SGA XMPE",
+            "Prod exists": "Yes",
+            "Prod Name": "Madfouna Lunch at Khamliya",
+            "Prod Id": "a1HVk000000aBpbMAE",
+            "Package PCs": "Per Crew; Per Person",
+            "Suggested PC map": "Per Crew → create new; Per Person → create new",
+            "PC issue": "Package PC not on Prod or ST: Per Crew; Per Person",
+            "Active price": "Yes",
+            "Gap": "OK — FIT and Group Tour",
+            "Prod PCs priced": "Lunch 150.0 MAD [FIT]; Lunch (Crew) 0.0 MAD [FIT]; Lunch 150.0 MAD [All Group Series]; Lunch (Crew) 0.0 MAD [All Group Series]"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [
+            {
+              "from": "Per Crew",
+              "value": "create new",
+              "score": null
+            },
+            {
+              "from": "Per Person",
+              "value": "create new",
+              "score": null
+            }
+          ],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HVk000000aBpbMAE",
+          "existingPcs": [
+            "Lunch",
+            "Lunch (Crew)"
+          ],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Madfouna Lunch at Khamliya",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "Per Crew; Per Person",
             "priceSeason": "",
             "priceSeasonDates": "",
             "pricelist": "",
@@ -22120,7 +20048,7 @@ window.ISSUE_DATA = {
             "SGA XMPM"
           ],
           "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
-          "also": "Also listed in P2",
+          "also": "",
           "fields": {
             "TM package": "SGA XMPM",
             "Prod exists": "No",
@@ -22130,8 +20058,7 @@ window.ISSUE_DATA = {
             "PC issue": "Package PC not on Prod or ST: Double Room",
             "ST PCs missing on Prod": "Signle - Leader Tent; Single - Tent; Twin - Tent",
             "Active price": "No",
-            "Gap": "Not on Prod",
-            "Also listed in": "Also listed in P2"
+            "Gap": "Not on Prod"
           },
           "fuzzyService": [],
           "fuzzyPc": [],
@@ -22183,7 +20110,6 @@ window.ISSUE_DATA = {
           "service": "Orange Juice at Jemaa El Fna",
           "packages": [
             "SGA XMFB",
-            "SGA XMPE",
             "SGA XMPX"
           ],
           "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
@@ -22207,11 +20133,6 @@ window.ISSUE_DATA = {
           "pcMap": [
             {
               "from": "Snacks & Drinks",
-              "value": "create new",
-              "score": null
-            },
-            {
-              "from": "Snacks & Drinks (Crew)",
               "value": "create new",
               "score": null
             }
@@ -22251,7 +20172,8 @@ window.ISSUE_DATA = {
           "service": "Palmeras Y Dunas Luxury Camp - HB",
           "packages": [
             "Sahara Crossing",
-            "The Sahara Loop"
+            "The Sahara Loop",
+            "SGA XMKC"
           ],
           "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "Also listed in P4",
@@ -22373,8 +20295,7 @@ window.ISSUE_DATA = {
           "id": "P6::pastilla dinner fes",
           "service": "Pastilla Dinner Fes",
           "packages": [
-            "Classic Sahara Crossing (Rev)",
-            "The Imperial Table"
+            "Classic Sahara Crossing (Rev)"
           ],
           "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
           "also": "",
@@ -22553,28 +20474,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P4"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Standard - Double Room",
-              "value": "Double - Standard Room",
-              "score": 60.0
-            },
-            {
-              "from": "Standard - Single Room",
-              "value": "Leader Room Single - Standard",
-              "score": 75.0
-            },
-            {
-              "from": "Standard - Twin Room",
-              "value": "Twin - Standard Room",
-              "score": 65.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [
             {
               "from": "City Tax",
@@ -22680,33 +20580,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P4; P9"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double - Tent",
-              "value": "Double - Standard Room",
-              "score": 48.0
-            },
-            {
-              "from": "Leader Tent Single",
-              "value": "Leader Room Single - Standard",
-              "score": 55.0
-            },
-            {
-              "from": "Single - Tent",
-              "value": "Single - Standard Room",
-              "score": 48.0
-            },
-            {
-              "from": "Triple - Tent",
-              "value": "Triple - Standard Room",
-              "score": 48.0
-            },
-            {
-              "from": "Twin - Tent",
-              "value": "Twin - Standard Room",
-              "score": 46.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [
             {
               "from": "Camel Ride - Sunset",
@@ -22892,6 +20766,70 @@ window.ISSUE_DATA = {
           }
         },
         {
+          "id": "P6::xmfk lunch in midelt",
+          "service": "XMFK Lunch in Midelt",
+          "packages": [
+            "SGA XMFK"
+          ],
+          "action": "Package has a price category that is not on Prod and not on the Service Template. Bare Per Unit / Per Vehicle is not the same as Per Unit (Max …) or Per Vehicle (Banded). City Tax and other Add Ons are not room occupancies — Yes creates them as Add Ons (clone Prod Addon / (no PC) price when it exists). Yes = create a new PC and fill the fields. Use existing (multiple) = attach the Prod/ST occupancies already on this Item (or name them in notes). No = do not add the package PC.",
+          "also": "",
+          "fields": {
+            "TM package": "SGA XMFK",
+            "Prod exists": "Yes",
+            "Prod Name": "XMFK Lunch in Midelt",
+            "Prod Id": "a1HVk000000aBwGMAU",
+            "Package PCs": "Per Crew; Per Person",
+            "Suggested PC map": "Per Crew → create new; Per Person → create new",
+            "PC issue": "Package PC not on Prod or ST: Per Crew; Per Person",
+            "Active price": "Yes",
+            "Gap": "OK — FIT and Group Tour",
+            "Prod PCs priced": "Lunch 100.0 MAD [FIT]; Lunch (Crew) 0.0 MAD [FIT]; Lunch 100.0 MAD [All Group Series]; Lunch (Crew) 0.0 MAD [All Group Series]"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [
+            {
+              "from": "Per Crew",
+              "value": "create new",
+              "score": null
+            },
+            {
+              "from": "Per Person",
+              "value": "create new",
+              "score": null
+            }
+          ],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HVk000000aBwGMAU",
+          "existingPcs": [
+            "Lunch",
+            "Lunch (Crew)"
+          ],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "XMFK Lunch in Midelt",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "Per Crew; Per Person",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          }
+        },
+        {
           "id": "P6::xmpx 9 days private transfer",
           "service": "XMPX 9 Days Private transfer",
           "packages": [
@@ -22914,13 +20852,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P4"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Per Vehicle (Non-Banded)",
-              "value": "Per Vehicle (Non Banded) Max",
-              "score": 83.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [
             {
               "from": "Per Vehicle (Non-Banded)",
@@ -22982,28 +20914,7 @@ window.ISSUE_DATA = {
             "Also listed in": "Also listed in P4"
           },
           "fuzzyService": [],
-          "fuzzyPc": [
-            {
-              "from": "Double Room",
-              "value": "Double Room - Standard",
-              "score": 92.0
-            },
-            {
-              "from": "Leader Single Room",
-              "value": "Leader Room Single",
-              "score": 99.0
-            },
-            {
-              "from": "Single Room",
-              "value": "Leader Room Single",
-              "score": 58.0
-            },
-            {
-              "from": "Twin Room",
-              "value": "Twin Room - Standard",
-              "score": 92.0
-            }
-          ],
+          "fuzzyPc": [],
           "pcMap": [
             {
               "from": "Single Room",
@@ -23494,7 +21405,7 @@ window.ISSUE_DATA = {
       "workbook": "pricing",
       "help": "ST/template location does not overlap Prod. Pick Prod, keep ST, or No if neither is right.",
       "choice": "location",
-      "count": 45,
+      "count": 51,
       "issues": [
         {
           "id": "P9::10 days xmfp private transfer",
@@ -23662,6 +21573,113 @@ window.ISSUE_DATA = {
               "prodPc": "Per Person"
             }
           ]
+        },
+        {
+          "id": "P9::azrou cedar forest & barbary macaques visit",
+          "service": "Azrou Cedar Forest & Barbary Macaques Visit",
+          "packages": [
+            "The Imperial Table"
+          ],
+          "action": "ST/template location does not match Prod location. Confirm which location the service should use.",
+          "also": "Also listed in P4",
+          "fields": {
+            "TM package": "The Imperial Table",
+            "Prod exists": "Yes",
+            "Prod Name": "Azrou Cedar Forest & Barbary Macaques Visit",
+            "Prod Id": "a1HSo00000BzaeXMAR",
+            "Gap": "FIT only",
+            "Template location": "Ifrane",
+            "Prod location": "Azrou",
+            "Template type": "Activity",
+            "Prod record type": "Activity",
+            "Also listed in": "Also listed in P4"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "Ifrane",
+          "prodLocation": "Azrou",
+          "stType": "Activity",
+          "prodType": "Activity",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000BzaeXMAR",
+          "existingPcs": [],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Azrou Cedar Forest & Barbary Macaques Visit",
+            "location": "Ifrane",
+            "businessUnit": "",
+            "serviceType": "Activity",
+            "priceCategory": "",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": "Service does not exist in Kaptio"
+          },
+          "stComments": [
+            "Service does not exist in Kaptio"
+          ],
+          "stCommentImport": "Service does not exist in Kaptio"
+        },
+        {
+          "id": "P9::bhalil cave house visit with tea break",
+          "service": "Bhalil Cave House Visit with Tea Break",
+          "packages": [
+            "The Imperial Table"
+          ],
+          "action": "ST/template location does not match Prod location. Confirm which location the service should use.",
+          "also": "",
+          "fields": {
+            "TM package": "The Imperial Table",
+            "Prod exists": "Yes",
+            "Prod Name": "Bhalil Cave House Visit with Tea Break",
+            "Prod Id": "a1HSo00000BzaD7MAJ",
+            "Gap": "FIT only",
+            "Template location": "Bhalil",
+            "Prod location": "Sefrou",
+            "Template type": "Activity",
+            "Prod record type": "Activity"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "Bhalil",
+          "prodLocation": "Sefrou",
+          "stType": "Activity",
+          "prodType": "Activity",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000BzaD7MAJ",
+          "existingPcs": [],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Bhalil Cave House Visit with Tea Break",
+            "location": "Bhalil",
+            "businessUnit": "",
+            "serviceType": "Activity",
+            "priceCategory": "",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": "Service does not exist in Kaptio"
+          },
+          "stComments": [
+            "Service does not exist in Kaptio"
+          ],
+          "stCommentImport": "Service does not exist in Kaptio"
         },
         {
           "id": "P9::bicycle cleaning",
@@ -24076,6 +22094,56 @@ window.ISSUE_DATA = {
           }
         },
         {
+          "id": "P9::chefchaouen to essaouira xmsc private transfer",
+          "service": "Chefchaouen to Essaouira XMSC Private Transfer",
+          "packages": [
+            "SGA XMSC"
+          ],
+          "action": "ST/template location does not match Prod location. Confirm which location the service should use.",
+          "also": "Also listed in P4",
+          "fields": {
+            "TM package": "SGA XMSC",
+            "Prod exists": "Yes",
+            "Prod Name": "Chefchaouen to Essaouira XMSC Private Transfer",
+            "Prod Id": "a1HVk000000aBqZMAU",
+            "Gap": "OK — FIT and Group Tour",
+            "Template location": "Fes",
+            "Prod location": "Chefchaouen",
+            "Template type": "Transport",
+            "Prod record type": "Transport",
+            "Also listed in": "Also listed in P4"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "Fes",
+          "prodLocation": "Chefchaouen",
+          "stType": "Transport",
+          "prodType": "Transport",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HVk000000aBqZMAU",
+          "existingPcs": [],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Chefchaouen to Essaouira XMSC Private Transfer",
+            "location": "Fes",
+            "businessUnit": "",
+            "serviceType": "Transport",
+            "priceCategory": "",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          }
+        },
+        {
           "id": "P9::cycling days snack pack",
           "service": "Cycling Days Snack Pack",
           "packages": [
@@ -24200,7 +22268,7 @@ window.ISSUE_DATA = {
             "Essaouira Extension"
           ],
           "action": "ST/template location does not match Prod location. Confirm which location the service should use.",
-          "also": "Also listed in P4",
+          "also": "",
           "fields": {
             "TM package": "Essaouira Extension",
             "Prod exists": "Yes",
@@ -24210,8 +22278,7 @@ window.ISSUE_DATA = {
             "Template location": "Marrakech",
             "Prod location": "Essaouira",
             "Template type": "Transport",
-            "Prod record type": "Transport",
-            "Also listed in": "Also listed in P4"
+            "Prod record type": "Transport"
           },
           "fuzzyService": [],
           "fuzzyPc": [],
@@ -24231,6 +22298,56 @@ window.ISSUE_DATA = {
           "formDefaults": {
             "name": "Essaouira to Marrakech Transfer",
             "location": "Marrakech",
+            "businessUnit": "",
+            "serviceType": "Transport",
+            "priceCategory": "",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": ""
+          }
+        },
+        {
+          "id": "P9::fes to marrakech xmss private transfer",
+          "service": "Fes to Marrakech XMSS Private Transfer",
+          "packages": [
+            "SGA XMSS"
+          ],
+          "action": "ST/template location does not match Prod location. Confirm which location the service should use.",
+          "also": "Also listed in P4",
+          "fields": {
+            "TM package": "SGA XMSS",
+            "Prod exists": "Yes",
+            "Prod Name": "Fes to Marrakech XMSS Private Transfer",
+            "Prod Id": "a1HVk000000aBvrMAE",
+            "Gap": "OK — FIT and Group Tour",
+            "Template location": "Morocco",
+            "Prod location": "Casablanca",
+            "Template type": "Transport",
+            "Prod record type": "Transport",
+            "Also listed in": "Also listed in P4"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "Morocco",
+          "prodLocation": "Casablanca",
+          "stType": "Transport",
+          "prodType": "Transport",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HVk000000aBvrMAE",
+          "existingPcs": [],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Fes to Marrakech XMSS Private Transfer",
+            "location": "Morocco",
             "businessUnit": "",
             "serviceType": "Transport",
             "priceCategory": "",
@@ -25598,6 +23715,60 @@ window.ISSUE_DATA = {
           ]
         },
         {
+          "id": "P9::moulay driss couscous lunch",
+          "service": "Moulay Driss Couscous Lunch",
+          "packages": [
+            "The Imperial Table"
+          ],
+          "action": "ST/template location does not match Prod location. Confirm which location the service should use.",
+          "also": "Also listed in P10",
+          "fields": {
+            "TM package": "The Imperial Table",
+            "Prod exists": "Yes",
+            "Prod Name": "Moulay Driss Couscous Lunch",
+            "Prod Id": "a1HVk000000aBpRMAU",
+            "Gap": "OK — FIT and Group Tour",
+            "Template location": "Moulday Idriss",
+            "Prod location": "Moulay Idriss",
+            "Template type": "Activity",
+            "Prod record type": "Meal",
+            "Also listed in": "Also listed in P10"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "Moulday Idriss",
+          "prodLocation": "Moulay Idriss",
+          "stType": "Activity",
+          "prodType": "Meal",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HVk000000aBpRMAU",
+          "existingPcs": [],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Moulay Driss Couscous Lunch",
+            "location": "Moulday Idriss",
+            "businessUnit": "",
+            "serviceType": "Activity",
+            "priceCategory": "",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": "Service does not exist in Kaptio"
+          },
+          "stComments": [
+            "Service does not exist in Kaptio"
+          ],
+          "stCommentImport": "Service does not exist in Kaptio"
+        },
+        {
           "id": "P9::one-hour camel ride (camp aladdin)",
           "service": "One-Hour Camel ride (Camp Aladdin)",
           "packages": [
@@ -25813,7 +23984,14 @@ window.ISSUE_DATA = {
           "id": "P9::private vehicle over 5 days - ouhra",
           "service": "Private Vehicle Over 5 Days - Ouhra",
           "packages": [
-            "Sahara Crossing"
+            "Sahara Crossing",
+            "SGA XMFK",
+            "SGA XMKC",
+            "SGA XMKN",
+            "SGA XMPE",
+            "SGA XMPM",
+            "SGA XMSC",
+            "SGA XMSS"
           ],
           "action": "ST/template location does not match Prod location. Confirm which location the service should use.",
           "also": "Also listed in P4",
@@ -26120,6 +24298,61 @@ window.ISSUE_DATA = {
             "supplierName": "",
             "comment": ""
           }
+        },
+        {
+          "id": "P9::wine tasting & lunch at château roslane",
+          "service": "Wine Tasting & Lunch at Château Roslane",
+          "packages": [
+            "The Imperial Table"
+          ],
+          "action": "ST/template location does not match Prod location. Confirm which location the service should use.",
+          "also": "Also listed in P5; P10",
+          "fields": {
+            "TM package": "The Imperial Table",
+            "Prod exists": "Yes",
+            "Prod Name": "Wine Tasting & Lunch at Château Roslane",
+            "Prod Id": "a1HSo00000BzaQ1MAJ",
+            "Gap": "FIT only",
+            "Template location": "Chatteau Roslane",
+            "Prod location": "Meknes",
+            "Template type": "Meal",
+            "Prod record type": "Activity",
+            "Also listed in": "Also listed in P5; P10"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "Chatteau Roslane",
+          "prodLocation": "Meknes",
+          "stType": "Meal",
+          "prodType": "Activity",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000BzaQ1MAJ",
+          "existingPcs": [],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Wine Tasting & Lunch at Château Roslane",
+            "location": "Chatteau Roslane",
+            "businessUnit": "",
+            "serviceType": "Meal",
+            "priceCategory": "",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": "Service does not exist in Kaptio - Menu classique + Package Dégustation Premium"
+          },
+          "stComments": [
+            "Service does not exist in Kaptio - Menu classique + Package Dégustation Premium",
+            "Service does not exist in Kaptio - Menu classique only"
+          ],
+          "stCommentImport": "Service does not exist in Kaptio - Menu classique + Package Dégustation Premium"
         }
       ]
     },
@@ -26130,7 +24363,7 @@ window.ISSUE_DATA = {
       "workbook": "pricing",
       "help": "Package/ST type has no overlap with the Prod record type. Pick Prod, keep ST, or No if both are wrong.",
       "choice": "type",
-      "count": 44,
+      "count": 46,
       "issues": [
         {
           "id": "P10::5 days package morocco expedition: women in focus hike",
@@ -26345,7 +24578,8 @@ window.ISSUE_DATA = {
           "packages": [
             "SGA XMFK",
             "SGA XMKC",
-            "SGA XMKN"
+            "SGA XMKN",
+            "SGA XMPE"
           ],
           "action": "Package/ST type does not match Prod record type. Confirm whether this is a real type error or different picklists.",
           "also": "Also listed in P4",
@@ -28202,6 +26436,60 @@ window.ISSUE_DATA = {
           }
         },
         {
+          "id": "P10::moulay driss couscous lunch",
+          "service": "Moulay Driss Couscous Lunch",
+          "packages": [
+            "The Imperial Table"
+          ],
+          "action": "Package/ST type does not match Prod record type. Confirm whether this is a real type error or different picklists.",
+          "also": "Also listed in P9",
+          "fields": {
+            "TM package": "The Imperial Table",
+            "Prod exists": "Yes",
+            "Prod Name": "Moulay Driss Couscous Lunch",
+            "Prod Id": "a1HVk000000aBpRMAU",
+            "Gap": "OK — FIT and Group Tour",
+            "Template location": "Moulday Idriss",
+            "Prod location": "Moulay Idriss",
+            "Template type": "Activity",
+            "Prod record type": "Meal",
+            "Also listed in": "Also listed in P9"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "Moulday Idriss",
+          "prodLocation": "Moulay Idriss",
+          "stType": "Activity",
+          "prodType": "Meal",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HVk000000aBpRMAU",
+          "existingPcs": [],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Moulay Driss Couscous Lunch",
+            "location": "Moulday Idriss",
+            "businessUnit": "",
+            "serviceType": "Activity",
+            "priceCategory": "",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": "Service does not exist in Kaptio"
+          },
+          "stComments": [
+            "Service does not exist in Kaptio"
+          ],
+          "stCommentImport": "Service does not exist in Kaptio"
+        },
+        {
           "id": "P10::mountain guide half day - todra gorge",
           "service": "Mountain Guide Half Day - Todra Gorge",
           "packages": [
@@ -28518,6 +26806,61 @@ window.ISSUE_DATA = {
           }
         },
         {
+          "id": "P10::wine tasting & lunch at château roslane",
+          "service": "Wine Tasting & Lunch at Château Roslane",
+          "packages": [
+            "The Imperial Table"
+          ],
+          "action": "Package/ST type does not match Prod record type. Confirm whether this is a real type error or different picklists.",
+          "also": "Also listed in P5; P9",
+          "fields": {
+            "TM package": "The Imperial Table",
+            "Prod exists": "Yes",
+            "Prod Name": "Wine Tasting & Lunch at Château Roslane",
+            "Prod Id": "a1HSo00000BzaQ1MAJ",
+            "Gap": "FIT only",
+            "Template location": "Chatteau Roslane",
+            "Prod location": "Meknes",
+            "Template type": "Meal",
+            "Prod record type": "Activity",
+            "Also listed in": "Also listed in P5; P9"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "",
+          "prodSupplier": "",
+          "stLocation": "Chatteau Roslane",
+          "prodLocation": "Meknes",
+          "stType": "Meal",
+          "prodType": "Activity",
+          "saTemplateName": "",
+          "prodAgreement": "",
+          "prodId": "a1HSo00000BzaQ1MAJ",
+          "existingPcs": [],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Wine Tasting & Lunch at Château Roslane",
+            "location": "Chatteau Roslane",
+            "businessUnit": "",
+            "serviceType": "Meal",
+            "priceCategory": "",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "",
+            "comment": "Service does not exist in Kaptio - Menu classique + Package Dégustation Premium"
+          },
+          "stComments": [
+            "Service does not exist in Kaptio - Menu classique + Package Dégustation Premium",
+            "Service does not exist in Kaptio - Menu classique only"
+          ],
+          "stCommentImport": "Service does not exist in Kaptio - Menu classique + Package Dégustation Premium"
+        },
+        {
           "id": "P10::wine tasting & lunch at val d'argan",
           "service": "Wine Tasting & Lunch at Val d'Argan",
           "packages": [
@@ -28590,7 +26933,7 @@ window.ISSUE_DATA = {
       "workbook": "agreements",
       "help": "No Prod agreement. Yes = create a new supplier agreement (fill the fields). No = not needed for this service.",
       "choice": "sa-create",
-      "count": 48,
+      "count": 38,
       "issues": [
         {
           "id": "SA1::1 hour surf lesson",
@@ -28653,13 +26996,7 @@ window.ISSUE_DATA = {
             "Agreement": "—",
             "Agreement source": "—"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Afternoon Hammam Experience",
-              "score": 92.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
@@ -28688,104 +27025,6 @@ window.ISSUE_DATA = {
             "supplierName": "",
             "comment": ""
           }
-        },
-        {
-          "id": "SA1::azrou cedar forest & barbary macaques visit",
-          "service": "Azrou Cedar Forest & Barbary Macaques Visit",
-          "packages": [
-            "The Imperial Table"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "",
-          "fields": {
-            "TM package": "The Imperial Table",
-            "ST supplier": "DMC Morocco - Cash Paid Services",
-            "Prod exists": "No",
-            "Agreement": "—",
-            "Agreement source": "—"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "DMC Morocco - Cash Paid Services",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "—",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Azrou Cedar Forest & Barbary Macaques Visit",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "DMC Morocco - Cash Paid Services",
-            "comment": "Service does not exist in Kaptio"
-          },
-          "stComments": [
-            "Service does not exist in Kaptio"
-          ],
-          "stCommentImport": "Service does not exist in Kaptio"
-        },
-        {
-          "id": "SA1::bhalil cave house visit with tea break",
-          "service": "Bhalil Cave House Visit with Tea Break",
-          "packages": [
-            "The Imperial Table"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "",
-          "fields": {
-            "TM package": "The Imperial Table",
-            "ST supplier": "DMC Morocco - Cash Paid Services",
-            "Prod exists": "No",
-            "Agreement": "—",
-            "Agreement source": "—"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "DMC Morocco - Cash Paid Services",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "—",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Bhalil Cave House Visit with Tea Break",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "DMC Morocco - Cash Paid Services",
-            "comment": "Service does not exist in Kaptio"
-          },
-          "stComments": [
-            "Service does not exist in Kaptio"
-          ],
-          "stCommentImport": "Service does not exist in Kaptio"
         },
         {
           "id": "SA1::bike hire - intrepid",
@@ -28900,18 +27139,7 @@ window.ISSUE_DATA = {
             "Agreement": "—",
             "Agreement source": "—"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Madfouna Cooking Demonstration",
-              "score": 67.0
-            },
-            {
-              "from": "",
-              "value": "Couscous Cooking Demonstration",
-              "score": 64.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "DMC Morocco - Cash Paid Services",
@@ -28959,18 +27187,7 @@ window.ISSUE_DATA = {
             "Agreement": "—",
             "Agreement source": "—"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Camel Ride in Desert",
-              "score": 92.0
-            },
-            {
-              "from": "",
-              "value": "Sunrise Camel Ride - Under30",
-              "score": 92.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
@@ -29065,18 +27282,7 @@ window.ISSUE_DATA = {
             "Agreement source": "—",
             "Also listed in": "Also listed in SA3"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Auberge la Caravane",
-              "score": 99.0
-            },
-            {
-              "from": "",
-              "value": "Camp la Caravane WeRaod",
-              "score": 92.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "Auberge La Caravane",
@@ -29159,54 +27365,6 @@ window.ISSUE_DATA = {
           }
         },
         {
-          "id": "SA1::farewell dinner riad el maha",
-          "service": "Farewell dinner Riad El Maha",
-          "packages": [
-            "SGA XMPE",
-            "SGA XMPM"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "",
-          "fields": {
-            "TM package": "SGA XMPE",
-            "Prod supplier": "Riad Al Maha",
-            "Prod exists": "Yes",
-            "Prod Name": "Farewell dinner Riad El Maha",
-            "Prod Id": "a1HVk000002jJa1MAE",
-            "Agreement": "None assigned",
-            "Agreement source": "None"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "Riad Al Maha",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "None assigned",
-          "prodId": "a1HVk000002jJa1MAE",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Farewell dinner Riad El Maha",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "Riad Al Maha",
-            "comment": ""
-          }
-        },
-        {
           "id": "SA1::hotel caspien",
           "service": "Hotel Caspien",
           "packages": [
@@ -29224,13 +27382,7 @@ window.ISSUE_DATA = {
             "Agreement": "—",
             "Agreement source": "—"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Hotel Le Caspien",
-              "score": 99.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "Hotel Le Caspien",
@@ -29312,55 +27464,6 @@ window.ISSUE_DATA = {
           }
         },
         {
-          "id": "SA1::hotel transatlantique",
-          "service": "Hotel Transatlantique",
-          "packages": [
-            "The Imperial Table"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "",
-          "fields": {
-            "TM package": "The Imperial Table",
-            "ST supplier": "Hotel Transatlantique",
-            "Prod exists": "No",
-            "Agreement": "—",
-            "Agreement source": "—"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "Hotel Transatlantique",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "—",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Hotel Transatlantique",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "Hotel Transatlantique",
-            "comment": "Supplier and Service aren't available in Kaptio"
-          },
-          "stComments": [
-            "Supplier and Service aren't available in Kaptio"
-          ],
-          "stCommentImport": "Supplier and Service aren't available in Kaptio"
-        },
-        {
           "id": "SA1::hotel xaluxa dades hb",
           "service": "Hotel Xaluxa Dades HB",
           "packages": [
@@ -29374,13 +27477,7 @@ window.ISSUE_DATA = {
             "Agreement": "—",
             "Agreement source": "—"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Hotel Xaluca Dades HB",
-              "score": 64.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
@@ -29483,18 +27580,7 @@ window.ISSUE_DATA = {
             "Agreement": "—",
             "Agreement source": "—"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Ksar Ljanoub BB - Standard",
-              "score": 99.0
-            },
-            {
-              "from": "",
-              "value": "Ksar Ljanoub HB",
-              "score": 92.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
@@ -29523,55 +27609,6 @@ window.ISSUE_DATA = {
             "supplierName": "",
             "comment": ""
           }
-        },
-        {
-          "id": "SA1::le palais des cerisiers - hb",
-          "service": "Le Palais des Cerisiers - HB",
-          "packages": [
-            "The Imperial Table"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "",
-          "fields": {
-            "TM package": "The Imperial Table",
-            "ST supplier": "Le Palais des Cerisiers",
-            "Prod exists": "No",
-            "Agreement": "—",
-            "Agreement source": "—"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "Le Palais des Cerisiers",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "—",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Le Palais des Cerisiers - HB",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "Le Palais des Cerisiers",
-            "comment": "Only Supplier account exists.Same rates for IG and FIT for 2026"
-          },
-          "stComments": [
-            "Only Supplier account exists.Same rates for IG and FIT for 2026"
-          ],
-          "stCommentImport": "Only Supplier account exists.Same rates for IG and FIT for 2026"
         },
         {
           "id": "SA1::lemnaouar erg camp",
@@ -29635,18 +27672,7 @@ window.ISSUE_DATA = {
             "Agreement": "—",
             "Agreement source": "—"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Madfouna Cooking Demonstration",
-              "score": 73.0
-            },
-            {
-              "from": "",
-              "value": "Bread Cooking Demonstration",
-              "score": 67.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
@@ -29799,13 +27825,7 @@ window.ISSUE_DATA = {
             "Agreement": "—",
             "Agreement source": "—"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Mia Camp Sunset Aperitif",
-              "score": 92.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "Mia Hotels",
@@ -29841,121 +27861,10 @@ window.ISSUE_DATA = {
           "stCommentImport": "Service Has been already loaded with FIT Rates"
         },
         {
-          "id": "SA1::moulay driss couscous lunch",
-          "service": "Moulay Driss Couscous Lunch",
-          "packages": [
-            "The Imperial Table"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "",
-          "fields": {
-            "TM package": "The Imperial Table",
-            "ST supplier": "DMC Morocco - Cash Paid Services",
-            "Prod exists": "No",
-            "Agreement": "—",
-            "Agreement source": "—"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Moulay Driss Couscous Lunch - Backroads",
-              "score": 92.0
-            }
-          ],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "DMC Morocco - Cash Paid Services",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "—",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Moulay Driss Couscous Lunch",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "DMC Morocco - Cash Paid Services",
-            "comment": "Service does not exist in Kaptio"
-          },
-          "stComments": [
-            "Service does not exist in Kaptio"
-          ],
-          "stCommentImport": "Service does not exist in Kaptio"
-        },
-        {
-          "id": "SA1::paradise luxury camp",
-          "service": "Paradise Luxury Camp",
-          "packages": [
-            "SGA XMKC"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "",
-          "fields": {
-            "TM package": "SGA XMKC",
-            "Prod exists": "No",
-            "Agreement": "—",
-            "Agreement source": "—"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Paradise Luxury Camp HB",
-              "score": 92.0
-            },
-            {
-              "from": "",
-              "value": "Paradise Camp",
-              "score": 64.0
-            }
-          ],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "—",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Paradise Luxury Camp",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
-            "comment": ""
-          }
-        },
-        {
           "id": "SA1::private vehicle & driver",
           "service": "Private Vehicle & Driver",
           "packages": [
-            "Atlas Discovery",
-            "The Imperial Table"
+            "Atlas Discovery"
           ],
           "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
           "also": "",
@@ -30013,13 +27922,7 @@ window.ISSUE_DATA = {
             "Agreement source": "—",
             "Also listed in": "Also listed in SA3"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Hotel Puerta Azul",
-              "score": 92.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "Puerta Azul",
@@ -30070,13 +27973,7 @@ window.ISSUE_DATA = {
             "Agreement": "—",
             "Agreement source": "—"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Riad 48 & Spa",
-              "score": 92.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "Riad 48",
@@ -30124,18 +28021,7 @@ window.ISSUE_DATA = {
             "Agreement": "—",
             "Agreement source": "—"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Riad Fes Ziyat & Spa HB",
-              "score": 92.0
-            },
-            {
-              "from": "",
-              "value": "Riad Fes Ziyat & Spa BB",
-              "score": 92.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
@@ -30180,13 +28066,7 @@ window.ISSUE_DATA = {
             "Agreement": "—",
             "Agreement source": "—"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Riad Jnane Imlil-Standard",
-              "score": 75.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "Riad Jnane Imlil",
@@ -30274,53 +28154,6 @@ window.ISSUE_DATA = {
           }
         },
         {
-          "id": "SA1::storytelling experience zouhair khaznaoui",
-          "service": "Storytelling Experience Zouhair Khaznaoui",
-          "packages": [
-            "SGA XMPE"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "",
-          "fields": {
-            "TM package": "SGA XMPE",
-            "Prod supplier": "Zouhair Khaznaoui  Storry telling",
-            "Prod exists": "Yes",
-            "Prod Name": "Storytelling Experience Zouhair Khaznaoui",
-            "Prod Id": "a1HVk000002gXb7MAE",
-            "Agreement": "None assigned",
-            "Agreement source": "None"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "Zouhair Khaznaoui  Storry telling",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "None assigned",
-          "prodId": "a1HVk000002gXb7MAE",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Storytelling Experience Zouhair Khaznaoui",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "Zouhair Khaznaoui  Storry telling",
-            "comment": ""
-          }
-        },
-        {
           "id": "SA1::train ticket  1st class",
           "service": "Train Ticket  1st class",
           "packages": [
@@ -30335,13 +28168,7 @@ window.ISSUE_DATA = {
             "Agreement": "—",
             "Agreement source": "—"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Train ticket Fes to Casa - 1st class",
-              "score": 75.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
@@ -30386,18 +28213,7 @@ window.ISSUE_DATA = {
             "Agreement": "—",
             "Agreement source": "—"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Hotel to Train Station",
-              "score": 92.0
-            },
-            {
-              "from": "",
-              "value": "Casablanca Hotel to Train Station Private Transfer",
-              "score": 75.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
@@ -30442,18 +28258,7 @@ window.ISSUE_DATA = {
             "Agreement": "—",
             "Agreement source": "—"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Train Station to Hotel",
-              "score": 92.0
-            },
-            {
-              "from": "",
-              "value": "Arrival Transfer Train Station to Hotel",
-              "score": 76.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
@@ -30498,13 +28303,7 @@ window.ISSUE_DATA = {
             "Agreement": "—",
             "Agreement source": "—"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Tasting Trail Fes",
-              "score": 75.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
@@ -30549,13 +28348,7 @@ window.ISSUE_DATA = {
             "Agreement": "—",
             "Agreement source": "—"
           },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Essaouira to Casablanca Transfer with Guided Tour",
-              "score": 75.0
-            }
-          ],
+          "fuzzyService": [],
           "fuzzyPc": [],
           "pcMap": [],
           "stSupplier": "",
@@ -30584,62 +28377,6 @@ window.ISSUE_DATA = {
             "supplierName": "",
             "comment": ""
           }
-        },
-        {
-          "id": "SA1::wine tasting & lunch at château roslane",
-          "service": "Wine Tasting & Lunch at Château Roslane",
-          "packages": [
-            "The Imperial Table"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "",
-          "fields": {
-            "TM package": "The Imperial Table",
-            "ST supplier": "Château Roslane Boutique Hotel & Spa",
-            "Prod exists": "No",
-            "Agreement": "—",
-            "Agreement source": "—"
-          },
-          "fuzzyService": [
-            {
-              "from": "",
-              "value": "Wine Tasting",
-              "score": 92.0
-            }
-          ],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "Château Roslane Boutique Hotel & Spa",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "—",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Wine Tasting & Lunch at Château Roslane",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "Château Roslane Boutique Hotel & Spa",
-            "comment": "Service does not exist in Kaptio - Menu classique + Package Dégustation Premium"
-          },
-          "stComments": [
-            "Service does not exist in Kaptio - Menu classique + Package Dégustation Premium",
-            "Service does not exist in Kaptio - Menu classique only"
-          ],
-          "stCommentImport": "Service does not exist in Kaptio - Menu classique + Package Dégustation Premium"
         },
         {
           "id": "SA1::xmkc & xmkn casablanca placeholder",
@@ -31017,50 +28754,6 @@ window.ISSUE_DATA = {
             "price": "",
             "priceCurrency": "MAD",
             "supplierName": "DMC Morocco - Placeholder Services",
-            "comment": ""
-          }
-        },
-        {
-          "id": "SA1::zephyr hotel- hb",
-          "service": "Zephyr Hotel- HB",
-          "packages": [
-            "The Imperial Table"
-          ],
-          "action": "No usable Prod agreement on this package service. Create or assign a supplier agreement.",
-          "also": "",
-          "fields": {
-            "TM package": "The Imperial Table",
-            "Prod exists": "No",
-            "Agreement": "—",
-            "Agreement source": "—"
-          },
-          "fuzzyService": [],
-          "fuzzyPc": [],
-          "pcMap": [],
-          "stSupplier": "",
-          "prodSupplier": "",
-          "stLocation": "",
-          "prodLocation": "",
-          "stType": "",
-          "prodType": "",
-          "saTemplateName": "",
-          "prodAgreement": "—",
-          "prodId": "",
-          "existingPcs": [],
-          "priceCompare": [],
-          "stPriceDates": "",
-          "formDefaults": {
-            "name": "Zephyr Hotel- HB",
-            "location": "",
-            "businessUnit": "",
-            "serviceType": "",
-            "priceCategory": "",
-            "priceSeason": "",
-            "priceSeasonDates": "",
-            "pricelist": "",
-            "price": "",
-            "priceCurrency": "MAD",
-            "supplierName": "",
             "comment": ""
           }
         }
@@ -36048,7 +33741,7 @@ window.ISSUE_DATA = {
       "workbook": "agreements",
       "help": "ST supplier does not match Prod. Pick the Prod account, keep ST, or No if a different / new supplier is needed.",
       "choice": "supplier",
-      "count": 8,
+      "count": 9,
       "issues": [
         {
           "id": "SA5::2 ciels luxury boutique",
@@ -36481,7 +34174,9 @@ window.ISSUE_DATA = {
             "Sahara crossing (Rev)",
             "The Blue North",
             "The Blue North (Rev)",
-            "The Imperial Table"
+            "The Imperial Table",
+            "SGA XMSC",
+            "SGA XMSS"
           ],
           "action": "ST supplier does not match the Prod supplier. Confirm which account this service/agreement should use.",
           "also": "Also listed in SA3",
@@ -36624,13 +34319,67 @@ window.ISSUE_DATA = {
             "Service already in Kaptio with sames rates for IG and FIT for 2026/2027"
           ],
           "stCommentImport": "Service already in Kaptio with sames rates for IG and FIT for 2026/2027"
+        },
+        {
+          "id": "SA5::wine tasting & lunch at château roslane",
+          "service": "Wine Tasting & Lunch at Château Roslane",
+          "packages": [
+            "The Imperial Table"
+          ],
+          "action": "ST supplier does not match the Prod supplier. Confirm which account this service/agreement should use.",
+          "also": "",
+          "fields": {
+            "TM package": "The Imperial Table",
+            "ST supplier": "Château Roslane Boutique Hotel & Spa",
+            "Prod supplier": "Chateau Roslane Boutique Hotel & Spa",
+            "Match type": "Same (accent/punctuation)",
+            "Prod exists": "Yes",
+            "Prod Name": "Wine Tasting & Lunch at Château Roslane",
+            "Prod Id": "a1HSo00000BzaQ1MAJ",
+            "Agreement": "Jan 2026 - Dec 2027",
+            "Agreement source": "Account-level"
+          },
+          "fuzzyService": [],
+          "fuzzyPc": [],
+          "pcMap": [],
+          "stSupplier": "Château Roslane Boutique Hotel & Spa",
+          "prodSupplier": "Chateau Roslane Boutique Hotel & Spa",
+          "stLocation": "",
+          "prodLocation": "",
+          "stType": "",
+          "prodType": "",
+          "saTemplateName": "",
+          "prodAgreement": "Jan 2026 - Dec 2027",
+          "prodId": "a1HSo00000BzaQ1MAJ",
+          "existingPcs": [],
+          "priceCompare": [],
+          "stPriceDates": "",
+          "formDefaults": {
+            "name": "Wine Tasting & Lunch at Château Roslane",
+            "location": "",
+            "businessUnit": "",
+            "serviceType": "",
+            "priceCategory": "",
+            "priceSeason": "",
+            "priceSeasonDates": "",
+            "pricelist": "",
+            "price": "",
+            "priceCurrency": "MAD",
+            "supplierName": "Château Roslane Boutique Hotel & Spa",
+            "comment": "Service does not exist in Kaptio - Menu classique + Package Dégustation Premium"
+          },
+          "stComments": [
+            "Service does not exist in Kaptio - Menu classique + Package Dégustation Premium",
+            "Service does not exist in Kaptio - Menu classique only"
+          ],
+          "stCommentImport": "Service does not exist in Kaptio - Menu classique + Package Dégustation Premium"
         }
       ]
     }
   ],
-  "total": 470,
+  "total": 467,
   "stCommentsSource": "Service Template Comment column (20 Nov workbook + Siham CSV extras). Notes only, not Yes/No.",
-  "stCommentsCards": 165,
+  "stCommentsCards": 159,
   "nariCommentsSource": "Nari Notes on Atlantic Imperials (Rev), The Blue North, and C1 Blue North Gateway. Notes only, not Yes/No.",
-  "nariCommentsCards": 119
+  "nariCommentsCards": 118
 };
